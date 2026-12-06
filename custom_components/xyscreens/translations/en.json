@@ -5,8 +5,7 @@
     },
     "config": {
         "abort": {
-            "already_configured": "Device is already configured",
-            "reconfigure_successful": "Reconfiguration was successful"
+            "already_configured": "Device is already configured"
         },
         "error": {
             "cannot_connect": "Failed to connect",
@@ -99,6 +98,9 @@
     "exceptions": {
         "connection_error": {
             "message": "Connection error"
+        },
+        "downgrade_not_supported": {
+            "message": "Downgrading the XY Screens integration to an older version is not supported while a newer configuration is present. Please update the integration to the latest version."
         }
     },
     "selector": {

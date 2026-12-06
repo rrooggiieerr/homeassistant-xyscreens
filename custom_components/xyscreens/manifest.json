@@ -4,6 +4,7 @@
   "categories": ["media_entertainment.tv_streaming", "blinds_curtains"],
   "codeowners": ["@rrooggiieerr"],
   "config_flow": true,
+  "connectivity": ["serial"],
   "dependencies": ["usb"],
   "documentation": "https://github.com/rrooggiieerr/homeassistant-xyscreens",
   "integration_type": "device",

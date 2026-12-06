@@ -156,6 +156,18 @@ class XYScreensCover(CoverEntity, RestoreEntity):
             if position == 0:
                 self._attr_is_closed = True
 
+    @override
+    @callback
+    def async_entity_id_changed(self, old_entity_id: str) -> None:
+        """Handle the entity ID changing in place instead of remove-and-add.
+
+        Nothing on this entity is keyed on its own entity_id, so there is
+        nothing to re-key here; the override exists purely to opt in to the
+        in-place rename and avoid tearing down the serial connection and
+        updater timer, since this class implements async_added_to_hass.
+        """
+        super().async_entity_id_changed(old_entity_id)
+
     async def async_update(self) -> None:
         """Update Home Assistant with current state of entity."""
         if not self._attr_available and not await self._screen.async_test_connection():
