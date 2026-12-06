@@ -141,6 +141,9 @@ class XYScreensCover(CoverEntity, RestoreEntity):
         """Called when cover is added to Home Assistant."""
         await super().async_added_to_hass()
 
+        # Stop a running updater when the entity is removed.
+        self.async_on_remove(self._stop_updater)
+
         last_state = await self.async_get_last_state()
         if (
             last_state is not None
@@ -201,6 +204,10 @@ class XYScreensCover(CoverEntity, RestoreEntity):
             self._attr_is_closing = False
             self._attr_is_closed = not self._inverted
             self._attr_is_opening = False
+
+        if state in (XYScreensState.UP, XYScreensState.DOWN, XYScreensState.STOPPED):
+            # The screen is not moving, so there is nothing left to update.
+            self._stop_updater()
 
         self.async_write_ha_state()
 
