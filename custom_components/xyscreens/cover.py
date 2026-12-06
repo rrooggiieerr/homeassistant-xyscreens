@@ -62,7 +62,9 @@ def _xyscreens_error_wrapper[T](
         try:
             return await func(self, *args, **kwargs)
         except XYScreensConnectionError as exc:
-            self._attr_available = False
+            if self._attr_available:
+                _LOGGER.info("%s is unavailable: %s", self.entity_id, exc.__cause__)
+                self._attr_available = False
             self.async_write_ha_state()
             self._start_updater()
 
@@ -159,10 +161,11 @@ class XYScreensCover(CoverEntity, RestoreEntity):
 
     async def async_update(self) -> None:
         """Update Home Assistant with current state of entity."""
-        if not self._attr_available and not await self._screen.async_test_connection():
-            return
-
-        self._attr_available = True
+        if not self._attr_available:
+            if not await self._screen.async_test_connection():
+                return
+            _LOGGER.info("%s is back online", self.entity_id)
+            self._attr_available = True
 
         state, position = self._screen.update_status()
 
