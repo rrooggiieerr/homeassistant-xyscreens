@@ -33,6 +33,9 @@ _LOGGER: Final = logging.getLogger(__name__)
 
 SCAN_INTERVAL = timedelta(seconds=5)
 
+# Send one command at a time over the serial line.
+PARALLEL_UPDATES = 1
+
 
 async def async_setup_entry(
     hass: HomeAssistant,
