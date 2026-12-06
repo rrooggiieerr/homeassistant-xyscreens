@@ -13,8 +13,6 @@ from homeassistant.components.cover import (
     CoverEntityDescription,
     CoverEntityFeature,
 )
-from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import CONF_ADDRESS
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers.device_registry import DeviceInfo
@@ -23,14 +21,11 @@ from homeassistant.helpers.event import async_track_time_interval
 from homeassistant.helpers.restore_state import RestoreEntity
 from xyscreens import XYScreens, XYScreensConnectionError, XYScreensState
 
+from . import XYScreensConfigEntry
 from .const import (
-    CONF_ADDRESS_XYSCREENS,
     CONF_DEVICE_TYPE,
     CONF_DEVICE_TYPE_PROJECTOR_SCREEN,
     CONF_INVERTED,
-    CONF_SERIAL_PORT,
-    CONF_TIME_CLOSE,
-    CONF_TIME_OPEN,
     DOMAIN,
 )
 
@@ -41,24 +36,18 @@ SCAN_INTERVAL = timedelta(seconds=5)
 
 async def async_setup_entry(
     hass: HomeAssistant,
-    config_entry: ConfigEntry,
+    config_entry: XYScreensConfigEntry,
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Set up the XY Screens cover."""
-    open_time = config_entry.options[CONF_TIME_OPEN]
     async_add_entities(
         [
             XYScreensCover(
                 config_entry.entry_id,
-                config_entry.data[CONF_SERIAL_PORT],
-                bytes.fromhex(
-                    config_entry.data.get(CONF_ADDRESS, CONF_ADDRESS_XYSCREENS)
-                ),
+                config_entry.runtime_data,
                 config_entry.data.get(
                     CONF_DEVICE_TYPE, CONF_DEVICE_TYPE_PROJECTOR_SCREEN
                 ),
-                open_time,
-                config_entry.options.get(CONF_TIME_CLOSE, open_time),
                 config_entry.options.get(CONF_INVERTED, False),
             )
         ]
@@ -106,11 +95,8 @@ class XYScreensCover(CoverEntity, RestoreEntity):
     def __init__(
         self,
         config_entry_id: str,
-        serial_port: str,
-        address: bytes,
+        screen: XYScreens,
         device_type: str,
-        time_open: int,
-        time_close: int,
         inverted: bool,
     ) -> None:
         """Initialize the screen."""
@@ -132,7 +118,7 @@ class XYScreensCover(CoverEntity, RestoreEntity):
             name=None,  # Inherit the device name
         )
 
-        self._screen = XYScreens(serial_port, address, time_open, time_close)
+        self._screen = screen
 
         self._inverted = inverted
 

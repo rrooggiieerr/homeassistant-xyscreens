@@ -25,25 +25,33 @@ _LOGGER: Final = logging.getLogger(__name__)
 
 PLATFORMS: list[Platform] = [Platform.COVER]
 
+type XYScreensConfigEntry = ConfigEntry[XYScreens]
 
-async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+
+async def async_setup_entry(hass: HomeAssistant, entry: XYScreensConfigEntry) -> None:
     """Set up XY Screens from a config entry."""
     await er.async_migrate_entries(hass, entry.entry_id, async_migrate_entity_entry)
 
-    # Test if we can connect to the device.
-    serial_port = entry.data[CONF_SERIAL_PORT]
-    address = bytes.fromhex(entry.data.get(CONF_ADDRESS, CONF_ADDRESS_XYSCREENS))
     time_open = entry.options[CONF_TIME_OPEN]
-    screen = XYScreens(serial_port, address, time_open)
+    screen = XYScreens(
+        entry.data[CONF_SERIAL_PORT],
+        bytes.fromhex(entry.data.get(CONF_ADDRESS, CONF_ADDRESS_XYSCREENS)),
+        time_open,
+        entry.options.get(CONF_TIME_CLOSE, time_open),
+    )
+
+    # Test if we can connect to the device.
     if not await screen.async_test_connection():
         raise ConfigEntryNotReady(
             translation_domain=DOMAIN, translation_key="connection_error"
         )
 
+    entry.runtime_data = screen
+
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
 
 
-async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+async def async_unload_entry(hass: HomeAssistant, entry: XYScreensConfigEntry) -> None:
     """Unload a config entry."""
     # It should not be necessary to close the serial port because we close
     # it after every use in cover.py, i.e. no need to do entry["client"].close()
