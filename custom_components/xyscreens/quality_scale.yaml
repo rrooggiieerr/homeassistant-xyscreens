@@ -53,7 +53,7 @@ rules:
   entity-disabled-by-default: todo
   discovery: todo
   stale-devices: todo
-  diagnostics: todo
+  diagnostics: done
   exception-translations: done
   icon-translations: done
   reconfiguration-flow: done
