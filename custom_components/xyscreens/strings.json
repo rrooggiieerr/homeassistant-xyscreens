@@ -60,7 +60,23 @@
   },
   "entity": {
     "cover": {
+      "projector_lift": {
+        "state": {
+          "closed": "[%key:common::state::open%]",
+          "closing": "[%key:common::state::opening%]",
+          "open": "[%key:common::state::closed%]",
+          "opening": "[%key:common::state::closing%]"
+        }
+      },
       "projector_lift_inverted": {
+        "state": {
+          "closed": "[%key:common::state::closed%]",
+          "closing": "[%key:common::state::closing%]",
+          "open": "[%key:common::state::open%]",
+          "opening": "[%key:common::state::opening%]"
+        }
+      },
+      "projector_screen": {
         "state": {
           "closed": "[%key:common::state::open%]",
           "closing": "[%key:common::state::opening%]",
@@ -70,10 +86,10 @@
       },
       "projector_screen_inverted": {
         "state": {
-          "closed": "[%key:common::state::open%]",
-          "closing": "[%key:common::state::opening%]",
-          "open": "[%key:common::state::closed%]",
-          "opening": "[%key:common::state::closing%]"
+          "closed": "[%key:common::state::closed%]",
+          "closing": "[%key:common::state::closing%]",
+          "open": "[%key:common::state::open%]",
+          "opening": "[%key:common::state::opening%]"
         }
       }
     }

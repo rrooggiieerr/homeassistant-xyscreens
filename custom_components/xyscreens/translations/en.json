@@ -62,7 +62,23 @@
     },
     "entity": {
         "cover": {
+            "projector_lift": {
+                "state": {
+                    "closed": "Open",
+                    "closing": "Opening",
+                    "open": "Closed",
+                    "opening": "Closing"
+                }
+            },
             "projector_lift_inverted": {
+                "state": {
+                    "closed": "Closed",
+                    "closing": "Closing",
+                    "open": "Open",
+                    "opening": "Opening"
+                }
+            },
+            "projector_screen": {
                 "state": {
                     "closed": "Open",
                     "closing": "Opening",
@@ -72,10 +88,10 @@
             },
             "projector_screen_inverted": {
                 "state": {
-                    "closed": "Open",
-                    "closing": "Opening",
-                    "open": "Closed",
-                    "opening": "Closing"
+                    "closed": "Closed",
+                    "closing": "Closing",
+                    "open": "Open",
+                    "opening": "Opening"
                 }
             }
         }
