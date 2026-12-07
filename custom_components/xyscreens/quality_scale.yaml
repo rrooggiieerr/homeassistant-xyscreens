@@ -1,9 +1,9 @@
 rules:
   # Bronze
-  action-setup: done
-  appropriate-polling:
+  action-setup:
     status: exempt
-    comment: No polling is done
+    comment: Integration does not provide service actions.
+  appropriate-polling: done
   brands: done
   common-modules: done
   config-flow: done
@@ -21,9 +21,7 @@ rules:
   docs-triggers:
     status: exempt
     comment: This integration does not implement triggers
-  entity-event-setup:
-    status: exempt
-    comment: This integration does not subscribe to external events.
+  entity-event-setup: done
   entity-unique-id: done
   has-entity-name: done
   runtime-data: done
@@ -35,7 +33,7 @@ rules:
   config-entry-unloading: done
   log-when-unavailable: done
   entity-unavailable: done
-  action-exceptions: todo
+  action-exceptions: done
   reauthentication-flow:
     status: exempt
     comment: No authentication is done
@@ -49,19 +47,41 @@ rules:
 
   # Gold
   entity-translations: done
-  entity-device-class: todo
+  entity-device-class:
+    status: exempt
+    comment: None of the cover device classes fits a projector screen or lift.
   devices: done
-  entity-category: todo
-  entity-disabled-by-default: todo
-  discovery: todo
-  stale-devices: todo
+  entity-category:
+    status: exempt
+    comment: The only entity is the primary cover entity.
+  entity-disabled-by-default:
+    status: exempt
+    comment: The only entity is the primary cover entity.
+  discovery:
+    status: exempt
+    comment: |
+      Devices are connected through a generic serial or RS-485 adapter and can't
+      be identified.
+  stale-devices:
+    status: exempt
+    comment: |
+      Each config entry is one device, which is removed together with the config
+      entry.
   diagnostics: done
   exception-translations: done
   icon-translations: done
   reconfiguration-flow: done
-  dynamic-devices: todo
-  discovery-update-info: todo
-  repair-issues: todo
+  dynamic-devices:
+    status: exempt
+    comment: Each config entry represents exactly one device.
+  discovery-update-info:
+    status: exempt
+    comment: |
+      Devices are connected through a generic serial or RS-485 adapter and can't
+      be identified.
+  repair-issues:
+    status: exempt
+    comment: There are no issues that need user intervention.
   docs-use-cases: done
   docs-supported-devices: done
   docs-supported-functions: done
@@ -71,6 +91,8 @@ rules:
   docs-examples: done
 
   # Platinum
-  async-dependency: todo
-  inject-websession: todo
-  strict-typing: todo
+  async-dependency: done
+  inject-websession:
+    status: exempt
+    comment: The library communicates over serial, not HTTP.
+  strict-typing: done
