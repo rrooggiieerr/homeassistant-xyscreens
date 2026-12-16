@@ -11,7 +11,7 @@
   "iot_class": "assumed_state",
   "issue_tracker": "https://github.com/rrooggiieerr/homeassistant-xyscreens/issues",
   "loggers": ["xyscreens"],
-  "quality_scale": "bronze",
+  "quality_scale": "platinum",
   "requirements": ["xyscreens==1.1.2"],
   "version": "1.1.1"
 }
