@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         python-version: ["3.14"]
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     steps:
       - uses: actions/checkout@v7
@@ -25,3 +25,6 @@ jobs:
       - name: Install pytest-action dependencies
         run: pip install pytest-md pytest-emoji
       - uses: pavelzw/pytest-action@v2
+        with:
+          # Fails when the test coverage is below fail_under in pyproject.toml
+          custom-arguments: --cov
