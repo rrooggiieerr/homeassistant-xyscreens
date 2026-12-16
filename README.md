@@ -107,21 +107,24 @@ This integration requires Home Assistant 2026.12 or later.
 
 ### Marketplace
 
-The easiest way to install the integration is through the [Marketplace][marketplace].
-Select the following button to open the integration in the Marketplace:
+The recommended way to install this Home Assistant integration is by using [Marketplace][marketplace].
+Select the following button to open the integration directly on the Marketplace page.
 
-[![Open XY Screens in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=rrooggiieerr&repository=homeassistant-xyscreens&category=integration)
+[![Install XY Screens from Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=rrooggiieerr&repository=homeassistant-xyscreens&category=integration)
 
-Or install it yourself:
+Or follow these steps:
 
-1. Go to **Settings** > **Marketplace** and search for XY Screens.
-2. Select **Install** and confirm the installation.
-3. Restart Home Assistant.
+1. In Home Assistant, go to **Settings** > **Marketplace**.
+2. Search for `XY Screens`.
+3. Open the **XY Screens** repository page and select **Install**.
+4. Confirm the installation.
+5. Restart Home Assistant.
 
 ### Manual installation
 
-1. Copy the `custom_components/xyscreens` directory from this repository into the `custom_components` directory of your Home Assistant configuration directory.
+1. Copy the `custom_components/xyscreens` directory of this repository into the `config/custom_components/` directory of your Home Assistant installation.
 2. Restart Home Assistant.
+
 <!-- ha-marketplace:exclude-end -->
 
 ## Configuration
@@ -325,7 +328,7 @@ It no longer matches when you use the remote control, or when the power was inte
 ### Description
 
 A command failed because the serial port couldn't be opened.
-Commands you send while it's unavailable fail with "Connection error".
+Home Assistant ignores commands you send while it's unavailable.
 
 ### Resolution
 
@@ -358,8 +361,8 @@ If you no longer need the integration, also remove its files after you've delete
 
 ## Contributing and supporting this project
 
-Are you enjoying this Home Assistant integration? There are several ways you can contribute to the
-project, help other users, or support my work.
+Are you enjoying this Home Assistant integration?
+There are several ways you can contribute to the project, help other users, or support my work.
 
 ### Contribute your projector screen brand and model
 
@@ -369,54 +372,48 @@ improve the overview of supported projector screens and lifts.
 
 ### Contribute a translation
 
-Would you like to use this integration in your own language? You can help by adding a translation file
-to the `custom_components/xyscreens/translations` directory and submitting it in a pull request.
+Would you like to use this integration in your own language?
+You can help by adding a translation file to the `custom_components/xyscreens/translations` directory and submitting it in a pull request.
 
-To learn how translations work, see
-[translating Home Assistant custom integrations](https://contributors.home-assistant.io/core/integrations/translations/).
+For more information, see [translating Home Assistant integrations](https://contributors.home-assistant.io/core/integrations/translations/).
 
 ### Star this integration
 
-Help other Home Assistant and XY Screens users discover this integration by starring the GitHub
-repository. Select **⭐ Star** at the top right of the
-[XY Screens repository on GitHub](https://github.com/rrooggiieerr/homeassistant-xyscreens).
+Help other Home Assistant and XY Screens users discover this integration by starring the GitHub repository.
+Select **Star** in the upper-right corner of the [GitHub repository page](https://github.com/rrooggiieerr/homeassistant-xyscreens).
 
 ### Support my work
 
-I’ve put a lot of time and effort into developing and maintaining this integration. If you find it
-useful, please consider supporting its continued development by [sponsoring me on GitHub][github]
-or [buying me a coffee ☕️][buymecoffee].
+I’ve put a lot of time and effort into developing and maintaining this integration.
+If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub][github] or [buying me a coffee ☕️][buymecoffee].
 
-Your support is greatly appreciated and helps keep me motivated to continue developing and
-maintaining this integration!
+Your support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!
 
 [![GitHub Sponsors][github-shield]][github]
 [![BuyMeCoffee][buymecoffee-shield]][buymecoffee]
 
 ### Home Assistant support
 
-Need some hands-on help with Home Assistant? [Book a one-hour Q&A session](https://buymeacoffee.com/rrooggiieerr/e/447353)
-and I'll help you solve your Home Assistant-related questions.
+Need some hands-on help with Home Assistant?
+[Book a one-hour Q&A session](https://buymeacoffee.com/rrooggiieerr/e/447353) and I'll help you solve your Home Assistant-related questions.
 
 Examples of what we can cover in one hour:
 
-- Home Assistant walkthrough, I'll explain where to find things in the Home Assistant UI
+- A walkthrough of where to find things in the Home Assistant UI
 - Installing and configuring a Home Assistant integration
 - Explaining and creating scenes
 - Explaining and creating a simple automation
-- Install a ZHA quirk to make an unsupported Zigbee device work with Home Assistant
+- Installing a <abbr title="Zigbee Home Automation">ZHA</abbr> quirk to make an unsupported Zigbee device work with Home Assistant
 
-For more complex issues, like recovering a crashed Home Assistant installation or providing
-support for Home Assistant integration developers, I may be able to help as well. These requests
-can require more than one hour and may need to be arranged separately.
+For more complex issues, like recovering a crashed Home Assistant installation or providing support for Home Assistant integration developers, I may be able to help as well.
+These requests can require more than one hour and may need to be arranged separately.
 
 ### Hire me
 
-Would you like a Home Assistant integration developed for your product, or do you need an
-experienced Python developer for your project?
+Would you like a Home Assistant integration developed for your product, or do you need an experienced Python developer for your project?
 
-I'm available for freelance development work. You can find my contact details on
-[my GitHub profile](https://github.com/rrooggiieerr).
+I'm available for freelance development work.
+You can find my contact details on [my GitHub profile](https://github.com/rrooggiieerr).
 
 [python-shield]: https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54
 [releases]: https://github.com/rrooggiieerr/homeassistant-xyscreens/releases
