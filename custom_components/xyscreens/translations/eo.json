@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projekcilo-lifto",
+        "projector_screen": "Projekcia ekrano"
+    },
     "config": {
         "abort": {
-            "already_configured": "Device jam estas formita"
+            "already_configured": "La aparato jam estas agordita"
         },
         "error": {
-            "cannot_connect": "Malsukcesas ligi",
-            "invalid_address": "Invalida adreso",
-            "nonexisting_serial_port": "Serial badt ne ekzistas",
-            "unknown": "Neatendita eraro"
+            "cannot_connect": "Konekto malsukcesis",
+            "invalid_address": "Nevalida adreso"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adreso",
+                    "inverted": "Inversigi konduton",
+                    "serial_port": "Seria pordo",
+                    "time_close": "Fermdaŭro",
+                    "time_open": "Malfermdaŭro"
+                },
+                "data_description": {
+                    "address": "La 6-signa deksesuma adreso de la aparato.",
+                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas suprenvolvita, kaj fermita, ke la ekrano estas malvolvita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
+                    "serial_port": "La seria pordo, al kiu via aparato estas konektita.",
+                    "time_close": "La tempo bezonata por fermi la aparaton.",
+                    "time_open": "La tempo bezonata por malfermi la aparaton."
+                },
+                "description": "Mi dediĉis multe da tempo kaj penado al la disvolvado kaj prizorgado de ĉi tiu integraĵo. Se ĝi utilas al vi, bonvolu konsideri subteni ĝian plian disvolvadon per [sponsorado de mi ĉe GitHub]({github_sponsors_url}) aŭ [aĉeto de kafo por mi ☕️]({buymeacoffee_url}).\n\nVia subteno estas tre aprezata kaj helpas min resti motivita daŭrigi la disvolvadon kaj prizorgadon de ĉi tiu integraĵo!",
+                "title": "Reagordi {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adreso",
-                    "device_type": "Device tipo",
-                    "inverted": "Inversa konduto",
-                    "serial_port": "Seria haveno",
-                    "time_close": "Fermu tempon",
-                    "time_open": "Malfermu tempon"
+                    "device_type": "Aparata tipo",
+                    "inverted": "Inversigi konduton",
+                    "serial_port": "Seria pordo",
+                    "time_close": "Fermdaŭro",
+                    "time_open": "Malfermdaŭro"
                 },
                 "data_description": {
-                    "address": "La 6 karaktero heksadecimal adreso de la aparato.",
-                    "inverted": "Tiu integriĝo sekvas la Cover Entity, kie malfermaj rimedoj la ekrano estas retirita kaj fermita la ekrano estas eltirita, la saman manieron kurtenoj kaj garaĝpordoj laboras. Por projekcioekrano tio estas kontraŭintuicia. Vi povas inversigi la konduton.",
-                    "serial_port": "La seria haveno via aparato estas ligita al.",
-                    "time_close": "Tempo bezonata por fermi la aparaton.",
-                    "time_open": "Tempo bezonata por malfermi la aparaton."
-                }
+                    "address": "La 6-signa deksesuma adreso de la aparato.",
+                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas suprenvolvita, kaj fermita, ke la ekrano estas malvolvita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
+                    "serial_port": "La seria pordo, al kiu via aparato estas konektita.",
+                    "time_close": "La tempo bezonata por fermi la aparaton.",
+                    "time_open": "La tempo bezonata por malfermi la aparaton."
+                },
+                "description": "Mi dediĉis multe da tempo kaj penado al la disvolvado kaj prizorgado de ĉi tiu integraĵo. Se ĝi utilas al vi, bonvolu konsideri subteni ĝian plian disvolvadon per [sponsorado de mi ĉe GitHub]({github_sponsors_url}) aŭ [aĉeto de kafo por mi ☕️]({buymeacoffee_url}).\n\nVia subteno estas tre aprezata kaj helpas min resti motivita daŭrigi la disvolvadon kaj prizorgadon de ĉi tiu integraĵo!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projekciilo Lifto"
+            "name": "Projekcilo-lifto"
         },
         "projector_screen": {
-            "name": "Projekcia Ekrano"
+            "name": "Projekcia ekrano"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "malfermita",
-                    "closing": "Malfermo",
-                    "open": "Fermiĝis",
-                    "opening": "Vestaĵoj"
+                    "closed": "Malfermita",
+                    "closing": "Malfermiĝas",
+                    "open": "Fermita",
+                    "opening": "Fermiĝas"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Fermita",
+                    "closing": "Fermiĝas",
+                    "open": "Malfermita",
+                    "opening": "Malfermiĝas"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "malfermita",
-                    "closing": "Malfermo",
-                    "open": "Fermiĝis",
-                    "opening": "Vestaĵoj"
+                    "closed": "Malfermita",
+                    "closing": "Malfermiĝas",
+                    "open": "Fermita",
+                    "opening": "Fermiĝas"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Fermita",
+                    "closing": "Fermiĝas",
+                    "open": "Malfermita",
+                    "opening": "Malfermiĝas"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Inversa konduto",
-                    "time_close": "Fermu tempon",
-                    "time_open": "Malfermu tempon"
-                },
-                "data_description": {
-                    "inverted": "Tiu integriĝo sekvas la Cover Entity, kie malfermaj rimedoj la ekrano estas retirita kaj fermita la ekrano estas eltirita, la saman manieron kurtenoj kaj garaĝpordoj laboras. Por projekcioekrano tio estas kontraŭintuicia. Vi povas inversigi la konduton.",
-                    "time_close": "La tempo devis fermi la projekciilon.",
-                    "time_open": "La tempo devis malfermi la projekciilon."
-                },
-                "title": "Projekciilo levas eblojn"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Inversa konduto",
-                    "time_close": "Fermu tempon",
-                    "time_open": "Malfermu tempon"
-                },
-                "data_description": {
-                    "inverted": "Tiu integriĝo sekvas la Cover Entity, kie malfermaj rimedoj la ekrano estas retirita kaj fermita la ekrano estas eltirita, la saman manieron kurtenoj kaj garaĝpordoj laboras. Por projekcioekrano tio estas kontraŭintuicia. Vi povas inversigi la konduton.",
-                    "time_close": "Tempo bezonata por fermi la projekciilon.",
-                    "time_open": "Tempo bezonata por malfermi la projekciilekranon."
-                },
-                "title": "Projekciilo ekranoj"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Konekto malsukcesis"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projekciilo",
-                "projector_screen": "Projekta ekrano"
+                "projector_lift": "Projekcilo-lifto",
+                "projector_screen": "Projekcia ekrano"
             }
         }
     }

@@ -1,0 +1,110 @@
+{
+    "common": {
+        "projector_lift": "Projector lift",
+        "projector_screen": "Projector screen"
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_address": "Invalid address"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Address",
+                    "inverted": "Invert behaviour",
+                    "serial_port": "Serial port",
+                    "time_close": "Close time",
+                    "time_open": "Open time"
+                },
+                "data_description": {
+                    "address": "The 6 character hexadecimal address of the device.",
+                    "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extended, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
+                    "serial_port": "The serial port your device is connected to.",
+                    "time_close": "Time needed to close the device.",
+                    "time_open": "Time needed to open the device."
+                },
+                "description": "I’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!",
+                "title": "Reconfigure {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Address",
+                    "device_type": "Device type",
+                    "inverted": "Invert behaviour",
+                    "serial_port": "Serial port",
+                    "time_close": "Close time",
+                    "time_open": "Open time"
+                },
+                "data_description": {
+                    "address": "The 6 character hexadecimal address of the device.",
+                    "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extended, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
+                    "serial_port": "The serial port your device is connected to.",
+                    "time_close": "Time needed to close the device.",
+                    "time_open": "Time needed to open the device."
+                },
+                "description": "I’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!"
+            }
+        }
+    },
+    "device": {
+        "projector_lift": {
+            "name": "Projector lift"
+        },
+        "projector_screen": {
+            "name": "Projector screen"
+        }
+    },
+    "entity": {
+        "cover": {
+            "projector_lift": {
+                "state": {
+                    "closed": "Open",
+                    "closing": "Opening",
+                    "open": "Closed",
+                    "opening": "Closing"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Closed",
+                    "closing": "Closing",
+                    "open": "Open",
+                    "opening": "Opening"
+                }
+            },
+            "projector_screen": {
+                "state": {
+                    "closed": "Open",
+                    "closing": "Opening",
+                    "open": "Closed",
+                    "opening": "Closing"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Closed",
+                    "closing": "Closing",
+                    "open": "Open",
+                    "opening": "Opening"
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "connection_error": {
+            "message": "Failed to connect"
+        }
+    },
+    "selector": {
+        "device_type": {
+            "options": {
+                "projector_lift": "Projector lift",
+                "projector_screen": "Projector screen"
+            }
+        }
+    }
+}

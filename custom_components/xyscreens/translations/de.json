@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Beamer-Lift",
+        "projector_screen": "Projektionsleinwand"
+    },
     "config": {
         "abort": {
-            "already_configured": "Das Gerät ist bereits konfiguriert"
+            "already_configured": "Gerät ist bereits konfiguriert"
         },
         "error": {
             "cannot_connect": "Verbindung fehlgeschlagen",
-            "invalid_address": "Ungültige Anschrift",
-            "nonexisting_serial_port": "Serial poort gibt es nicht",
-            "unknown": "Unerwarteter Fehler"
+            "invalid_address": "Ungültige Adresse"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "Anschrift",
-                    "device_type": "Gerätetyp",
-                    "inverted": "Invertiertes Verhalten",
-                    "serial_port": "Serienhafen",
-                    "time_close": "Schließzeit",
-                    "time_open": "Offene Zeit"
+                    "address": "Adresse",
+                    "inverted": "Verhalten umkehren",
+                    "serial_port": "Serieller Port",
+                    "time_close": "Schließdauer",
+                    "time_open": "Öffnungsdauer"
                 },
                 "data_description": {
                     "address": "Die 6-stellige hexadezimale Adresse des Geräts.",
-                    "inverted": "Diese Integration folgt der Cover Entity, wobei offen bedeutet, dass der Bildschirm zurückgezogen und geschlossen wird, der Bildschirm wird extrahiert, genauso wie Vorhänge und Garagentore funktionieren. Für einen Projektionsbildschirm ist dies kontraintuitiv. Sie können das Verhalten umkehren.",
-                    "serial_port": "Der serielle Port, mit dem Ihr Gerät verbunden ist.",
-                    "time_close": "Zeit zum Schließen des Geräts.",
-                    "time_open": "Zeit zum Öffnen des Geräts."
-                }
+                    "inverted": "Diese Integration folgt der Abdeckungsentität (Cover), bei der „geöffnet“ bedeutet, dass die Leinwand eingefahren ist, und „geschlossen“, dass die Leinwand ausgefahren ist – genau wie bei Vorhängen und Garagentoren. Für eine Projektionsleinwand ist das wenig intuitiv. Du kannst das Verhalten umkehren.",
+                    "serial_port": "Der serielle Port, an den dein Gerät angeschlossen ist.",
+                    "time_close": "Die Zeit, die das Gerät zum Schließen benötigt.",
+                    "time_open": "Die Zeit, die das Gerät zum Öffnen benötigt."
+                },
+                "description": "Ich habe viel Zeit und Mühe in die Entwicklung und Pflege dieser Integration gesteckt. Wenn du sie nützlich findest, unterstütze bitte ihre Weiterentwicklung, indem du [mich auf GitHub sponserst]({github_sponsors_url}) oder [mir einen Kaffee spendierst ☕️]({buymeacoffee_url}).\n\nDeine Unterstützung wird sehr geschätzt und hilft mir, motiviert zu bleiben, diese Integration weiterzuentwickeln und zu pflegen!",
+                "title": "{title} neu konfigurieren"
+            },
+            "user": {
+                "data": {
+                    "address": "Adresse",
+                    "device_type": "Gerätetyp",
+                    "inverted": "Verhalten umkehren",
+                    "serial_port": "Serieller Port",
+                    "time_close": "Schließdauer",
+                    "time_open": "Öffnungsdauer"
+                },
+                "data_description": {
+                    "address": "Die 6-stellige hexadezimale Adresse des Geräts.",
+                    "inverted": "Diese Integration folgt der Abdeckungsentität (Cover), bei der „geöffnet“ bedeutet, dass die Leinwand eingefahren ist, und „geschlossen“, dass die Leinwand ausgefahren ist – genau wie bei Vorhängen und Garagentoren. Für eine Projektionsleinwand ist das wenig intuitiv. Du kannst das Verhalten umkehren.",
+                    "serial_port": "Der serielle Port, an den dein Gerät angeschlossen ist.",
+                    "time_close": "Die Zeit, die das Gerät zum Schließen benötigt.",
+                    "time_open": "Die Zeit, die das Gerät zum Öffnen benötigt."
+                },
+                "description": "Ich habe viel Zeit und Mühe in die Entwicklung und Pflege dieser Integration gesteckt. Wenn du sie nützlich findest, unterstütze bitte ihre Weiterentwicklung, indem du [mich auf GitHub sponserst]({github_sponsors_url}) oder [mir einen Kaffee spendierst ☕️]({buymeacoffee_url}).\n\nDeine Unterstützung wird sehr geschätzt und hilft mir, motiviert zu bleiben, diese Integration weiterzuentwickeln und zu pflegen!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektorlift"
+            "name": "Beamer-Lift"
         },
         "projector_screen": {
-            "name": "Projektor Screen"
+            "name": "Projektionsleinwand"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Offen",
-                    "closing": "Öffnung",
+                    "closed": "Geöffnet",
+                    "closing": "Wird geöffnet",
                     "open": "Geschlossen",
-                    "opening": "Abschluss"
+                    "opening": "Wird geschlossen"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Geschlossen",
+                    "closing": "Wird geschlossen",
+                    "open": "Geöffnet",
+                    "opening": "Wird geöffnet"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Offen",
-                    "closing": "Öffnung",
+                    "closed": "Geöffnet",
+                    "closing": "Wird geöffnet",
                     "open": "Geschlossen",
-                    "opening": "Abschluss"
+                    "opening": "Wird geschlossen"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Geschlossen",
+                    "closing": "Wird geschlossen",
+                    "open": "Geöffnet",
+                    "opening": "Wird geöffnet"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertiertes Verhalten",
-                    "time_close": "Schließzeit",
-                    "time_open": "Offene Zeit"
-                },
-                "data_description": {
-                    "inverted": "Diese Integration folgt der Cover Entity, wobei offen bedeutet, dass der Bildschirm zurückgezogen und geschlossen wird, der Bildschirm wird extrahiert, genauso wie Vorhänge und Garagentore funktionieren. Für einen Projektionsbildschirm ist dies kontraintuitiv. Sie können das Verhalten umkehren.",
-                    "time_close": "Zeit zum Schließen des Projektorlifts.",
-                    "time_open": "Zeit zum Öffnen des Projektorlifts."
-                },
-                "title": "Projektorlift-Optionen"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertiertes Verhalten",
-                    "time_close": "Schließzeit",
-                    "time_open": "Offene Zeit"
-                },
-                "data_description": {
-                    "inverted": "Diese Integration folgt der Cover Entity, wobei offen bedeutet, dass der Bildschirm zurückgezogen und geschlossen wird, der Bildschirm wird extrahiert, genauso wie Vorhänge und Garagentore funktionieren. Für einen Projektionsbildschirm ist dies kontraintuitiv. Sie können das Verhalten umkehren.",
-                    "time_close": "Zeit zum Schließen des Projektorbildschirms.",
-                    "time_open": "Zeit zum Öffnen des Projektorbildschirms."
-                },
-                "title": "Projektor-Bildschirmoptionen"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Verbindung fehlgeschlagen"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektorlift",
-                "projector_screen": "Projektorbildschirm"
+                "projector_lift": "Beamer-Lift",
+                "projector_screen": "Projektionsleinwand"
             }
         }
     }

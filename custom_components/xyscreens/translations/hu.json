@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektorlift",
+        "projector_screen": "Vetítővászon"
+    },
     "config": {
         "abort": {
-            "already_configured": "Az eszköz már be van állítva"
+            "already_configured": "Az eszköz már konfigurálva van"
         },
         "error": {
-            "cannot_connect": "Nem sikerült csatlakozni",
-            "invalid_address": "Érvénytelen cím",
-            "nonexisting_serial_port": "Sorozatos kanál nem létezik",
-            "unknown": "Váratlan hiba"
+            "cannot_connect": "Sikertelen csatlakozás",
+            "invalid_address": "Érvénytelen cím"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
                     "address": "Cím",
-                    "device_type": "Az eszköz típusa",
-                    "inverted": "Megfordítja a viselkedést",
-                    "serial_port": "Sorozatos kikötő",
-                    "time_close": "Közelidő",
-                    "time_open": "Nyitvatartás"
+                    "inverted": "Működés megfordítása",
+                    "serial_port": "Soros port",
+                    "time_close": "Zárási idő",
+                    "time_open": "Nyitási idő"
                 },
                 "data_description": {
                     "address": "Az eszköz 6 karakteres hexadecimális címe.",
-                    "inverted": "Ez az integráció követi a Cover Entity, ahol a nyitott azt jelenti, hogy a képernyő visszahúzódik, és bezárják a képernyőt eltávolítják, ugyanúgy, mint a függönyök és garázsajtók működik. A vetítővászon ez ellenintuitív. Visszafordíthatod a viselkedést.",
-                    "serial_port": "A sorozat portja, amihez a készülék kapcsolódik.",
-                    "time_close": "Idő kell, hogy bezárjuk az eszközt.",
-                    "time_open": "Idő kell az eszköz kinyitásához."
-                }
+                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van tekerve, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
+                    "serial_port": "A soros port, amelyhez az eszköz csatlakozik.",
+                    "time_close": "Az eszköz bezárásához szükséges idő.",
+                    "time_open": "Az eszköz kinyitásához szükséges idő."
+                },
+                "description": "Sok időt és energiát fektettem ennek az integrációnak a fejlesztésébe és karbantartásába. Ha hasznosnak találod, kérlek, fontold meg a további fejlesztés támogatását úgy, hogy [szponzorálsz a GitHubon]({github_sponsors_url}) vagy [meghívsz egy kávéra ☕️]({buymeacoffee_url}).\n\nNagyra értékelem a támogatásodat, és segít motiváltnak maradni az integráció további fejlesztéséhez és karbantartásához!",
+                "title": "{title} újrakonfigurálása"
+            },
+            "user": {
+                "data": {
+                    "address": "Cím",
+                    "device_type": "Eszköztípus",
+                    "inverted": "Működés megfordítása",
+                    "serial_port": "Soros port",
+                    "time_close": "Zárási idő",
+                    "time_open": "Nyitási idő"
+                },
+                "data_description": {
+                    "address": "Az eszköz 6 karakteres hexadecimális címe.",
+                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van tekerve, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
+                    "serial_port": "A soros port, amelyhez az eszköz csatlakozik.",
+                    "time_close": "Az eszköz bezárásához szükséges idő.",
+                    "time_open": "Az eszköz kinyitásához szükséges idő."
+                },
+                "description": "Sok időt és energiát fektettem ennek az integrációnak a fejlesztésébe és karbantartásába. Ha hasznosnak találod, kérlek, fontold meg a további fejlesztés támogatását úgy, hogy [szponzorálsz a GitHubon]({github_sponsors_url}) vagy [meghívsz egy kávéra ☕️]({buymeacoffee_url}).\n\nNagyra értékelem a támogatásodat, és segít motiváltnak maradni az integráció további fejlesztéséhez és karbantartásához!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Indítóemelő"
+            "name": "Projektorlift"
         },
         "projector_screen": {
-            "name": "Projektor képernyő"
+            "name": "Vetítővászon"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Megnyitás",
-                    "closing": "Megnyitás",
+                    "closed": "Nyitva",
+                    "closing": "Nyílik",
                     "open": "Zárva",
-                    "opening": "Zárás"
+                    "opening": "Záródik"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Zárva",
+                    "closing": "Záródik",
+                    "open": "Nyitva",
+                    "opening": "Nyílik"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Megnyitás",
-                    "closing": "Megnyitás",
+                    "closed": "Nyitva",
+                    "closing": "Nyílik",
                     "open": "Zárva",
-                    "opening": "Zárás"
+                    "opening": "Záródik"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Zárva",
+                    "closing": "Záródik",
+                    "open": "Nyitva",
+                    "opening": "Nyílik"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Megfordítja a viselkedést",
-                    "time_close": "Közelidő",
-                    "time_open": "Nyitvatartás"
-                },
-                "data_description": {
-                    "inverted": "Ez az integráció követi a Cover Entity, ahol a nyitott azt jelenti, hogy a képernyő visszahúzódik, és bezárják a képernyőt eltávolítják, ugyanúgy, mint a függönyök és garázsajtók működik. A vetítővászon ez ellenintuitív. Visszafordíthatod a viselkedést.",
-                    "time_close": "Időre van szükség, hogy bezárjuk a kivetítő liftet.",
-                    "time_open": "Idő kell, hogy kinyissuk a kivetítő liftet."
-                },
-                "title": "A kivetítő emelő beállításai"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Megfordítja a viselkedést",
-                    "time_close": "Közelidő",
-                    "time_open": "Nyitvatartás"
-                },
-                "data_description": {
-                    "inverted": "Ez az integráció követi a Cover Entity, ahol a nyitott azt jelenti, hogy a képernyő visszahúzódik, és bezárják a képernyőt eltávolítják, ugyanúgy, mint a függönyök és garázsajtók működik. A vetítővászon ez ellenintuitív. Visszafordíthatod a viselkedést.",
-                    "time_close": "Idő kell, hogy bezárjuk a vetítő képernyőt.",
-                    "time_open": "Idő kell, hogy kinyissuk a vetítő képernyőt."
-                },
-                "title": "Projector képernyőbeállítások"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Sikertelen csatlakozás"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Kivetítő emelő",
-                "projector_screen": "vetítőernyő"
+                "projector_lift": "Projektorlift",
+                "projector_screen": "Vetítővászon"
             }
         }
     }

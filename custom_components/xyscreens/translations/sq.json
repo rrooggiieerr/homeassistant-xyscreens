@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Ashensori i projektorit",
+        "projector_screen": "Ekrani i projektorit"
+    },
     "config": {
         "abort": {
-            "already_configured": "Dispozitivi është konfiguruar tashmë"
+            "already_configured": "Pajisja është konfiguruar tashmë"
         },
         "error": {
             "cannot_connect": "Lidhja dështoi",
-            "invalid_address": "Adresë e pavlefshme",
-            "nonexisting_serial_port": "Nuk ekziston i varfëri serial",
-            "unknown": "Gabim i papritur"
+            "invalid_address": "Adresë e pavlefshme"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresa",
+                    "inverted": "Përmbys sjelljen",
+                    "serial_port": "Porta serike",
+                    "time_close": "Koha e mbylljes",
+                    "time_open": "Koha e hapjes"
+                },
+                "data_description": {
+                    "address": "Adresa heksadecimale me 6 karaktere e pajisjes.",
+                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i mbështjellë dhe e mbyllur që ekrani është i shtrirë, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
+                    "serial_port": "Porta serike me të cilën është lidhur pajisja juaj.",
+                    "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
+                    "time_open": "Koha e nevojshme për të hapur pajisjen."
+                },
+                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutem merrni në konsideratë të mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose duke [më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më ndihmon të mbetem i motivuar për të vazhduar zhvillimin dhe mirëmbajtjen e këtij integrimi!",
+                "title": "Rikonfiguro {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresa",
-                    "device_type": "Lloji i dispozitivit",
-                    "inverted": "Sjellja",
-                    "serial_port": "Porti serial",
-                    "time_close": "Mbyll",
-                    "time_open": "Hap kohën"
+                    "device_type": "Lloji i pajisjes",
+                    "inverted": "Përmbys sjelljen",
+                    "serial_port": "Porta serike",
+                    "time_close": "Koha e mbylljes",
+                    "time_open": "Koha e hapjes"
                 },
                 "data_description": {
-                    "address": "Adresa hexadecimal 6 e pajisjes.",
-                    "inverted": "Ky integrim pason Entitetin e Mbulimit, ku e hapur do të thotë se ekrani është i zgjatur dhe mbyllur, e njëjta mënyrë si hiqen perdet dhe dyert e garazhit. Për një ekran projeksioni kjo është kundërintuitive. Ju mund të kthehet sjelljen.",
-                    "serial_port": "Porti serial me të cilin është i lidhur pajisja juaj.",
-                    "time_close": "Duhet kohë për të mbyllur pajisjen.",
-                    "time_open": "Duhet kohë për të hapur pajisjen."
-                }
+                    "address": "Adresa heksadecimale me 6 karaktere e pajisjes.",
+                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i mbështjellë dhe e mbyllur që ekrani është i shtrirë, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
+                    "serial_port": "Porta serike me të cilën është lidhur pajisja juaj.",
+                    "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
+                    "time_open": "Koha e nevojshme për të hapur pajisjen."
+                },
+                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutem merrni në konsideratë të mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose duke [më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më ndihmon të mbetem i motivuar për të vazhduar zhvillimin dhe mirëmbajtjen e këtij integrimi!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projekti"
+            "name": "Ashensori i projektorit"
         },
         "projector_screen": {
-            "name": "Projekti"
+            "name": "Ekrani i projektorit"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Hap",
-                    "closing": "Duke hapur",
-                    "open": "Mbyllur",
-                    "opening": "Duke mbyllur"
+                    "closed": "E hapur",
+                    "closing": "Po hapet",
+                    "open": "E mbyllur",
+                    "opening": "Po mbyllet"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "E mbyllur",
+                    "closing": "Po mbyllet",
+                    "open": "E hapur",
+                    "opening": "Po hapet"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Hap",
-                    "closing": "Duke hapur",
-                    "open": "Mbyllur",
-                    "opening": "Duke mbyllur"
+                    "closed": "E hapur",
+                    "closing": "Po hapet",
+                    "open": "E mbyllur",
+                    "opening": "Po mbyllet"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "E mbyllur",
+                    "closing": "Po mbyllet",
+                    "open": "E hapur",
+                    "opening": "Po hapet"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Sjellja",
-                    "time_close": "Mbyll",
-                    "time_open": "Hap kohën"
-                },
-                "data_description": {
-                    "inverted": "Ky integrim pason Entitetin e Mbulimit, ku e hapur do të thotë se ekrani është i zgjatur dhe mbyllur, e njëjta mënyrë si hiqen perdet dhe dyert e garazhit. Për një ekran projeksioni kjo është kundërintuitive. Ju mund të kthehet sjelljen.",
-                    "time_close": "Duhet kohë për të mbyllur ngritjen e projektorit.",
-                    "time_open": "Duhet kohë për të hapur ashensorin projektor."
-                },
-                "title": "Mundësitë"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Sjellja",
-                    "time_close": "Mbyll",
-                    "time_open": "Hap kohën"
-                },
-                "data_description": {
-                    "inverted": "Ky integrim pason Entitetin e Mbulimit, ku e hapur do të thotë se ekrani është i zgjatur dhe mbyllur, e njëjta mënyrë si hiqen perdet dhe dyert e garazhit. Për një ekran projeksioni kjo është kundërintuitive. Ju mund të kthehet sjelljen.",
-                    "time_close": "Koha e duhur për të mbyllur ekranin e projektorit.",
-                    "time_open": "Duhet kohë për të hapur ekranin e projektorit."
-                },
-                "title": "Mundësitë"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Lidhja dështoi"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projekti",
-                "projector_screen": "Projekti"
+                "projector_lift": "Ashensori i projektorit",
+                "projector_screen": "Ekrani i projektorit"
             }
         }
     }

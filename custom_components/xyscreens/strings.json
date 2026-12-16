@@ -24,9 +24,10 @@
           "address": "[%key:component::xyscreens::config::step::user::data_description::address%]",
           "inverted": "[%key:component::xyscreens::config::step::user::data_description::inverted%]",
           "serial_port": "[%key:component::xyscreens::config::step::user::data_description::serial_port%]",
-          "time_close": "Time needed to close the projector screen.",
-          "time_open": "Time needed to open the projector screen."
+          "time_close": "[%key:component::xyscreens::config::step::user::data_description::time_close%]",
+          "time_open": "[%key:component::xyscreens::config::step::user::data_description::time_open%]"
         },
+        "description": "[%key:component::xyscreens::config::step::user::description%]",
         "title": "Reconfigure {title}"
       },
       "user": {
@@ -40,11 +41,12 @@
         },
         "data_description": {
           "address": "The 6 character hexadecimal address of the device.",
-          "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extracted, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behavior.",
+          "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extended, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behavior.",
           "serial_port": "The serial port your device is connected to.",
           "time_close": "Time needed to close the device.",
           "time_open": "Time needed to open the device."
-        }
+        },
+        "description": "I’ve put a lot of time and effort into developing and maintaining this integration. If you find it useful, please consider supporting its continued development by [sponsoring me on GitHub]({github_sponsors_url}) or [buying me a coffee ☕️]({buymeacoffee_url}).\n\nYour support is greatly appreciated and helps keep me motivated to continue developing and maintaining this integration!"
       }
     }
   },
@@ -94,7 +96,7 @@
   },
   "exceptions": {
     "connection_error": {
-      "message": "Connection error"
+      "message": "[%key:common::config_flow::error::cannot_connect%]"
     }
   },
   "selector": {

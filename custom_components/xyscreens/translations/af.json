@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektorhyser",
+        "projector_screen": "Projektorskerm"
+    },
     "config": {
         "abort": {
-            "already_configured": "Toestel is reeds opgestel"
+            "already_configured": "Toestel is reeds gekonfigureer"
         },
         "error": {
             "cannot_connect": "Kon nie koppel nie",
-            "invalid_address": "Ongeldige adres",
-            "nonexisting_serial_port": "Serial poort bestaan ​​nie",
-            "unknown": "Onverwagte fout"
+            "invalid_address": "Ongeldige adres"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adres",
+                    "inverted": "Keer gedrag om",
+                    "serial_port": "Seriële poort",
+                    "time_close": "Sluittyd",
+                    "time_open": "Oopmaaktyd"
+                },
+                "data_description": {
+                    "address": "Die heksadesimale adres van 6 karakters van die toestel.",
+                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgerol is en toe dat die skerm afgerol is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
+                    "serial_port": "Die seriële poort waaraan jou toestel gekoppel is.",
+                    "time_close": "Tyd wat nodig is om die toestel toe te maak.",
+                    "time_open": "Tyd wat nodig is om die toestel oop te maak."
+                },
+                "description": "Ek het baie tyd en moeite in die ontwikkeling en instandhouding van hierdie integrasie gesit. As jy dit nuttig vind, oorweeg asseblief om die verdere ontwikkeling daarvan te ondersteun deur [my op GitHub te borg]({github_sponsors_url}) of [vir my 'n koffie te koop ☕️]({buymeacoffee_url}).\n\nJou ondersteuning word baie waardeer en help my om gemotiveerd te bly om hierdie integrasie verder te ontwikkel en in stand te hou!",
+                "title": "Herkonfigureer {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adres",
-                    "device_type": "Soort toestel",
+                    "device_type": "Toesteltipe",
                     "inverted": "Keer gedrag om",
-                    "serial_port": "Seriepoort",
-                    "time_close": "Sluit tyd",
-                    "time_open": "Oop tyd"
+                    "serial_port": "Seriële poort",
+                    "time_close": "Sluittyd",
+                    "time_open": "Oopmaaktyd"
                 },
                 "data_description": {
-                    "address": "Die 6 karakter heksadesimale adres van die toestel.",
-                    "inverted": "Hierdie integrasie volg op die Cover Entity, waar oop beteken dat die skerm ingetrek en toe is die skerm uitgetrek word, op dieselfde manier as wat gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
-                    "serial_port": "Die reekspoort waaraan jou toestel gekoppel is.",
-                    "time_close": "Tyd benodig om die toestel toe te maak.",
-                    "time_open": "Tyd benodig om die toestel oop te maak."
-                }
+                    "address": "Die heksadesimale adres van 6 karakters van die toestel.",
+                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgerol is en toe dat die skerm afgerol is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
+                    "serial_port": "Die seriële poort waaraan jou toestel gekoppel is.",
+                    "time_close": "Tyd wat nodig is om die toestel toe te maak.",
+                    "time_open": "Tyd wat nodig is om die toestel oop te maak."
+                },
+                "description": "Ek het baie tyd en moeite in die ontwikkeling en instandhouding van hierdie integrasie gesit. As jy dit nuttig vind, oorweeg asseblief om die verdere ontwikkeling daarvan te ondersteun deur [my op GitHub te borg]({github_sponsors_url}) of [vir my 'n koffie te koop ☕️]({buymeacoffee_url}).\n\nJou ondersteuning word baie waardeer en help my om gemotiveerd te bly om hierdie integrasie verder te ontwikkel en in stand te hou!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektor-hysbak"
+            "name": "Projektorhyser"
         },
         "projector_screen": {
-            "name": "Projektor skerm"
+            "name": "Projektorskerm"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Maak oop",
-                    "closing": "Opening",
-                    "open": "Gesluit",
-                    "opening": "Sluiting"
+                    "closed": "Oop",
+                    "closing": "Gaan oop",
+                    "open": "Toe",
+                    "opening": "Gaan toe"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Toe",
+                    "closing": "Gaan toe",
+                    "open": "Oop",
+                    "opening": "Gaan oop"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Maak oop",
-                    "closing": "Opening",
-                    "open": "Gesluit",
-                    "opening": "Sluiting"
+                    "closed": "Oop",
+                    "closing": "Gaan oop",
+                    "open": "Toe",
+                    "opening": "Gaan toe"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Toe",
+                    "closing": "Gaan toe",
+                    "open": "Oop",
+                    "opening": "Gaan oop"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Keer gedrag om",
-                    "time_close": "Sluit tyd",
-                    "time_open": "Oop tyd"
-                },
-                "data_description": {
-                    "inverted": "Hierdie integrasie volg op die Cover Entity, waar oop beteken dat die skerm ingetrek en toe is die skerm uitgetrek word, op dieselfde manier as wat gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
-                    "time_close": "Tyd wat nodig is om die projektor-hysbak toe te maak.",
-                    "time_open": "Tyd wat nodig is om die projektor hysbak oop te maak."
-                },
-                "title": "Projektor hysbak opsies"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Keer gedrag om",
-                    "time_close": "Sluit tyd",
-                    "time_open": "Oop tyd"
-                },
-                "data_description": {
-                    "inverted": "Hierdie integrasie volg op die Cover Entity, waar oop beteken dat die skerm ingetrek en toe is die skerm uitgetrek word, op dieselfde manier as wat gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
-                    "time_close": "Tyd benodig om die projektorskerm toe te maak.",
-                    "time_open": "Tyd benodig om die projektorskerm oop te maak."
-                },
-                "title": "Projektor skerm opsies"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Kon nie koppel nie"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektor hysbak",
-                "projector_screen": "Projektor skerm"
+                "projector_lift": "Projektorhyser",
+                "projector_screen": "Projektorskerm"
             }
         }
     }

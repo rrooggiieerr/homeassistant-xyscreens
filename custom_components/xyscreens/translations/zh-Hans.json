@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "投影仪升降架",
+        "projector_screen": "投影幕"
+    },
     "config": {
         "abort": {
             "already_configured": "设备已配置"
         },
         "error": {
             "cannot_connect": "连接失败",
-            "invalid_address": "无效的地址",
-            "nonexisting_serial_port": "串号不存在",
-            "unknown": "意外错误"
+            "invalid_address": "地址无效"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "地址",
+                    "inverted": "反转行为",
+                    "serial_port": "串口",
+                    "time_close": "关闭时间",
+                    "time_open": "打开时间"
+                },
+                "data_description": {
+                    "address": "设备的 6 位十六进制地址。",
+                    "inverted": "此集成遵循卷帘（cover）实体的约定：打开表示幕布已收起，关闭表示幕布已放下，与窗帘和车库门的工作方式相同。对于投影幕来说，这不太直观。你可以反转此行为。",
+                    "serial_port": "设备所连接的串口。",
+                    "time_close": "关闭设备所需的时间。",
+                    "time_open": "打开设备所需的时间。"
+                },
+                "description": "我在开发和维护此集成上投入了大量时间和精力。如果你觉得它有用，请考虑通过[在 GitHub 上赞助我]({github_sponsors_url})或[请我喝杯咖啡 ☕️]({buymeacoffee_url})来支持它的持续开发。\n\n非常感谢你的支持，这让我有动力继续开发和维护此集成！",
+                "title": "重新配置 {title}"
+            },
             "user": {
                 "data": {
                     "address": "地址",
                     "device_type": "设备类型",
-                    "inverted": "反向行为",
-                    "serial_port": "串行端口",
+                    "inverted": "反转行为",
+                    "serial_port": "串口",
                     "time_close": "关闭时间",
-                    "time_open": "开放时间"
+                    "time_open": "打开时间"
                 },
                 "data_description": {
-                    "address": "设备的6个字符十六进制地址.",
-                    "inverted": "这种整合遵循\"封面实体\"(Cover Entertainment),其中打开意味着屏幕被收回并关闭屏幕被提取,与窗帘和车库门一样. 对于投影屏幕来说,这是反直觉的。 你可以扭转行为",
-                    "serial_port": "您的设备连接的序列端口 。",
-                    "time_close": "关闭设备需要时间。",
-                    "time_open": "打开设备需要时间。"
-                }
+                    "address": "设备的 6 位十六进制地址。",
+                    "inverted": "此集成遵循卷帘（cover）实体的约定：打开表示幕布已收起，关闭表示幕布已放下，与窗帘和车库门的工作方式相同。对于投影幕来说，这不太直观。你可以反转此行为。",
+                    "serial_port": "设备所连接的串口。",
+                    "time_close": "关闭设备所需的时间。",
+                    "time_open": "打开设备所需的时间。"
+                },
+                "description": "我在开发和维护此集成上投入了大量时间和精力。如果你觉得它有用，请考虑通过[在 GitHub 上赞助我]({github_sponsors_url})或[请我喝杯咖啡 ☕️]({buymeacoffee_url})来支持它的持续开发。\n\n非常感谢你的支持，这让我有动力继续开发和维护此集成！"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "投影仪"
+            "name": "投影仪升降架"
         },
         "projector_screen": {
-            "name": "放映机屏幕"
+            "name": "投影幕"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "打开",
-                    "closing": "开幕",
-                    "open": "关闭",
-                    "opening": "闭幕"
+                    "closed": "已打开",
+                    "closing": "正在打开",
+                    "open": "已关闭",
+                    "opening": "正在关闭"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "已关闭",
+                    "closing": "正在关闭",
+                    "open": "已打开",
+                    "opening": "正在打开"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "打开",
-                    "closing": "开幕",
-                    "open": "关闭",
-                    "opening": "闭幕"
+                    "closed": "已打开",
+                    "closing": "正在打开",
+                    "open": "已关闭",
+                    "opening": "正在关闭"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "已关闭",
+                    "closing": "正在关闭",
+                    "open": "已打开",
+                    "opening": "正在打开"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "反向行为",
-                    "time_close": "关闭时间",
-                    "time_open": "开放时间"
-                },
-                "data_description": {
-                    "inverted": "这种整合遵循\"封面实体\"(Cover Entertainment),其中打开意味着屏幕被收回并关闭屏幕被提取,与窗帘和车库门一样. 对于投影屏幕来说,这是反直觉的。 你可以扭转行为",
-                    "time_close": "关闭投影机升降机需要时间.",
-                    "time_open": "打开投影机升降机需要时间."
-                },
-                "title": "投影机升空选项"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "反向行为",
-                    "time_close": "关闭时间",
-                    "time_open": "开放时间"
-                },
-                "data_description": {
-                    "inverted": "这种整合遵循\"封面实体\"(Cover Entertainment),其中打开意味着屏幕被收回并关闭屏幕被提取,与窗帘和车库门一样. 对于投影屏幕来说,这是反直觉的。 你可以扭转行为",
-                    "time_close": "关闭投影仪屏幕需要时间.",
-                    "time_open": "打开投影仪屏幕需要时间."
-                },
-                "title": "放映机屏幕选项"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "连接失败"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "投影仪升起",
-                "projector_screen": "投影屏幕"
+                "projector_lift": "投影仪升降架",
+                "projector_screen": "投影幕"
             }
         }
     }

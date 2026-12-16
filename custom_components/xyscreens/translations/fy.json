@@ -1,40 +1,61 @@
 {
+    "common": {
+        "projector_lift": "Beamerlift",
+        "projector_screen": "Projeksjeskerm"
+    },
     "config": {
         "abort": {
             "already_configured": "Apparaat is al konfigurearre"
         },
         "error": {
-            "cannot_connect": "Ferbine mislearre",
-            "invalid_address": "Unjildich adres",
-            "nonexisting_serial_port": "Serial poarte bestiet net",
-            "unknown": "Unferwachte flater"
+            "cannot_connect": "Kin gjin ferbining meitsje",
+            "invalid_address": "Unjildich adres"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adres",
+                    "inverted": "Gedrach omkeare",
+                    "serial_port": "Seriële poarte",
+                    "time_close": "Slutingsdoer",
+                    "time_open": "Iepeningsdoer"
+                },
+                "data_description": {
+                    "address": "It heksadesimale adres fan 6 tekens fan it apparaat.",
+                    "inverted": "Dizze yntegraasje folget de cover-entiteit, wêrby't iepen betsjut dat it skerm oprôle is en ticht dat it skerm útrôle is, krekt sa as by gerdinen en garaazjedoarren. Foar in projeksjeskerm is dat net yntuïtyf. Do kinst it gedrach omkeare.",
+                    "serial_port": "De seriële poarte dêr't dyn apparaat oan ferbûn is.",
+                    "time_close": "De tiid dy't nedich is om it apparaat te sluten.",
+                    "time_open": "De tiid dy't nedich is om it apparaat te iepenjen."
+                },
+                "description": "Ik haw in soad tiid en muoite stutsen yn it ûntwikkeljen en ûnderhâlden fan dizze yntegraasje. As do him nuttich fynst, betink dan om de fierdere ûntwikkeling te stypjen troch [my op GitHub te sponsorjen]({github_sponsors_url}) of [in kopke kofje foar my te keapjen ☕️]({buymeacoffee_url}).\n\nDyn stipe wurdt tige wurdearre en helpt my motivearre te bliuwen om dizze yntegraasje fierder te ûntwikkeljen en te ûnderhâlden!",
+                "title": "{title} opnij konfigurearje"
+            },
             "user": {
                 "data": {
                     "address": "Adres",
-                    "device_type": "Apparaat type",
-                    "inverted": "Invert gedrach",
-                    "serial_port": "Serial haven",
-                    "time_close": "Slute tiid",
-                    "time_open": "Iepen tiid"
+                    "device_type": "Apparaattype",
+                    "inverted": "Gedrach omkeare",
+                    "serial_port": "Seriële poarte",
+                    "time_close": "Slutingsdoer",
+                    "time_open": "Iepeningsdoer"
                 },
                 "data_description": {
-                    "address": "It 6 tekens heksadesimale adres fan it apparaat.",
-                    "inverted": "Dizze yntegraasje folget de Cover Entity, wêr't iepen betsjut dat it skerm wurdt ynlutsen en sluten it skerm wurdt útlutsen, deselde manier as gerdinen en garaazjedoarren wurkje. Foar in projeksje skerm is dit kontrayntuïtyf. Jo kinne it gedrach omkeare.",
-                    "serial_port": "De seriële poarte wêrmei jo apparaat is ferbûn.",
-                    "time_close": "Tiid nedich om it apparaat te sluten.",
-                    "time_open": "Tiid nedich om it apparaat te iepenjen."
-                }
+                    "address": "It heksadesimale adres fan 6 tekens fan it apparaat.",
+                    "inverted": "Dizze yntegraasje folget de cover-entiteit, wêrby't iepen betsjut dat it skerm oprôle is en ticht dat it skerm útrôle is, krekt sa as by gerdinen en garaazjedoarren. Foar in projeksjeskerm is dat net yntuïtyf. Do kinst it gedrach omkeare.",
+                    "serial_port": "De seriële poarte dêr't dyn apparaat oan ferbûn is.",
+                    "time_close": "De tiid dy't nedich is om it apparaat te sluten.",
+                    "time_open": "De tiid dy't nedich is om it apparaat te iepenjen."
+                },
+                "description": "Ik haw in soad tiid en muoite stutsen yn it ûntwikkeljen en ûnderhâlden fan dizze yntegraasje. As do him nuttich fynst, betink dan om de fierdere ûntwikkeling te stypjen troch [my op GitHub te sponsorjen]({github_sponsors_url}) of [in kopke kofje foar my te keapjen ☕️]({buymeacoffee_url}).\n\nDyn stipe wurdt tige wurdearre en helpt my motivearre te bliuwen om dizze yntegraasje fierder te ûntwikkeljen en te ûnderhâlden!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektor lift"
+            "name": "Beamerlift"
         },
         "projector_screen": {
-            "name": "Projektor skerm"
+            "name": "Projeksjeskerm"
         }
     },
     "entity": {
@@ -42,56 +63,47 @@
             "projector_lift": {
                 "state": {
                     "closed": "Iepen",
-                    "closing": "Iepening",
-                    "open": "Sletten",
-                    "opening": "Ofsluting"
+                    "closing": "Iepenje",
+                    "open": "Ticht",
+                    "opening": "Slute"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Ticht",
+                    "closing": "Slute",
+                    "open": "Iepen",
+                    "opening": "Iepenje"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "Iepen",
-                    "closing": "Iepening",
-                    "open": "Sletten",
-                    "opening": "Ofsluting"
+                    "closing": "Iepenje",
+                    "open": "Ticht",
+                    "opening": "Slute"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Ticht",
+                    "closing": "Slute",
+                    "open": "Iepen",
+                    "opening": "Iepenje"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invert gedrach",
-                    "time_close": "Slute tiid",
-                    "time_open": "Iepen tiid"
-                },
-                "data_description": {
-                    "inverted": "Dizze yntegraasje folget de Cover Entity, wêr't iepen betsjut dat it skerm wurdt ynlutsen en sluten it skerm wurdt útlutsen, deselde manier as gerdinen en garaazjedoarren wurkje. Foar in projeksje skerm is dit kontrayntuïtyf. Jo kinne it gedrach omkeare.",
-                    "time_close": "Tiid nedich om de projektorlift te sluten.",
-                    "time_open": "Tiid nedich om de projektorlift te iepenjen."
-                },
-                "title": "Projector lift opsjes"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invert gedrach",
-                    "time_close": "Slute tiid",
-                    "time_open": "Iepen tiid"
-                },
-                "data_description": {
-                    "inverted": "Dizze yntegraasje folget de Cover Entity, wêr't iepen betsjut dat it skerm wurdt ynlutsen en sluten it skerm wurdt útlutsen, deselde manier as gerdinen en garaazjedoarren wurkje. Foar in projeksje skerm is dit kontrayntuïtyf. Jo kinne it gedrach omkeare.",
-                    "time_close": "Tiid nedich om it projektorskerm te sluten.",
-                    "time_open": "Tiid nedich om it projektorskerm te iepenjen."
-                },
-                "title": "Projektor skerm opsjes"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Kin gjin ferbining meitsje"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektor lift",
-                "projector_screen": "Projektor skerm"
+                "projector_lift": "Beamerlift",
+                "projector_screen": "Projeksjeskerm"
             }
         }
     }

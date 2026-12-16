@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Winda projektora",
+        "projector_screen": "Ekran projekcyjny"
+    },
     "config": {
         "abort": {
             "already_configured": "Urządzenie jest już skonfigurowane"
         },
         "error": {
-            "cannot_connect": "Nie powiodło się połączenie",
-            "invalid_address": "Nieprawidłowy adres",
-            "nonexisting_serial_port": "Seryjny poort nie istnieje",
-            "unknown": "Nieoczekiwany błąd"
+            "cannot_connect": "Nie można nawiązać połączenia",
+            "invalid_address": "Nieprawidłowy adres"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adres",
+                    "inverted": "Odwróć działanie",
+                    "serial_port": "Port szeregowy",
+                    "time_close": "Czas zamykania",
+                    "time_open": "Czas otwierania"
+                },
+                "data_description": {
+                    "address": "6-znakowy szesnastkowy adres urządzenia.",
+                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest zwinięty, a zamknięte, że ekran jest rozwinięty, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
+                    "serial_port": "Port szeregowy, do którego podłączone jest urządzenie.",
+                    "time_close": "Czas potrzebny do zamknięcia urządzenia.",
+                    "time_open": "Czas potrzebny do otwarcia urządzenia."
+                },
+                "description": "Włożyłem dużo czasu i wysiłku w rozwój i utrzymanie tej integracji. Jeśli uważasz ją za przydatną, rozważ wsparcie jej dalszego rozwoju, [sponsorując mnie na GitHubie]({github_sponsors_url}) lub [stawiając mi kawę ☕️]({buymeacoffee_url}).\n\nTwoje wsparcie jest bardzo cenione i pomaga mi zachować motywację do dalszego rozwijania i utrzymywania tej integracji!",
+                "title": "Ponowna konfiguracja {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adres",
                     "device_type": "Typ urządzenia",
-                    "inverted": "Odwróć zachowanie",
+                    "inverted": "Odwróć działanie",
                     "serial_port": "Port szeregowy",
-                    "time_close": "Czas zamknięcia",
-                    "time_open": "Czas otwarcia"
+                    "time_close": "Czas zamykania",
+                    "time_open": "Czas otwierania"
                 },
                 "data_description": {
-                    "address": "6 znaków szesnastkowych adresu urządzenia.",
-                    "inverted": "Integracja ta następuje po \"Cover Entity\", gdzie otwarte oznacza, że ekran jest zwinięty i zamknięty, tak samo jak zasłony i drzwi garażowe działają. Dla ekranu projekcyjnego jest to sprzeczne z intuicją. Możesz odwrócić zachowanie.",
-                    "serial_port": "Port szeregowy, z którym jest podłączone urządzenie.",
-                    "time_close": "Czas potrzebny na zamknięcie urządzenia.",
-                    "time_open": "Czas potrzebny na otwarcie urządzenia."
-                }
+                    "address": "6-znakowy szesnastkowy adres urządzenia.",
+                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest zwinięty, a zamknięte, że ekran jest rozwinięty, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
+                    "serial_port": "Port szeregowy, do którego podłączone jest urządzenie.",
+                    "time_close": "Czas potrzebny do zamknięcia urządzenia.",
+                    "time_open": "Czas potrzebny do otwarcia urządzenia."
+                },
+                "description": "Włożyłem dużo czasu i wysiłku w rozwój i utrzymanie tej integracji. Jeśli uważasz ją za przydatną, rozważ wsparcie jej dalszego rozwoju, [sponsorując mnie na GitHubie]({github_sponsors_url}) lub [stawiając mi kawę ☕️]({buymeacoffee_url}).\n\nTwoje wsparcie jest bardzo cenione i pomaga mi zachować motywację do dalszego rozwijania i utrzymywania tej integracji!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Podnośnik projektora"
+            "name": "Winda projektora"
         },
         "projector_screen": {
-            "name": "Ekran projektora"
+            "name": "Ekran projekcyjny"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Otwórz",
-                    "closing": "Otwarcie",
-                    "open": "Zamknięte",
-                    "opening": "Zamknięcie"
+                    "closed": "otwarto",
+                    "closing": "otwieranie",
+                    "open": "zamknięto",
+                    "opening": "zamykanie"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "zamknięto",
+                    "closing": "zamykanie",
+                    "open": "otwarto",
+                    "opening": "otwieranie"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Otwórz",
-                    "closing": "Otwarcie",
-                    "open": "Zamknięte",
-                    "opening": "Zamknięcie"
+                    "closed": "otwarto",
+                    "closing": "otwieranie",
+                    "open": "zamknięto",
+                    "opening": "zamykanie"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "zamknięto",
+                    "closing": "zamykanie",
+                    "open": "otwarto",
+                    "opening": "otwieranie"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Odwróć zachowanie",
-                    "time_close": "Czas zamknięcia",
-                    "time_open": "Czas otwarcia"
-                },
-                "data_description": {
-                    "inverted": "Integracja ta następuje po \"Cover Entity\", gdzie otwarte oznacza, że ekran jest zwinięty i zamknięty, tak samo jak zasłony i drzwi garażowe działają. Dla ekranu projekcyjnego jest to sprzeczne z intuicją. Możesz odwrócić zachowanie.",
-                    "time_close": "Czas potrzebny na zamknięcie windy projektora.",
-                    "time_open": "Czas potrzebny na otwarcie windy projektora."
-                },
-                "title": "Opcje podnoszenia projektora"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Odwróć zachowanie",
-                    "time_close": "Czas zamknięcia",
-                    "time_open": "Czas otwarcia"
-                },
-                "data_description": {
-                    "inverted": "Integracja ta następuje po \"Cover Entity\", gdzie otwarte oznacza, że ekran jest zwinięty i zamknięty, tak samo jak zasłony i drzwi garażowe działają. Dla ekranu projekcyjnego jest to sprzeczne z intuicją. Możesz odwrócić zachowanie.",
-                    "time_close": "Czas potrzebny na zamknięcie ekranu projektora.",
-                    "time_open": "Czas potrzebny na otwarcie ekranu projektora."
-                },
-                "title": "Opcje ekranu projektora"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Nie można nawiązać połączenia"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Podnośnik projektora",
-                "projector_screen": "Ekran projektora"
+                "projector_lift": "Winda projektora",
+                "projector_screen": "Ekran projekcyjny"
             }
         }
     }

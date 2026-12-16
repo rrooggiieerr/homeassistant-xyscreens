@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektora lifts",
+        "projector_screen": "Projekcijas ekrāns"
+    },
     "config": {
         "abort": {
             "already_configured": "Ierīce jau ir konfigurēta"
         },
         "error": {
-            "cannot_connect": "Neizdevās pieslēgties",
-            "invalid_address": "Nederīga adrese",
-            "nonexisting_serial_port": "Seriālā trūcet neeksistē",
-            "unknown": "Negaidīta kļūda"
+            "cannot_connect": "Pieslēguma kļūda",
+            "invalid_address": "Nederīga adrese"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adrese",
+                    "inverted": "Apgriezt darbību",
+                    "serial_port": "Seriālais ports",
+                    "time_close": "Aizvēršanas laiks",
+                    "time_open": "Atvēršanas laiks"
+                },
+                "data_description": {
+                    "address": "Ierīces 6 rakstzīmju heksadecimālā adrese.",
+                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir sarullēts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
+                    "serial_port": "Seriālais ports, kuram ir pievienota jūsu ierīce.",
+                    "time_close": "Laiks, kas nepieciešams ierīces aizvēršanai.",
+                    "time_open": "Laiks, kas nepieciešams ierīces atvēršanai."
+                },
+                "description": "Esmu ieguldījis daudz laika un pūļu šīs integrācijas izstrādē un uzturēšanā. Ja tā jums ir noderīga, lūdzu, apsveriet iespēju atbalstīt tās turpmāko izstrādi, [kļūstot par manu sponsoru GitHub]({github_sponsors_url}) vai [nopērkot man kafiju ☕️]({buymeacoffee_url}).\n\nJūsu atbalsts tiek ļoti novērtēts un palīdz man saglabāt motivāciju turpināt šīs integrācijas izstrādi un uzturēšanu!",
+                "title": "Pārkonfigurēt {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adrese",
                     "device_type": "Ierīces tips",
-                    "inverted": "Invertēšanas uzvedība",
-                    "serial_port": "Seriālā ports",
-                    "time_close": "Aizvērt laiku",
-                    "time_open": "Atvērtais laiks"
+                    "inverted": "Apgriezt darbību",
+                    "serial_port": "Seriālais ports",
+                    "time_close": "Aizvēršanas laiks",
+                    "time_open": "Atvēršanas laiks"
                 },
                 "data_description": {
                     "address": "Ierīces 6 rakstzīmju heksadecimālā adrese.",
-                    "inverted": "Šī integrācija seko Vāka vienībai, kur atvērts nozīmē, ka ekrāns tiek ievilkts un aizvērts tiek iegūts ekrāns, tāpat darbojas aizkari un garāžas durvis. Projekcijas ekrāna tas ir pretintuitīvs. Jūs varat mainīt uzvedību.",
-                    "serial_port": "Seriāla ports, pie kura ierīce ir pieslēgta.",
-                    "time_close": "Ierīces aizvēršanai nepieciešamais laiks.",
-                    "time_open": "Ierīces atvēršanai nepieciešamais laiks."
-                }
+                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir sarullēts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
+                    "serial_port": "Seriālais ports, kuram ir pievienota jūsu ierīce.",
+                    "time_close": "Laiks, kas nepieciešams ierīces aizvēršanai.",
+                    "time_open": "Laiks, kas nepieciešams ierīces atvēršanai."
+                },
+                "description": "Esmu ieguldījis daudz laika un pūļu šīs integrācijas izstrādē un uzturēšanā. Ja tā jums ir noderīga, lūdzu, apsveriet iespēju atbalstīt tās turpmāko izstrādi, [kļūstot par manu sponsoru GitHub]({github_sponsors_url}) vai [nopērkot man kafiju ☕️]({buymeacoffee_url}).\n\nJūsu atbalsts tiek ļoti novērtēts un palīdz man saglabāt motivāciju turpināt šīs integrācijas izstrādi un uzturēšanu!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektora pacelšana"
+            "name": "Projektora lifts"
         },
         "projector_screen": {
-            "name": "Projektora ekrāns"
+            "name": "Projekcijas ekrāns"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Atvērt",
-                    "closing": "Atvēršana",
-                    "open": "Pabeigts",
-                    "opening": "Slēgt"
+                    "closed": "Atvērts",
+                    "closing": "Atveras",
+                    "open": "Aizvērts",
+                    "opening": "Aizveras"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Aizvērts",
+                    "closing": "Aizveras",
+                    "open": "Atvērts",
+                    "opening": "Atveras"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Atvērt",
-                    "closing": "Atvēršana",
-                    "open": "Pabeigts",
-                    "opening": "Slēgt"
+                    "closed": "Atvērts",
+                    "closing": "Atveras",
+                    "open": "Aizvērts",
+                    "opening": "Aizveras"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Aizvērts",
+                    "closing": "Aizveras",
+                    "open": "Atvērts",
+                    "opening": "Atveras"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertēšanas uzvedība",
-                    "time_close": "Aizvērt laiku",
-                    "time_open": "Atvērtais laiks"
-                },
-                "data_description": {
-                    "inverted": "Šī integrācija seko Vāka vienībai, kur atvērts nozīmē, ka ekrāns tiek ievilkts un aizvērts tiek iegūts ekrāns, tāpat darbojas aizkari un garāžas durvis. Projekcijas ekrāna tas ir pretintuitīvs. Jūs varat mainīt uzvedību.",
-                    "time_close": "Laiks, kas vajadzīgs projektora pacelšanai.",
-                    "time_open": "Laiks, kas nepieciešams, lai atvērtu projektoru pacelt."
-                },
-                "title": "Projektoru pacelšanas opcijas"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertēšanas uzvedība",
-                    "time_close": "Aizvērt laiku",
-                    "time_open": "Atvērtais laiks"
-                },
-                "data_description": {
-                    "inverted": "Šī integrācija seko Vāka vienībai, kur atvērts nozīmē, ka ekrāns tiek ievilkts un aizvērts tiek iegūts ekrāns, tāpat darbojas aizkari un garāžas durvis. Projekcijas ekrāna tas ir pretintuitīvs. Jūs varat mainīt uzvedību.",
-                    "time_close": "Laiks, kas nepieciešams projektora ekrāna aizvēršanai.",
-                    "time_open": "Laiks, kas nepieciešams projektora ekrāna atvēršanai."
-                },
-                "title": "Projektora ekrāna opcijas"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Pieslēguma kļūda"
         }
     },
     "selector": {
         "device_type": {
             "options": {
                 "projector_lift": "Projektora lifts",
-                "projector_screen": "Projektora ekrāns"
+                "projector_screen": "Projekcijas ekrāns"
             }
         }
     }

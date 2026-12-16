@@ -1,40 +1,61 @@
 {
+    "common": {
+        "projector_lift": "投影機升降架",
+        "projector_screen": "投影布幕"
+    },
     "config": {
         "abort": {
-            "already_configured": "裝置已設定"
+            "already_configured": "裝置已經設定完成"
         },
         "error": {
-            "cannot_connect": "連接失敗",
-            "invalid_address": "不合法的地址",
-            "nonexisting_serial_port": "串式劣體不存在",
-            "unknown": "意外錯誤"
+            "cannot_connect": "連線失敗",
+            "invalid_address": "位址無效"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "地址",
-                    "device_type": "裝置類型",
+                    "address": "位址",
                     "inverted": "反轉行為",
-                    "serial_port": "串口",
+                    "serial_port": "序列埠",
                     "time_close": "關閉時間",
                     "time_open": "開啟時間"
                 },
                 "data_description": {
-                    "address": "裝置的 6 個十六進位地址 。",
-                    "inverted": "這項整合遵循了封面實體, 投影屏幕是反直覺的 你可以反轉行為",
-                    "serial_port": "您的裝置連接的序列端口 。",
-                    "time_close": "關閉裝置需要時間",
-                    "time_open": "打開裝置需要時間"
-                }
+                    "address": "裝置的 6 碼十六進位位址。",
+                    "inverted": "此整合遵循捲簾（cover）實體的慣例：開啟表示布幕已收起，關閉表示布幕已放下，與窗簾和車庫門的運作方式相同。對於投影布幕來說，這不太直覺。您可以反轉此行為。",
+                    "serial_port": "裝置所連接的序列埠。",
+                    "time_close": "關閉裝置所需的時間。",
+                    "time_open": "開啟裝置所需的時間。"
+                },
+                "description": "我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！",
+                "title": "重新設定 {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "位址",
+                    "device_type": "裝置類別",
+                    "inverted": "反轉行為",
+                    "serial_port": "序列埠",
+                    "time_close": "關閉時間",
+                    "time_open": "開啟時間"
+                },
+                "data_description": {
+                    "address": "裝置的 6 碼十六進位位址。",
+                    "inverted": "此整合遵循捲簾（cover）實體的慣例：開啟表示布幕已收起，關閉表示布幕已放下，與窗簾和車庫門的運作方式相同。對於投影布幕來說，這不太直覺。您可以反轉此行為。",
+                    "serial_port": "裝置所連接的序列埠。",
+                    "time_close": "關閉裝置所需的時間。",
+                    "time_open": "開啟裝置所需的時間。"
+                },
+                "description": "我在開發與維護此整合上投入了大量時間與心力。如果您覺得它實用，請考慮透過[在 GitHub 上贊助我]({github_sponsors_url})或[請我喝杯咖啡 ☕️]({buymeacoffee_url})來支持它的持續開發。\n\n非常感謝您的支持，這讓我有動力繼續開發與維護此整合！"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "投影機升起"
+            "name": "投影機升降架"
         },
         "projector_screen": {
-            "name": "投影屏"
+            "name": "投影布幕"
         }
     },
     "entity": {
@@ -42,56 +63,47 @@
             "projector_lift": {
                 "state": {
                     "closed": "開啟",
-                    "closing": "開啟",
+                    "closing": "開啟中",
                     "open": "關閉",
-                    "opening": "關閉"
+                    "opening": "關閉中"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "關閉",
+                    "closing": "關閉中",
+                    "open": "開啟",
+                    "opening": "開啟中"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "開啟",
-                    "closing": "開啟",
+                    "closing": "開啟中",
                     "open": "關閉",
-                    "opening": "關閉"
+                    "opening": "關閉中"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "關閉",
+                    "closing": "關閉中",
+                    "open": "開啟",
+                    "opening": "開啟中"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "反轉行為",
-                    "time_close": "關閉時間",
-                    "time_open": "開啟時間"
-                },
-                "data_description": {
-                    "inverted": "這項整合遵循了封面實體, 投影屏幕是反直覺的 你可以反轉行為",
-                    "time_close": "關閉投影機升降機需要時間",
-                    "time_open": "需要時間打開投影機升降機"
-                },
-                "title": "投影機升起選項"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "反轉行為",
-                    "time_close": "關閉時間",
-                    "time_open": "開啟時間"
-                },
-                "data_description": {
-                    "inverted": "這項整合遵循了封面實體, 投影屏幕是反直覺的 你可以反轉行為",
-                    "time_close": "關閉投影機屏幕需要時間",
-                    "time_open": "要打開投影機屏幕需要時間 。"
-                },
-                "title": "投影機螢幕選項"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "連線失敗"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "投影機升起",
-                "projector_screen": "投影屏"
+                "projector_lift": "投影機升降架",
+                "projector_screen": "投影布幕"
             }
         }
     }

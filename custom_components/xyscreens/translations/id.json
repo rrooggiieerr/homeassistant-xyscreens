@@ -1,96 +1,108 @@
 {
+    "common": {
+        "projector_lift": "Lift proyektor",
+        "projector_screen": "Layar proyektor"
+    },
     "config": {
         "abort": {
-            "already_configured": "Perangkat telah dikonfigurasi"
+            "already_configured": "Perangkat sudah dikonfigurasi"
         },
         "error": {
-            "cannot_connect": "Gagal menyambung",
-            "invalid_address": "Alamat tidak valid",
-            "nonexisting_serial_port": "Poort serial tidak ada",
-            "unknown": "Galat tak diharapkan"
+            "cannot_connect": "Gagal terhubung",
+            "invalid_address": "Alamat tidak valid"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Alamat",
+                    "inverted": "Balikkan perilaku",
+                    "serial_port": "Port serial",
+                    "time_close": "Waktu menutup",
+                    "time_open": "Waktu membuka"
+                },
+                "data_description": {
+                    "address": "Alamat heksadesimal 6 karakter dari perangkat.",
+                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar tergulung dan tertutup berarti layar terbentang, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
+                    "serial_port": "Port serial tempat perangkat Anda terhubung.",
+                    "time_close": "Waktu yang dibutuhkan untuk menutup perangkat.",
+                    "time_open": "Waktu yang dibutuhkan untuk membuka perangkat."
+                },
+                "description": "Saya telah mencurahkan banyak waktu dan tenaga untuk mengembangkan dan memelihara integrasi ini. Jika menurut Anda integrasi ini bermanfaat, pertimbangkan untuk mendukung pengembangannya dengan [mensponsori saya di GitHub]({github_sponsors_url}) atau [membelikan saya kopi ☕️]({buymeacoffee_url}).\n\nDukungan Anda sangat saya hargai dan membantu saya tetap termotivasi untuk terus mengembangkan dan memelihara integrasi ini!",
+                "title": "Konfigurasi ulang {title}"
+            },
             "user": {
                 "data": {
                     "address": "Alamat",
-                    "device_type": "Tipe perangkat",
+                    "device_type": "Jenis perangkat",
                     "inverted": "Balikkan perilaku",
                     "serial_port": "Port serial",
-                    "time_close": "Tutup waktu",
-                    "time_open": "Buka waktu"
+                    "time_close": "Waktu menutup",
+                    "time_open": "Waktu membuka"
                 },
                 "data_description": {
-                    "address": "Enam karakter heksadesimal alamat perangkat.",
-                    "inverted": "Integrasi ini mengikuti Cover Entitas, di mana terbuka berarti layar ditarik dan menutup layar diekstrak, cara yang sama tirai dan pintu garasi bekerja. Untuk layar proyeksi ini berlawanan. Kau bisa membalikkan perilakumu.",
-                    "serial_port": "Port serial perangkat Anda terhubung ke.",
+                    "address": "Alamat heksadesimal 6 karakter dari perangkat.",
+                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar tergulung dan tertutup berarti layar terbentang, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
+                    "serial_port": "Port serial tempat perangkat Anda terhubung.",
                     "time_close": "Waktu yang dibutuhkan untuk menutup perangkat.",
                     "time_open": "Waktu yang dibutuhkan untuk membuka perangkat."
-                }
+                },
+                "description": "Saya telah mencurahkan banyak waktu dan tenaga untuk mengembangkan dan memelihara integrasi ini. Jika menurut Anda integrasi ini bermanfaat, pertimbangkan untuk mendukung pengembangannya dengan [mensponsori saya di GitHub]({github_sponsors_url}) atau [membelikan saya kopi ☕️]({buymeacoffee_url}).\n\nDukungan Anda sangat saya hargai dan membantu saya tetap termotivasi untuk terus mengembangkan dan memelihara integrasi ini!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Lift Proyektor"
+            "name": "Lift proyektor"
         },
         "projector_screen": {
-            "name": "Layar Proyektor"
+            "name": "Layar proyektor"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Buka",
+                    "closed": "Terbuka",
                     "closing": "Membuka",
-                    "open": "Tutup",
+                    "open": "Tertutup",
                     "opening": "Menutup"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Tertutup",
+                    "closing": "Menutup",
+                    "open": "Terbuka",
+                    "opening": "Membuka"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Buka",
+                    "closed": "Terbuka",
                     "closing": "Membuka",
-                    "open": "Tutup",
+                    "open": "Tertutup",
                     "opening": "Menutup"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Tertutup",
+                    "closing": "Menutup",
+                    "open": "Terbuka",
+                    "opening": "Membuka"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Balikkan perilaku",
-                    "time_close": "Tutup waktu",
-                    "time_open": "Buka waktu"
-                },
-                "data_description": {
-                    "inverted": "Integrasi ini mengikuti Cover Entitas, di mana terbuka berarti layar ditarik dan menutup layar diekstrak, cara yang sama tirai dan pintu garasi bekerja. Untuk layar proyeksi ini berlawanan. Kau bisa membalikkan perilakumu.",
-                    "time_close": "Waktu yang dibutuhkan untuk menutup lift proyektor.",
-                    "time_open": "Waktu yang dibutuhkan untuk membuka lift proyektor."
-                },
-                "title": "Opsi lift proyektor"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Balikkan perilaku",
-                    "time_close": "Tutup waktu",
-                    "time_open": "Buka waktu"
-                },
-                "data_description": {
-                    "inverted": "Integrasi ini mengikuti Cover Entitas, di mana terbuka berarti layar ditarik dan menutup layar diekstrak, cara yang sama tirai dan pintu garasi bekerja. Untuk layar proyeksi ini berlawanan. Kau bisa membalikkan perilakumu.",
-                    "time_close": "Waktu yang dibutuhkan untuk menutup layar proyektor.",
-                    "time_open": "Waktu yang dibutuhkan untuk membuka layar proyektor."
-                },
-                "title": "Opsi layar proyektor"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Gagal terhubung"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Angkat proyektor",
+                "projector_lift": "Lift proyektor",
                 "projector_screen": "Layar proyektor"
             }
         }

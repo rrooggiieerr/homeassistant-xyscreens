@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Proiektore-igogailua",
+        "projector_screen": "Proiekzio-pantaila"
+    },
     "config": {
         "abort": {
             "already_configured": "Gailua dagoeneko konfiguratuta dago"
         },
         "error": {
-            "cannot_connect": "Huts egin du konektatzean",
-            "invalid_address": "Helbide baliogabea",
-            "nonexisting_serial_port": "Serieko behartsua ez da existitzen",
-            "unknown": "Ustekabeko errorea"
+            "cannot_connect": "Konexioak huts egin du",
+            "invalid_address": "Helbide baliogabea"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Helbidea",
+                    "inverted": "Alderantzikatu portaera",
+                    "serial_port": "Serie-ataka",
+                    "time_close": "Ixteko denbora",
+                    "time_open": "Irekitzeko denbora"
+                },
+                "data_description": {
+                    "address": "Gailuaren 6 karaktereko helbide hamaseitarra.",
+                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila bilduta dagoela, eta itxita pantaila zabalduta dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
+                    "serial_port": "Zure gailua konektatuta dagoen serie-ataka.",
+                    "time_close": "Gailua ixteko behar den denbora.",
+                    "time_open": "Gailua irekitzeko behar den denbora."
+                },
+                "description": "Denbora eta ahalegin handia eskaini diot integrazio hau garatzeari eta mantentzeari. Erabilgarria iruditzen bazaizu, kontuan hartu haren garapen jarraitua babestea, [GitHub-en babestuz]({github_sponsors_url}) edo [kafe bat gonbidatuz ☕️]({buymeacoffee_url}).\n\nAsko eskertzen dut zure laguntza, eta integrazio hau garatzen eta mantentzen jarraitzeko motibatuta egoten laguntzen dit!",
+                "title": "Birkonfiguratu {title}"
+            },
             "user": {
                 "data": {
                     "address": "Helbidea",
                     "device_type": "Gailu mota",
                     "inverted": "Alderantzikatu portaera",
-                    "serial_port": "Serieko ataka",
-                    "time_close": "Itxi ordua",
-                    "time_open": "Ireki ordua"
+                    "serial_port": "Serie-ataka",
+                    "time_close": "Ixteko denbora",
+                    "time_open": "Irekitzeko denbora"
                 },
                 "data_description": {
                     "address": "Gailuaren 6 karaktereko helbide hamaseitarra.",
-                    "inverted": "Integrazio honek Azaleko Entitateari jarraitzen dio, non pantaila atzera bota eta pantaila ixten den, gortinak eta garajeko ateak berdin funtzionatzen duten. Proiekzio-pantaila baterako, hau kontraintuitiboa da. Portaera alda dezakezu.",
-                    "serial_port": "Serieko ataka zure gailua konektatuta dago.",
+                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila bilduta dagoela, eta itxita pantaila zabalduta dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
+                    "serial_port": "Zure gailua konektatuta dagoen serie-ataka.",
                     "time_close": "Gailua ixteko behar den denbora.",
                     "time_open": "Gailua irekitzeko behar den denbora."
-                }
+                },
+                "description": "Denbora eta ahalegin handia eskaini diot integrazio hau garatzeari eta mantentzeari. Erabilgarria iruditzen bazaizu, kontuan hartu haren garapen jarraitua babestea, [GitHub-en babestuz]({github_sponsors_url}) edo [kafe bat gonbidatuz ☕️]({buymeacoffee_url}).\n\nAsko eskertzen dut zure laguntza, eta integrazio hau garatzen eta mantentzen jarraitzeko motibatuta egoten laguntzen dit!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Igogailua"
+            "name": "Proiektore-igogailua"
         },
         "projector_screen": {
-            "name": "Pantaila proiektorea"
+            "name": "Proiekzio-pantaila"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Ireki",
-                    "closing": "Irekiera",
-                    "open": "Itxi",
-                    "opening": "Itxi"
+                    "closed": "Irekita",
+                    "closing": "Irekitzen",
+                    "open": "Itxita",
+                    "opening": "Ixten"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Itxita",
+                    "closing": "Ixten",
+                    "open": "Irekita",
+                    "opening": "Irekitzen"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Ireki",
-                    "closing": "Irekiera",
-                    "open": "Itxi",
-                    "opening": "Itxi"
+                    "closed": "Irekita",
+                    "closing": "Irekitzen",
+                    "open": "Itxita",
+                    "opening": "Ixten"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Itxita",
+                    "closing": "Ixten",
+                    "open": "Irekita",
+                    "opening": "Irekitzen"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Alderantzikatu portaera",
-                    "time_close": "Itxi ordua",
-                    "time_open": "Ireki ordua"
-                },
-                "data_description": {
-                    "inverted": "Integrazio honek Azaleko Entitateari jarraitzen dio, non pantaila atzera bota eta pantaila ixten den, gortinak eta garajeko ateak berdin funtzionatzen duten. Proiekzio-pantaila baterako, hau kontraintuitiboa da. Portaera alda dezakezu.",
-                    "time_close": "Denbora behar da proiektorearen igogailua ixteko.",
-                    "time_open": "Denbora behar da proiektorearen igogailua irekitzeko."
-                },
-                "title": "Igogailuaren aukerak"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Alderantzikatu portaera",
-                    "time_close": "Itxi ordua",
-                    "time_open": "Ireki ordua"
-                },
-                "data_description": {
-                    "inverted": "Integrazio honek Azaleko Entitateari jarraitzen dio, non pantaila atzera bota eta pantaila ixten den, gortinak eta garajeko ateak berdin funtzionatzen duten. Proiekzio-pantaila baterako, hau kontraintuitiboa da. Portaera alda dezakezu.",
-                    "time_close": "Denbora behar da proiektorearen pantaila ixteko.",
-                    "time_open": "Denbora behar da proiektorearen pantaila irekitzeko."
-                },
-                "title": "Pantaila-aukerak"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Konexioak huts egin du"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Igogailua",
-                "projector_screen": "Proiektorearen pantaila"
+                "projector_lift": "Proiektore-igogailua",
+                "projector_screen": "Proiekzio-pantaila"
             }
         }
     }

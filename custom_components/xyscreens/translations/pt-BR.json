@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Elevador de projetor",
+        "projector_screen": "Tela de projeção"
+    },
     "config": {
         "abort": {
             "already_configured": "O dispositivo já está configurado"
         },
         "error": {
             "cannot_connect": "Falha ao conectar",
-            "invalid_address": "Endereço inválido",
-            "nonexisting_serial_port": "O serial pobret não existe",
-            "unknown": "Erro inesperado"
+            "invalid_address": "Endereço inválido"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Endereço",
+                    "inverted": "Inverter comportamento",
+                    "serial_port": "Porta serial",
+                    "time_close": "Tempo de fechamento",
+                    "time_open": "Tempo de abertura"
+                },
+                "data_description": {
+                    "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está recolhida e fechado que a tela está estendida, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
+                    "serial_port": "A porta serial à qual seu dispositivo está conectado.",
+                    "time_close": "Tempo necessário para fechar o dispositivo.",
+                    "time_open": "Tempo necessário para abrir o dispositivo."
+                },
+                "description": "Dediquei muito tempo e esforço ao desenvolvimento e à manutenção desta integração. Se ela for útil para você, considere apoiar seu desenvolvimento contínuo [me patrocinando no GitHub]({github_sponsors_url}) ou [me pagando um café ☕️]({buymeacoffee_url}).\n\nSeu apoio é muito apreciado e me ajuda a manter a motivação para continuar desenvolvendo e mantendo esta integração!",
+                "title": "Reconfigurar {title}"
+            },
             "user": {
                 "data": {
                     "address": "Endereço",
                     "device_type": "Tipo de dispositivo",
-                    "inverted": "Comportamento de inversão",
-                    "serial_port": "Porta de série",
-                    "time_close": "Fechar a hora",
-                    "time_open": "Tempo aberto"
+                    "inverted": "Inverter comportamento",
+                    "serial_port": "Porta serial",
+                    "time_close": "Tempo de fechamento",
+                    "time_open": "Tempo de abertura"
                 },
                 "data_description": {
                     "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integração segue a Entidade de Capa, onde aberto significa que a tela é retraída e fechada a tela é extraída, da mesma forma que cortinas e portas de garagem funcionam. Para uma tela de projeção isso é contraintuitivo. Podes reverter o comportamento.",
-                    "serial_port": "A porta serial a que o seu dispositivo está ligado.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está recolhida e fechado que a tela está estendida, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
+                    "serial_port": "A porta serial à qual seu dispositivo está conectado.",
                     "time_close": "Tempo necessário para fechar o dispositivo.",
                     "time_open": "Tempo necessário para abrir o dispositivo."
-                }
+                },
+                "description": "Dediquei muito tempo e esforço ao desenvolvimento e à manutenção desta integração. Se ela for útil para você, considere apoiar seu desenvolvimento contínuo [me patrocinando no GitHub]({github_sponsors_url}) ou [me pagando um café ☕️]({buymeacoffee_url}).\n\nSeu apoio é muito apreciado e me ajuda a manter a motivação para continuar desenvolvendo e mantendo esta integração!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Elevador do projetor"
+            "name": "Elevador de projetor"
         },
         "projector_screen": {
-            "name": "Tela do projetor"
+            "name": "Tela de projeção"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Abrir",
-                    "closing": "Abertura",
+                    "closed": "Aberto",
+                    "closing": "Abrindo",
                     "open": "Fechado",
                     "opening": "Fechando"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Fechado",
+                    "closing": "Fechando",
+                    "open": "Aberto",
+                    "opening": "Abrindo"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Abrir",
-                    "closing": "Abertura",
+                    "closed": "Aberto",
+                    "closing": "Abrindo",
                     "open": "Fechado",
                     "opening": "Fechando"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Fechado",
+                    "closing": "Fechando",
+                    "open": "Aberto",
+                    "opening": "Abrindo"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Comportamento de inversão",
-                    "time_close": "Fechar a hora",
-                    "time_open": "Tempo aberto"
-                },
-                "data_description": {
-                    "inverted": "Esta integração segue a Entidade de Capa, onde aberto significa que a tela é retraída e fechada a tela é extraída, da mesma forma que cortinas e portas de garagem funcionam. Para uma tela de projeção isso é contraintuitivo. Podes reverter o comportamento.",
-                    "time_close": "Tempo necessário para fechar o elevador do projetor.",
-                    "time_open": "Tempo necessário para abrir o elevador do projetor."
-                },
-                "title": "Opções de elevação do projetor"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Comportamento de inversão",
-                    "time_close": "Fechar a hora",
-                    "time_open": "Tempo aberto"
-                },
-                "data_description": {
-                    "inverted": "Esta integração segue a Entidade de Capa, onde aberto significa que a tela é retraída e fechada a tela é extraída, da mesma forma que cortinas e portas de garagem funcionam. Para uma tela de projeção isso é contraintuitivo. Podes reverter o comportamento.",
-                    "time_close": "Tempo necessário para fechar o ecrã do projector.",
-                    "time_open": "Tempo necessário para abrir a tela do projetor."
-                },
-                "title": "Opções do ecrã do projector"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Falha ao conectar"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Elevador do projetor",
-                "projector_screen": "Tela do projetor"
+                "projector_lift": "Elevador de projetor",
+                "projector_screen": "Tela de projeção"
             }
         }
     }
