@@ -229,14 +229,11 @@ class XYScreensConfigFlow(ConfigFlow, domain=DOMAIN):
             )
 
             if not errors:
-                # Make sure the new serial port + address combination is not already used.
-                for entry in self.hass.config_entries.async_entries(DOMAIN):
-                    if (
-                        entry.entry_id != reconfigure_entry.entry_id
-                        and entry.data.get(CONF_SERIAL_PORT) == serial_port
-                        and entry.data.get(CONF_ADDRESS) == data[CONF_ADDRESS]
-                    ):
-                        return self.async_abort(reason="already_configured")
+                # Make sure the new serial port + address combination is not already
+                # used by another entry. The entry being reconfigured is skipped.
+                self._async_abort_entries_match(
+                    {CONF_SERIAL_PORT: serial_port, CONF_ADDRESS: data[CONF_ADDRESS]}
+                )
 
                 # Keep the entry's existing title instead of regenerating it, so
                 # a title the user customized isn't overwritten on reconfigure.

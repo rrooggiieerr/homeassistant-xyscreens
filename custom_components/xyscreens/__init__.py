@@ -53,9 +53,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: XYScreensConfigEntry) ->
 
 async def async_unload_entry(hass: HomeAssistant, entry: XYScreensConfigEntry) -> None:
     """Unload a config entry."""
-    # It should not be necessary to close the serial port because we close
-    # it after every use in cover.py, i.e. no need to do entry["client"].close()
-
+    # The XYScreens client opens and closes the serial port for every command,
+    # so there is no connection to close.
     await hass.config_entries.async_unload_platforms_or_raise(entry, PLATFORMS)
 
 
