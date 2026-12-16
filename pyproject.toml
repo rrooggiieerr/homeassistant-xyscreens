@@ -33,7 +33,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "xyscreens==1.1.2"
+    "xyscreens==1.1.3"
 ]
 
 [project.urls]
