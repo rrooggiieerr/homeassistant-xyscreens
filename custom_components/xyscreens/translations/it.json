@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Lift per proiettore",
+        "projector_screen": "Telo di proiezione"
+    },
     "config": {
         "abort": {
             "already_configured": "Il dispositivo è già configurato"
         },
         "error": {
-            "cannot_connect": "Non è riuscito a connettersi",
-            "invalid_address": "Indirizzo non valido",
-            "nonexisting_serial_port": "Povero aereo non esiste",
-            "unknown": "Errore inaspettato"
+            "cannot_connect": "Impossibile connettersi",
+            "invalid_address": "Indirizzo non valido"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Indirizzo",
+                    "inverted": "Inverti comportamento",
+                    "serial_port": "Porta seriale",
+                    "time_close": "Tempo di chiusura",
+                    "time_open": "Tempo di apertura"
+                },
+                "data_description": {
+                    "address": "L'indirizzo esadecimale di 6 caratteri del dispositivo.",
+                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è avvolto e chiuso che il telo è srotolato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
+                    "serial_port": "La porta seriale a cui è collegato il dispositivo.",
+                    "time_close": "Tempo necessario per chiudere il dispositivo.",
+                    "time_open": "Tempo necessario per aprire il dispositivo."
+                },
+                "description": "Ho dedicato molto tempo e impegno allo sviluppo e alla manutenzione di questa integrazione. Se la trovi utile, considera di sostenerne lo sviluppo [sponsorizzandomi su GitHub]({github_sponsors_url}) o [offrendomi un caffè ☕️]({buymeacoffee_url}).\n\nIl tuo supporto è molto apprezzato e mi aiuta a restare motivato a continuare a sviluppare e mantenere questa integrazione!",
+                "title": "Riconfigura {title}"
+            },
             "user": {
                 "data": {
                     "address": "Indirizzo",
                     "device_type": "Tipo di dispositivo",
-                    "inverted": "Comportamento invertito",
+                    "inverted": "Inverti comportamento",
                     "serial_port": "Porta seriale",
                     "time_close": "Tempo di chiusura",
-                    "time_open": "Tempo libero"
+                    "time_open": "Tempo di apertura"
                 },
                 "data_description": {
-                    "address": "L'indirizzo esadecimale del carattere 6 del dispositivo.",
-                    "inverted": "Questa integrazione segue il Cover Entity, dove aperto significa che lo schermo viene ritrattato e chiuso lo schermo viene estratto, allo stesso modo le tende e porte garage funzionano. Per uno schermo di proiezione questo è controintuitivo. Puoi invertire il comportamento.",
-                    "serial_port": "La porta seriale a cui il dispositivo è collegato.",
+                    "address": "L'indirizzo esadecimale di 6 caratteri del dispositivo.",
+                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è avvolto e chiuso che il telo è srotolato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
+                    "serial_port": "La porta seriale a cui è collegato il dispositivo.",
                     "time_close": "Tempo necessario per chiudere il dispositivo.",
                     "time_open": "Tempo necessario per aprire il dispositivo."
-                }
+                },
+                "description": "Ho dedicato molto tempo e impegno allo sviluppo e alla manutenzione di questa integrazione. Se la trovi utile, considera di sostenerne lo sviluppo [sponsorizzandomi su GitHub]({github_sponsors_url}) o [offrendomi un caffè ☕️]({buymeacoffee_url}).\n\nIl tuo supporto è molto apprezzato e mi aiuta a restare motivato a continuare a sviluppare e mantenere questa integrazione!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Sollevamento del proiettore"
+            "name": "Lift per proiettore"
         },
         "projector_screen": {
-            "name": "Schermo del proiettore"
+            "name": "Telo di proiezione"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Apri",
-                    "closing": "Apertura",
+                    "closed": "Aperto",
+                    "closing": "In apertura",
                     "open": "Chiuso",
-                    "opening": "Chiusura"
+                    "opening": "In chiusura"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Chiuso",
+                    "closing": "In chiusura",
+                    "open": "Aperto",
+                    "opening": "In apertura"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Apri",
-                    "closing": "Apertura",
+                    "closed": "Aperto",
+                    "closing": "In apertura",
                     "open": "Chiuso",
-                    "opening": "Chiusura"
+                    "opening": "In chiusura"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Chiuso",
+                    "closing": "In chiusura",
+                    "open": "Aperto",
+                    "opening": "In apertura"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Comportamento invertito",
-                    "time_close": "Tempo di chiusura",
-                    "time_open": "Tempo libero"
-                },
-                "data_description": {
-                    "inverted": "Questa integrazione segue il Cover Entity, dove aperto significa che lo schermo viene ritrattato e chiuso lo schermo viene estratto, allo stesso modo le tende e porte garage funzionano. Per uno schermo di proiezione questo è controintuitivo. Puoi invertire il comportamento.",
-                    "time_close": "Il tempo necessario per chiudere l'ascensore del proiettore.",
-                    "time_open": "Tempo necessario per aprire l'ascensore del proiettore."
-                },
-                "title": "Opzioni di sollevamento del proiettore"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Comportamento invertito",
-                    "time_close": "Tempo di chiusura",
-                    "time_open": "Tempo libero"
-                },
-                "data_description": {
-                    "inverted": "Questa integrazione segue il Cover Entity, dove aperto significa che lo schermo viene ritrattato e chiuso lo schermo viene estratto, allo stesso modo le tende e porte garage funzionano. Per uno schermo di proiezione questo è controintuitivo. Puoi invertire il comportamento.",
-                    "time_close": "Il tempo necessario per chiudere lo schermo del proiettore.",
-                    "time_open": "Il tempo necessario per aprire lo schermo del proiettore."
-                },
-                "title": "Opzioni dello schermo del proiettore"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Impossibile connettersi"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Sollevamento del progetto",
-                "projector_screen": "Schermo del proiettore"
+                "projector_lift": "Lift per proiettore",
+                "projector_screen": "Telo di proiezione"
             }
         }
     }

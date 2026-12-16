@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektör asansörü",
+        "projector_screen": "Projeksiyon perdesi"
+    },
     "config": {
         "abort": {
-            "already_configured": "Cihaz zaten yapılandırılmıştır"
+            "already_configured": "Cihaz zaten yapılandırılmış"
         },
         "error": {
-            "cannot_connect": "Bağlanmak için başarısız oldu",
-            "invalid_address": "Geçersiz adres",
-            "nonexisting_serial_port": "Seri zavallıt mevcut değil",
-            "unknown": "Beklenmeyen hata"
+            "cannot_connect": "Bağlanma hatası",
+            "invalid_address": "Geçersiz adres"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adres",
+                    "inverted": "Davranışı tersine çevir",
+                    "serial_port": "Seri port",
+                    "time_close": "Kapanma süresi",
+                    "time_open": "Açılma süresi"
+                },
+                "data_description": {
+                    "address": "Cihazın 6 karakterlik onaltılık adresi.",
+                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin sarılı olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
+                    "serial_port": "Cihazınızın bağlı olduğu seri port.",
+                    "time_close": "Cihazın kapanması için gereken süre.",
+                    "time_open": "Cihazın açılması için gereken süre."
+                },
+                "description": "Bu entegrasyonu geliştirmek ve sürdürmek için çok zaman ve emek harcadım. Faydalı buluyorsanız, [beni GitHub'da sponsorlayarak]({github_sponsors_url}) ya da [bana bir kahve ısmarlayarak ☕️]({buymeacoffee_url}) gelişimini desteklemeyi düşünebilirsiniz.\n\nDesteğiniz için çok teşekkür ederim; bu entegrasyonu geliştirmeye ve sürdürmeye devam etmem için beni motive ediyor!",
+                "title": "Yeniden yapılandır {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adres",
                     "device_type": "Cihaz türü",
-                    "inverted": "Invert behavior",
+                    "inverted": "Davranışı tersine çevir",
                     "serial_port": "Seri port",
-                    "time_close": "Kapanış zamanı",
-                    "time_open": "Açık zaman"
+                    "time_close": "Kapanma süresi",
+                    "time_open": "Açılma süresi"
                 },
                 "data_description": {
-                    "address": "Cihazın 6 karakteri hexadecimal adresi.",
-                    "inverted": "Bu entegrasyon, Kapak Entity'yi takip eder, nerede açık ekran geri çekilir ve ekranı kapatılır, aynı şekilde perdeler ve garaj kapıları çalışır. Bir projeksiyon ekranı için bu karşıt. Davranışı tersine çevirebilirsiniz.",
-                    "serial_port": "Seri port your device is connection to.",
-                    "time_close": "Cihazı kapatmak için zamana ihtiyaç vardı.",
-                    "time_open": "Cihazı açmak için zaman gerekiyordu."
-                }
+                    "address": "Cihazın 6 karakterlik onaltılık adresi.",
+                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin sarılı olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
+                    "serial_port": "Cihazınızın bağlı olduğu seri port.",
+                    "time_close": "Cihazın kapanması için gereken süre.",
+                    "time_open": "Cihazın açılması için gereken süre."
+                },
+                "description": "Bu entegrasyonu geliştirmek ve sürdürmek için çok zaman ve emek harcadım. Faydalı buluyorsanız, [beni GitHub'da sponsorlayarak]({github_sponsors_url}) ya da [bana bir kahve ısmarlayarak ☕️]({buymeacoffee_url}) gelişimini desteklemeyi düşünebilirsiniz.\n\nDesteğiniz için çok teşekkür ederim; bu entegrasyonu geliştirmeye ve sürdürmeye devam etmem için beni motive ediyor!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektör Asansörü"
+            "name": "Projektör asansörü"
         },
         "projector_screen": {
-            "name": "Projector Ekran"
+            "name": "Projeksiyon perdesi"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Open Open Open Open",
-                    "closing": "Açılış",
-                    "open": "Kapalı Kapalı Kapalı Kapalı Kapalı",
-                    "opening": "Kapanış"
+                    "closed": "Açık",
+                    "closing": "Açılıyor",
+                    "open": "Kapalı",
+                    "opening": "Kapanıyor"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Kapalı",
+                    "closing": "Kapanıyor",
+                    "open": "Açık",
+                    "opening": "Açılıyor"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Open Open Open Open",
-                    "closing": "Açılış",
-                    "open": "Kapalı Kapalı Kapalı Kapalı Kapalı",
-                    "opening": "Kapanış"
+                    "closed": "Açık",
+                    "closing": "Açılıyor",
+                    "open": "Kapalı",
+                    "opening": "Kapanıyor"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Kapalı",
+                    "closing": "Kapanıyor",
+                    "open": "Açık",
+                    "opening": "Açılıyor"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invert behavior",
-                    "time_close": "Kapanış zamanı",
-                    "time_open": "Açık zaman"
-                },
-                "data_description": {
-                    "inverted": "Bu entegrasyon, Kapak Entity'yi takip eder, nerede açık ekran geri çekilir ve ekranı kapatılır, aynı şekilde perdeler ve garaj kapıları çalışır. Bir projeksiyon ekranı için bu karşıt. Davranışı tersine çevirebilirsiniz.",
-                    "time_close": "Saat projektör asansörü kapatmak için gerekliydi.",
-                    "time_open": "Saat projektör asansörü açmak için gerekiyordu."
-                },
-                "title": "Projector asansör seçenekleri"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invert behavior",
-                    "time_close": "Kapanış zamanı",
-                    "time_open": "Açık zaman"
-                },
-                "data_description": {
-                    "inverted": "Bu entegrasyon, Kapak Entity'yi takip eder, nerede açık ekran geri çekilir ve ekranı kapatılır, aynı şekilde perdeler ve garaj kapıları çalışır. Bir projeksiyon ekranı için bu karşıt. Davranışı tersine çevirebilirsiniz.",
-                    "time_close": "Saat projektör ekranını kapatmak için gerekliydi.",
-                    "time_open": "Saat projektör ekranını açmak için gerekiyordu."
-                },
-                "title": "Projector ekran seçenekleri"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Bağlanma hatası"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projector asansör",
-                "projector_screen": "Projector ekran"
+                "projector_lift": "Projektör asansörü",
+                "projector_screen": "Projeksiyon perdesi"
             }
         }
     }

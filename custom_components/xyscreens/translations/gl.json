@@ -1,40 +1,61 @@
 {
+    "common": {
+        "projector_lift": "Elevador de proxector",
+        "projector_screen": "Pantalla de proxección"
+    },
     "config": {
         "abort": {
             "already_configured": "O dispositivo xa está configurado"
         },
         "error": {
             "cannot_connect": "Non se puido conectar",
-            "invalid_address": "Enderezo non válido",
-            "nonexisting_serial_port": "Serial Poort non existe",
-            "unknown": "Erro inesperado"
+            "invalid_address": "Enderezo non válido"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "dirección",
-                    "device_type": "Tipo de dispositivo",
+                    "address": "Enderezo",
                     "inverted": "Inverter o comportamento",
-                    "serial_port": "Porto Serial",
-                    "time_close": "Tempo próximo",
-                    "time_open": "Tempo aberto"
+                    "serial_port": "Porto serie",
+                    "time_close": "Tempo de peche",
+                    "time_open": "Tempo de apertura"
                 },
                 "data_description": {
-                    "address": "O enderezo hexadecimal de 6 caracteres do dispositivo",
-                    "inverted": "Esta integración segue a Cover Entity, onde se retrae a pantalla e se pecha a pantalla, do mesmo xeito que as cortinas e as portas de garaxe funcionan. Para unha pantalla de proxección é contraintuitivo. Podemos reverter o comportamento.",
-                    "serial_port": "O porto de serie do seu dispositivo está conectado.",
+                    "address": "O enderezo hexadecimal de 6 caracteres do dispositivo.",
+                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está recollida e pechado que a pantalla está despregada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
+                    "serial_port": "O porto serie ao que está conectado o teu dispositivo.",
                     "time_close": "Tempo necesario para pechar o dispositivo.",
                     "time_open": "Tempo necesario para abrir o dispositivo."
-                }
+                },
+                "description": "Dediquei moito tempo e esforzo a desenvolver e manter esta integración. Se che resulta útil, considera apoiar o seu desenvolvemento continuo [patrocinándome en GitHub]({github_sponsors_url}) ou [convidándome a un café ☕️]({buymeacoffee_url}).\n\nAgradezo moito o teu apoio, que me axuda a manterme motivado para seguir desenvolvendo e mantendo esta integración!",
+                "title": "Reconfigurar {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Enderezo",
+                    "device_type": "Tipo de dispositivo",
+                    "inverted": "Inverter o comportamento",
+                    "serial_port": "Porto serie",
+                    "time_close": "Tempo de peche",
+                    "time_open": "Tempo de apertura"
+                },
+                "data_description": {
+                    "address": "O enderezo hexadecimal de 6 caracteres do dispositivo.",
+                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está recollida e pechado que a pantalla está despregada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
+                    "serial_port": "O porto serie ao que está conectado o teu dispositivo.",
+                    "time_close": "Tempo necesario para pechar o dispositivo.",
+                    "time_open": "Tempo necesario para abrir o dispositivo."
+                },
+                "description": "Dediquei moito tempo e esforzo a desenvolver e manter esta integración. Se che resulta útil, considera apoiar o seu desenvolvemento continuo [patrocinándome en GitHub]({github_sponsors_url}) ou [convidándome a un café ☕️]({buymeacoffee_url}).\n\nAgradezo moito o teu apoio, que me axuda a manterme motivado para seguir desenvolvendo e mantendo esta integración!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Proxecto Lift"
+            "name": "Elevador de proxector"
         },
         "projector_screen": {
-            "name": "Screen Projector"
+            "name": "Pantalla de proxección"
         }
     },
     "entity": {
@@ -42,56 +63,47 @@
             "projector_lift": {
                 "state": {
                     "closed": "Aberto",
-                    "closing": "Inauguración",
+                    "closing": "Abrindo",
                     "open": "Pechado",
-                    "opening": "Clausura"
+                    "opening": "Pechando"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Pechado",
+                    "closing": "Pechando",
+                    "open": "Aberto",
+                    "opening": "Abrindo"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "Aberto",
-                    "closing": "Inauguración",
+                    "closing": "Abrindo",
                     "open": "Pechado",
-                    "opening": "Clausura"
+                    "opening": "Pechando"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Pechado",
+                    "closing": "Pechando",
+                    "open": "Aberto",
+                    "opening": "Abrindo"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Inverter o comportamento",
-                    "time_close": "Tempo próximo",
-                    "time_open": "Tempo aberto"
-                },
-                "data_description": {
-                    "inverted": "Esta integración segue a Cover Entity, onde se retrae a pantalla e se pecha a pantalla, do mesmo xeito que as cortinas e as portas de garaxe funcionan. Para unha pantalla de proxección é contraintuitivo. Podemos reverter o comportamento.",
-                    "time_close": "Tempo necesario para pechar o ascensor.",
-                    "time_open": "Tempo necesario para abrir o ascensor."
-                },
-                "title": "Opcións de ascensor"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Inverter o comportamento",
-                    "time_close": "Tempo próximo",
-                    "time_open": "Tempo aberto"
-                },
-                "data_description": {
-                    "inverted": "Esta integración segue a Cover Entity, onde se retrae a pantalla e se pecha a pantalla, do mesmo xeito que as cortinas e as portas de garaxe funcionan. Para unha pantalla de proxección é contraintuitivo. Podemos reverter o comportamento.",
-                    "time_close": "Tempo necesario para pechar a pantalla.",
-                    "time_open": "Tempo necesario para abrir a pantalla."
-                },
-                "title": "Opcións de pantalla"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Non se puido conectar"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Proxecto de ascensor",
-                "projector_screen": "Pantalla de proxecto"
+                "projector_lift": "Elevador de proxector",
+                "projector_screen": "Pantalla de proxección"
             }
         }
     }

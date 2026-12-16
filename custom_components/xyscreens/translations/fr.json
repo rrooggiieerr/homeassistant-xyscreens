@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Ascenseur de vidéoprojecteur",
+        "projector_screen": "Écran de projection"
+    },
     "config": {
         "abort": {
-            "already_configured": "Le périphérique est déjà configuré"
+            "already_configured": "L'appareil est déjà configuré"
         },
         "error": {
-            "cannot_connect": "Impossible de se connecter",
-            "invalid_address": "Adresse non valide",
-            "nonexisting_serial_port": "Il n'existe pas de serial poidt",
-            "unknown": "Erreur inattendue"
+            "cannot_connect": "Échec de la connexion",
+            "invalid_address": "Adresse non valide"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
                     "address": "Adresse",
-                    "device_type": "Type de périphérique",
-                    "inverted": "Comportement inverse",
+                    "inverted": "Inverser le comportement",
                     "serial_port": "Port série",
-                    "time_close": "Temps de fermeture",
-                    "time_open": "Heure ouverte"
+                    "time_close": "Durée de fermeture",
+                    "time_open": "Durée d'ouverture"
                 },
                 "data_description": {
-                    "address": "L'adresse hexadécimal de 6 caractères du dispositif.",
-                    "inverted": "Cette intégration suit l'entité de couverture, où ouvert signifie que l'écran est rétracté et fermé l'écran est extrait, de la même manière que les rideaux et les portes de garage fonctionnent. Pour un écran de projection c'est contre-intuitif. Vous pouvez inverser le comportement.",
+                    "address": "L'adresse hexadécimale à 6 caractères de l'appareil.",
+                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est enroulé et fermé que l'écran est déroulé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
                     "serial_port": "Le port série auquel votre appareil est connecté.",
                     "time_close": "Temps nécessaire pour fermer l'appareil.",
                     "time_open": "Temps nécessaire pour ouvrir l'appareil."
-                }
+                },
+                "description": "J'ai consacré beaucoup de temps et d'efforts au développement et à la maintenance de cette intégration. Si elle vous est utile, pensez à soutenir son développement en [me sponsorisant sur GitHub]({github_sponsors_url}) ou en [m'offrant un café ☕️]({buymeacoffee_url}).\n\nVotre soutien est très apprécié et m'aide à rester motivé pour continuer à développer et à maintenir cette intégration !",
+                "title": "Reconfigurer {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Adresse",
+                    "device_type": "Type d'appareil",
+                    "inverted": "Inverser le comportement",
+                    "serial_port": "Port série",
+                    "time_close": "Durée de fermeture",
+                    "time_open": "Durée d'ouverture"
+                },
+                "data_description": {
+                    "address": "L'adresse hexadécimale à 6 caractères de l'appareil.",
+                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est enroulé et fermé que l'écran est déroulé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
+                    "serial_port": "Le port série auquel votre appareil est connecté.",
+                    "time_close": "Temps nécessaire pour fermer l'appareil.",
+                    "time_open": "Temps nécessaire pour ouvrir l'appareil."
+                },
+                "description": "J'ai consacré beaucoup de temps et d'efforts au développement et à la maintenance de cette intégration. Si elle vous est utile, pensez à soutenir son développement en [me sponsorisant sur GitHub]({github_sponsors_url}) ou en [m'offrant un café ☕️]({buymeacoffee_url}).\n\nVotre soutien est très apprécié et m'aide à rester motivé pour continuer à développer et à maintenir cette intégration !"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Soulève-projecteur"
+            "name": "Ascenseur de vidéoprojecteur"
         },
         "projector_screen": {
-            "name": "Écran du projecteur"
+            "name": "Écran de projection"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Ouvrir",
+                    "closed": "Ouvert",
                     "closing": "Ouverture",
                     "open": "Fermé",
-                    "opening": "Clôture"
+                    "opening": "Fermeture"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Fermé",
+                    "closing": "Fermeture",
+                    "open": "Ouvert",
+                    "opening": "Ouverture"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Ouvrir",
+                    "closed": "Ouvert",
                     "closing": "Ouverture",
                     "open": "Fermé",
-                    "opening": "Clôture"
+                    "opening": "Fermeture"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Fermé",
+                    "closing": "Fermeture",
+                    "open": "Ouvert",
+                    "opening": "Ouverture"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Comportement inverse",
-                    "time_close": "Temps de fermeture",
-                    "time_open": "Heure ouverte"
-                },
-                "data_description": {
-                    "inverted": "Cette intégration suit l'entité de couverture, où ouvert signifie que l'écran est rétracté et fermé l'écran est extrait, de la même manière que les rideaux et les portes de garage fonctionnent. Pour un écran de projection c'est contre-intuitif. Vous pouvez inverser le comportement.",
-                    "time_close": "Temps nécessaire pour fermer l'ascenseur du projecteur.",
-                    "time_open": "Temps nécessaire pour ouvrir l'ascenseur du projecteur."
-                },
-                "title": "Options de levage du projecteur"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Comportement inverse",
-                    "time_close": "Temps de fermeture",
-                    "time_open": "Heure ouverte"
-                },
-                "data_description": {
-                    "inverted": "Cette intégration suit l'entité de couverture, où ouvert signifie que l'écran est rétracté et fermé l'écran est extrait, de la même manière que les rideaux et les portes de garage fonctionnent. Pour un écran de projection c'est contre-intuitif. Vous pouvez inverser le comportement.",
-                    "time_close": "Temps nécessaire pour fermer l'écran du projecteur.",
-                    "time_open": "Temps nécessaire pour ouvrir l'écran du projecteur."
-                },
-                "title": "Options d'écran du projecteur"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Échec de la connexion"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projecteur",
-                "projector_screen": "Écran du projecteur"
+                "projector_lift": "Ascenseur de vidéoprojecteur",
+                "projector_screen": "Écran de projection"
             }
         }
     }

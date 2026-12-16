@@ -1,40 +1,61 @@
 {
+    "common": {
+        "projector_lift": "Elevador de proyector",
+        "projector_screen": "Pantalla de proyección"
+    },
     "config": {
         "abort": {
             "already_configured": "El dispositivo ya está configurado"
         },
         "error": {
             "cannot_connect": "No se pudo conectar",
-            "invalid_address": "Dirección inválida",
-            "nonexisting_serial_port": "El pobre en serie no existe",
-            "unknown": "Error inesperado"
+            "invalid_address": "Dirección no válida"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Dirección",
+                    "inverted": "Invertir comportamiento",
+                    "serial_port": "Puerto serial",
+                    "time_close": "Tiempo de cierre",
+                    "time_open": "Tiempo de apertura"
+                },
+                "data_description": {
+                    "address": "La dirección hexadecimal de 6 caracteres del dispositivo.",
+                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está recogida y cerrado que la pantalla está desplegada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
+                    "serial_port": "El puerto serial al que está conectado tu dispositivo.",
+                    "time_close": "Tiempo necesario para cerrar el dispositivo.",
+                    "time_open": "Tiempo necesario para abrir el dispositivo."
+                },
+                "description": "He dedicado mucho tiempo y esfuerzo a desarrollar y mantener esta integración. Si te resulta útil, considera apoyar su desarrollo continuo [patrocinándome en GitHub]({github_sponsors_url}) o [invitándome un café ☕️]({buymeacoffee_url}).\n\n¡Agradezco mucho tu apoyo, que me ayuda a mantenerme motivado para seguir desarrollando y manteniendo esta integración!",
+                "title": "Volver a configurar {title}"
+            },
             "user": {
                 "data": {
                     "address": "Dirección",
                     "device_type": "Tipo de dispositivo",
-                    "inverted": "Invertir el comportamiento",
-                    "serial_port": "Puerto de serie",
-                    "time_close": "Hora de cerrar",
-                    "time_open": "Tiempo abierto"
+                    "inverted": "Invertir comportamiento",
+                    "serial_port": "Puerto serial",
+                    "time_close": "Tiempo de cierre",
+                    "time_open": "Tiempo de apertura"
                 },
                 "data_description": {
                     "address": "La dirección hexadecimal de 6 caracteres del dispositivo.",
-                    "inverted": "Esta integración sigue la Entidad Cubierta, donde la pantalla se retrae y cierra la pantalla se extrae, de la misma manera que funcionan las cortinas y las puertas del garaje. Para una pantalla de proyección esto es contraintuitivo. Puedes revertir el comportamiento.",
-                    "serial_port": "El puerto de serie al que está conectado tu dispositivo.",
+                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está recogida y cerrado que la pantalla está desplegada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
+                    "serial_port": "El puerto serial al que está conectado tu dispositivo.",
                     "time_close": "Tiempo necesario para cerrar el dispositivo.",
                     "time_open": "Tiempo necesario para abrir el dispositivo."
-                }
+                },
+                "description": "He dedicado mucho tiempo y esfuerzo a desarrollar y mantener esta integración. Si te resulta útil, considera apoyar su desarrollo continuo [patrocinándome en GitHub]({github_sponsors_url}) o [invitándome un café ☕️]({buymeacoffee_url}).\n\n¡Agradezco mucho tu apoyo, que me ayuda a mantenerme motivado para seguir desarrollando y manteniendo esta integración!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Levante del proyector"
+            "name": "Elevador de proyector"
         },
         "projector_screen": {
-            "name": "Pantalla de proyector"
+            "name": "Pantalla de proyección"
         }
     },
     "entity": {
@@ -42,56 +63,47 @@
             "projector_lift": {
                 "state": {
                     "closed": "Abierto",
-                    "closing": "Apertura",
+                    "closing": "Abriendo",
                     "open": "Cerrado",
-                    "opening": "Clausura"
+                    "opening": "Cerrando"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Cerrado",
+                    "closing": "Cerrando",
+                    "open": "Abierto",
+                    "opening": "Abriendo"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "Abierto",
-                    "closing": "Apertura",
+                    "closing": "Abriendo",
                     "open": "Cerrado",
-                    "opening": "Clausura"
+                    "opening": "Cerrando"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Cerrado",
+                    "closing": "Cerrando",
+                    "open": "Abierto",
+                    "opening": "Abriendo"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertir el comportamiento",
-                    "time_close": "Hora de cerrar",
-                    "time_open": "Tiempo abierto"
-                },
-                "data_description": {
-                    "inverted": "Esta integración sigue la Entidad Cubierta, donde la pantalla se retrae y cierra la pantalla se extrae, de la misma manera que funcionan las cortinas y las puertas del garaje. Para una pantalla de proyección esto es contraintuitivo. Puedes revertir el comportamiento.",
-                    "time_close": "Tiempo necesario para cerrar el ascensor del proyector.",
-                    "time_open": "Tiempo necesario para abrir el ascensor del proyector."
-                },
-                "title": "Opciones de elevación del proyector"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertir el comportamiento",
-                    "time_close": "Hora de cerrar",
-                    "time_open": "Tiempo abierto"
-                },
-                "data_description": {
-                    "inverted": "Esta integración sigue la Entidad Cubierta, donde la pantalla se retrae y cierra la pantalla se extrae, de la misma manera que funcionan las cortinas y las puertas del garaje. Para una pantalla de proyección esto es contraintuitivo. Puedes revertir el comportamiento.",
-                    "time_close": "Tiempo necesario para cerrar la pantalla del proyector.",
-                    "time_open": "Tiempo necesario para abrir la pantalla del proyector."
-                },
-                "title": "Opciones de pantalla del proyector"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "No se pudo conectar"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Ascensor de proyector",
-                "projector_screen": "Pantalla del proyector"
+                "projector_lift": "Elevador de proyector",
+                "projector_screen": "Pantalla de proyección"
             }
         }
     }

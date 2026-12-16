@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektorový výtah",
+        "projector_screen": "Projekční plátno"
+    },
     "config": {
         "abort": {
-            "already_configured": "Zařízení je již nakonfigurováno"
+            "already_configured": "Zařízení je již nastaveno"
         },
         "error": {
             "cannot_connect": "Nepodařilo se připojit",
-            "invalid_address": "Neplatná adresa",
-            "nonexisting_serial_port": "Sériový poort neexistuje",
-            "unknown": "Neočekávaná chyba"
+            "invalid_address": "Neplatná adresa"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresa",
+                    "inverted": "Obrátit chování",
+                    "serial_port": "Sériový port",
+                    "time_close": "Doba zavírání",
+                    "time_open": "Doba otevírání"
+                },
+                "data_description": {
+                    "address": "Šestiznaková hexadecimální adresa zařízení.",
+                    "inverted": "Tato integrace se řídí entitou krytu (cover), kde otevřeno znamená, že je plátno svinuté, a zavřeno, že je plátno spuštěné, stejně jako u závěsů a garážových vrat. U projekčního plátna je to neintuitivní. Chování můžete obrátit.",
+                    "serial_port": "Sériový port, ke kterému je zařízení připojeno.",
+                    "time_close": "Doba potřebná k zavření zařízení.",
+                    "time_open": "Doba potřebná k otevření zařízení."
+                },
+                "description": "Do vývoje a údržby této integrace jsem vložil spoustu času a úsilí. Pokud je pro vás užitečná, zvažte prosím podporu jejího dalšího vývoje tím, že [mě budete sponzorovat na GitHubu]({github_sponsors_url}) nebo [mi koupíte kávu ☕️]({buymeacoffee_url}).\n\nVaší podpory si velmi vážím a pomáhá mi zůstat motivovaný k dalšímu vývoji a údržbě této integrace!",
+                "title": "Přenastavit {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresa",
                     "device_type": "Typ zařízení",
-                    "inverted": "Invertní chování",
+                    "inverted": "Obrátit chování",
                     "serial_port": "Sériový port",
-                    "time_close": "Zavřít čas",
-                    "time_open": "Otevírací doba"
+                    "time_close": "Doba zavírání",
+                    "time_open": "Doba otevírání"
                 },
                 "data_description": {
-                    "address": "Šestimístná hexadecimální adresa zařízení.",
-                    "inverted": "Tato integrace navazuje na Cover Entitle, kde otevřené znamená, že obrazovka je zasunutá a zavřená obrazovka je extrahována, stejně jako závěsy a garážová vrata fungují. Pro projekční plátno je to kontraintuitivní. Můžete zvrátit chování.",
-                    "serial_port": "Sériový port, ke kterému je vaše zařízení připojeno.",
-                    "time_close": "Čas potřebný k uzavření zařízení.",
-                    "time_open": "Čas potřebný k otevření zařízení."
-                }
+                    "address": "Šestiznaková hexadecimální adresa zařízení.",
+                    "inverted": "Tato integrace se řídí entitou krytu (cover), kde otevřeno znamená, že je plátno svinuté, a zavřeno, že je plátno spuštěné, stejně jako u závěsů a garážových vrat. U projekčního plátna je to neintuitivní. Chování můžete obrátit.",
+                    "serial_port": "Sériový port, ke kterému je zařízení připojeno.",
+                    "time_close": "Doba potřebná k zavření zařízení.",
+                    "time_open": "Doba potřebná k otevření zařízení."
+                },
+                "description": "Do vývoje a údržby této integrace jsem vložil spoustu času a úsilí. Pokud je pro vás užitečná, zvažte prosím podporu jejího dalšího vývoje tím, že [mě budete sponzorovat na GitHubu]({github_sponsors_url}) nebo [mi koupíte kávu ☕️]({buymeacoffee_url}).\n\nVaší podpory si velmi vážím a pomáhá mi zůstat motivovaný k dalšímu vývoji a údržbě této integrace!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Výtah projektoru"
+            "name": "Projektorový výtah"
         },
         "projector_screen": {
-            "name": "Screen projektoru"
+            "name": "Projekční plátno"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Otevřít",
-                    "closing": "Otevírání",
+                    "closed": "Otevřeno",
+                    "closing": "Otevírá se",
                     "open": "Zavřeno",
-                    "opening": "Ukončení"
+                    "opening": "Zavírá se"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Zavřeno",
+                    "closing": "Zavírá se",
+                    "open": "Otevřeno",
+                    "opening": "Otevírá se"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Otevřít",
-                    "closing": "Otevírání",
+                    "closed": "Otevřeno",
+                    "closing": "Otevírá se",
                     "open": "Zavřeno",
-                    "opening": "Ukončení"
+                    "opening": "Zavírá se"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Zavřeno",
+                    "closing": "Zavírá se",
+                    "open": "Otevřeno",
+                    "opening": "Otevírá se"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertní chování",
-                    "time_close": "Zavřít čas",
-                    "time_open": "Otevírací doba"
-                },
-                "data_description": {
-                    "inverted": "Tato integrace navazuje na Cover Entitle, kde otevřené znamená, že obrazovka je zasunutá a zavřená obrazovka je extrahována, stejně jako závěsy a garážová vrata fungují. Pro projekční plátno je to kontraintuitivní. Můžete zvrátit chování.",
-                    "time_close": "Čas potřebný k uzavření výtahu projektoru.",
-                    "time_open": "Čas potřebný k otevření výtahu."
-                },
-                "title": "Možnosti zdvihu projektoru"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertní chování",
-                    "time_close": "Zavřít čas",
-                    "time_open": "Otevírací doba"
-                },
-                "data_description": {
-                    "inverted": "Tato integrace navazuje na Cover Entitle, kde otevřené znamená, že obrazovka je zasunutá a zavřená obrazovka je extrahována, stejně jako závěsy a garážová vrata fungují. Pro projekční plátno je to kontraintuitivní. Můžete zvrátit chování.",
-                    "time_close": "Čas potřebný k uzavření projektoru.",
-                    "time_open": "Čas potřebný k otevření projektoru."
-                },
-                "title": "Možnosti projektoru obrazovky"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Nepodařilo se připojit"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Výtah projektoru",
-                "projector_screen": "Projektor obrazovky"
+                "projector_lift": "Projektorový výtah",
+                "projector_screen": "Projekční plátno"
             }
         }
     }

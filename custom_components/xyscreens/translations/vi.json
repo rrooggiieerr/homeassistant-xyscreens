@@ -1,40 +1,61 @@
 {
+    "common": {
+        "projector_lift": "Thang nâng máy chiếu",
+        "projector_screen": "Màn chiếu"
+    },
     "config": {
         "abort": {
-            "already_configured": "Thiết bị đã cấu hình"
+            "already_configured": "Thiết bị đã được cấu hình"
         },
         "error": {
-            "cannot_connect": "Lỗi kết nối",
-            "invalid_address": "Địa chỉ không hợp lệ",
-            "nonexisting_serial_port": "Lỗi nối tiếp không tồn tại",
-            "unknown": "Lỗi bất ngờ"
+            "cannot_connect": "Kết nối thất bại",
+            "invalid_address": "Địa chỉ không hợp lệ"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
                     "address": "Địa chỉ",
-                    "device_type": "Kiểu thiết bị",
-                    "inverted": "Comment",
-                    "serial_port": "Cổng nối tiếp",
-                    "time_close": "Đóng",
+                    "inverted": "Đảo ngược hành vi",
+                    "serial_port": "Đường dẫn thiết bị nối tiếp",
+                    "time_close": "Thời gian đóng",
                     "time_open": "Thời gian mở"
                 },
                 "data_description": {
-                    "address": "6 chữ thập lục phân của thiết bị.",
-                    "inverted": "Sự kết hợp này theo các Entity cover Entity, nơi mở nghĩa là màn hình được rút lại và đóng lại màn hình được chiết xuất, cũng giống như những tấm màn và cửa gara làm việc. Đối với một màn hình phản chiếu đây là phản trực quan. Anh có thể đảo ngược hành vi.",
-                    "serial_port": "Cổng nối tiếp thiết bị của bạn được kết nối.",
-                    "time_close": "Cần thời gian để đóng thiết bị lại.",
-                    "time_open": "Cần thời gian để mở thiết bị."
-                }
+                    "address": "Địa chỉ thập lục phân gồm 6 ký tự của thiết bị.",
+                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được cuộn lên và đóng nghĩa là màn được thả xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
+                    "serial_port": "Cổng nối tiếp mà thiết bị của bạn được kết nối.",
+                    "time_close": "Thời gian cần để đóng thiết bị.",
+                    "time_open": "Thời gian cần để mở thiết bị."
+                },
+                "description": "Tôi đã dành rất nhiều thời gian và công sức để phát triển và duy trì tích hợp này. Nếu bạn thấy nó hữu ích, hãy cân nhắc ủng hộ việc tiếp tục phát triển bằng cách [tài trợ cho tôi trên GitHub]({github_sponsors_url}) hoặc [mời tôi một ly cà phê ☕️]({buymeacoffee_url}).\n\nSự ủng hộ của bạn rất đáng quý và giúp tôi có thêm động lực để tiếp tục phát triển và duy trì tích hợp này!",
+                "title": "Cấu hình lại {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Địa chỉ",
+                    "device_type": "Loại thiết bị",
+                    "inverted": "Đảo ngược hành vi",
+                    "serial_port": "Đường dẫn thiết bị nối tiếp",
+                    "time_close": "Thời gian đóng",
+                    "time_open": "Thời gian mở"
+                },
+                "data_description": {
+                    "address": "Địa chỉ thập lục phân gồm 6 ký tự của thiết bị.",
+                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được cuộn lên và đóng nghĩa là màn được thả xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
+                    "serial_port": "Cổng nối tiếp mà thiết bị của bạn được kết nối.",
+                    "time_close": "Thời gian cần để đóng thiết bị.",
+                    "time_open": "Thời gian cần để mở thiết bị."
+                },
+                "description": "Tôi đã dành rất nhiều thời gian và công sức để phát triển và duy trì tích hợp này. Nếu bạn thấy nó hữu ích, hãy cân nhắc ủng hộ việc tiếp tục phát triển bằng cách [tài trợ cho tôi trên GitHub]({github_sponsors_url}) hoặc [mời tôi một ly cà phê ☕️]({buymeacoffee_url}).\n\nSự ủng hộ của bạn rất đáng quý và giúp tôi có thêm động lực để tiếp tục phát triển và duy trì tích hợp này!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Nâng màn hình"
+            "name": "Thang nâng máy chiếu"
         },
         "projector_screen": {
-            "name": "Màn hình Đối chiếu"
+            "name": "Màn chiếu"
         }
     },
     "entity": {
@@ -42,56 +63,47 @@
             "projector_lift": {
                 "state": {
                     "closed": "Mở",
-                    "closing": "Mở",
-                    "open": "Đóng cửa",
-                    "opening": "Đóng"
+                    "closing": "Đang mở",
+                    "open": "Đóng",
+                    "opening": "Đang đóng"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Đóng",
+                    "closing": "Đang đóng",
+                    "open": "Mở",
+                    "opening": "Đang mở"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "Mở",
-                    "closing": "Mở",
-                    "open": "Đóng cửa",
-                    "opening": "Đóng"
+                    "closing": "Đang mở",
+                    "open": "Đóng",
+                    "opening": "Đang đóng"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Đóng",
+                    "closing": "Đang đóng",
+                    "open": "Mở",
+                    "opening": "Đang mở"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Comment",
-                    "time_close": "Đóng",
-                    "time_open": "Thời gian mở"
-                },
-                "data_description": {
-                    "inverted": "Sự kết hợp này theo các Entity cover Entity, nơi mở nghĩa là màn hình được rút lại và đóng lại màn hình được chiết xuất, cũng giống như những tấm màn và cửa gara làm việc. Đối với một màn hình phản chiếu đây là phản trực quan. Anh có thể đảo ngược hành vi.",
-                    "time_close": "Cần thời gian để đóng thang máy.",
-                    "time_open": "Cần thời gian để mở máy chiếu."
-                },
-                "title": "Tùy chọn nâng màn hình"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Comment",
-                    "time_close": "Đóng",
-                    "time_open": "Thời gian mở"
-                },
-                "data_description": {
-                    "inverted": "Sự kết hợp này theo các Entity cover Entity, nơi mở nghĩa là màn hình được rút lại và đóng lại màn hình được chiết xuất, cũng giống như những tấm màn và cửa gara làm việc. Đối với một màn hình phản chiếu đây là phản trực quan. Anh có thể đảo ngược hành vi.",
-                    "time_close": "Cần thời gian để đóng màn hình máy chiếu.",
-                    "time_open": "Cần thời gian để mở màn hình máy chiếu."
-                },
-                "title": "Tùy chọn màn hình chương trình"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Kết nối thất bại"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Nâng máy chiếu phim",
-                "projector_screen": "Màn hình Hiển thị"
+                "projector_lift": "Thang nâng máy chiếu",
+                "projector_screen": "Màn chiếu"
             }
         }
     }

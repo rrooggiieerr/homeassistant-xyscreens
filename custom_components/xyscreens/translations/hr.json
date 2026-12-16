@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Lift za projektor",
+        "projector_screen": "Projekcijsko platno"
+    },
     "config": {
         "abort": {
             "already_configured": "Uređaj je već konfiguriran"
         },
         "error": {
             "cannot_connect": "Povezivanje nije uspjelo",
-            "invalid_address": "Nevažeća adresa",
-            "nonexisting_serial_port": "Serijski port ne postoji",
-            "unknown": "Neočekivana pogreška"
+            "invalid_address": "Nevažeća adresa"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresa",
+                    "inverted": "Obrni ponašanje",
+                    "serial_port": "Serijski priključak",
+                    "time_close": "Vrijeme zatvaranja",
+                    "time_open": "Vrijeme otvaranja"
+                },
+                "data_description": {
+                    "address": "Heksadecimalna adresa uređaja od 6 znakova.",
+                    "inverted": "Ova integracija slijedi entitet zastora (cover), gdje otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavjese i garažna vrata. Za projekcijsko platno to je kontraintuitivno. Ponašanje možete obrnuti.",
+                    "serial_port": "Serijski priključak na koji je vaš uređaj spojen.",
+                    "time_close": "Vrijeme potrebno za zatvaranje uređaja.",
+                    "time_open": "Vrijeme potrebno za otvaranje uređaja."
+                },
+                "description": "U razvoj i održavanje ove integracije uložio sam mnogo vremena i truda. Ako vam je korisna, razmislite o podršci njezinom daljnjem razvoju tako da [me sponzorirate na GitHubu]({github_sponsors_url}) ili [mi kupite kavu ☕️]({buymeacoffee_url}).\n\nVaša podrška jako se cijeni i pomaže mi da ostanem motiviran za daljnji razvoj i održavanje ove integracije!",
+                "title": "Ponovno konfiguriraj {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresa",
                     "device_type": "Vrsta uređaja",
-                    "inverted": "Invertno ponašanje",
+                    "inverted": "Obrni ponašanje",
                     "serial_port": "Serijski priključak",
                     "time_close": "Vrijeme zatvaranja",
-                    "time_open": "Otvoreno vrijeme"
+                    "time_open": "Vrijeme otvaranja"
                 },
                 "data_description": {
                     "address": "Heksadecimalna adresa uređaja od 6 znakova.",
-                    "inverted": "Ova integracija slijedi Cover Entity, gdje otvoreno znači da je zaslon uvučen, a zatvoren zaslon je izvučen, na isti način na koji rade zavjese i garažna vrata. Za projekcijsko platno to je kontraintuitivno. Možete promijeniti ponašanje.",
-                    "serial_port": "Serijski priključak na koji je vaš uređaj povezan.",
+                    "inverted": "Ova integracija slijedi entitet zastora (cover), gdje otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavjese i garažna vrata. Za projekcijsko platno to je kontraintuitivno. Ponašanje možete obrnuti.",
+                    "serial_port": "Serijski priključak na koji je vaš uređaj spojen.",
                     "time_close": "Vrijeme potrebno za zatvaranje uređaja.",
                     "time_open": "Vrijeme potrebno za otvaranje uređaja."
-                }
+                },
+                "description": "U razvoj i održavanje ove integracije uložio sam mnogo vremena i truda. Ako vam je korisna, razmislite o podršci njezinom daljnjem razvoju tako da [me sponzorirate na GitHubu]({github_sponsors_url}) ili [mi kupite kavu ☕️]({buymeacoffee_url}).\n\nVaša podrška jako se cijeni i pomaže mi da ostanem motiviran za daljnji razvoj i održavanje ove integracije!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Dizalo za projektor"
+            "name": "Lift za projektor"
         },
         "projector_screen": {
-            "name": "Zaslon projektora"
+            "name": "Projekcijsko platno"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Otvoriti",
-                    "closing": "Otvor",
+                    "closed": "Otvoreno",
+                    "closing": "Otvaranje",
                     "open": "Zatvoreno",
                     "opening": "Zatvaranje"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Zatvoreno",
+                    "closing": "Zatvaranje",
+                    "open": "Otvoreno",
+                    "opening": "Otvaranje"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Otvoriti",
-                    "closing": "Otvor",
+                    "closed": "Otvoreno",
+                    "closing": "Otvaranje",
                     "open": "Zatvoreno",
                     "opening": "Zatvaranje"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Zatvoreno",
+                    "closing": "Zatvaranje",
+                    "open": "Otvoreno",
+                    "opening": "Otvaranje"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertno ponašanje",
-                    "time_close": "Vrijeme zatvaranja",
-                    "time_open": "Otvoreno vrijeme"
-                },
-                "data_description": {
-                    "inverted": "Ova integracija slijedi Cover Entity, gdje otvoreno znači da je zaslon uvučen, a zatvoren zaslon je izvučen, na isti način na koji rade zavjese i garažna vrata. Za projekcijsko platno to je kontraintuitivno. Možete promijeniti ponašanje.",
-                    "time_close": "Vrijeme potrebno za zatvaranje podizača projektora.",
-                    "time_open": "Vrijeme potrebno za otvaranje podizača projektora."
-                },
-                "title": "Mogućnosti podizanja projektora"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertno ponašanje",
-                    "time_close": "Vrijeme zatvaranja",
-                    "time_open": "Otvoreno vrijeme"
-                },
-                "data_description": {
-                    "inverted": "Ova integracija slijedi Cover Entity, gdje otvoreno znači da je zaslon uvučen, a zatvoren zaslon je izvučen, na isti način na koji rade zavjese i garažna vrata. Za projekcijsko platno to je kontraintuitivno. Možete promijeniti ponašanje.",
-                    "time_close": "Vrijeme potrebno za zatvaranje platna projektora.",
-                    "time_open": "Vrijeme potrebno za otvaranje platna projektora."
-                },
-                "title": "Mogućnosti platna projektora"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Povezivanje nije uspjelo"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Dizalo projektora",
-                "projector_screen": "Platno projektora"
+                "projector_lift": "Lift za projektor",
+                "projector_screen": "Projekcijsko platno"
             }
         }
     }

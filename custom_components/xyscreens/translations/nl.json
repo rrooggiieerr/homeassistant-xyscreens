@@ -1,37 +1,58 @@
 {
+    "common": {
+        "projector_lift": "Beamerlift",
+        "projector_screen": "Projectiescherm"
+    },
     "config": {
         "abort": {
             "already_configured": "Apparaat is al geconfigureerd"
         },
         "error": {
-            "cannot_connect": "Verbinden mislukt",
-            "invalid_address": "Ongeldig adres",
-            "nonexisting_serial_port": "Seriële poort bestaat niet",
-            "unknown": "Onverwachte fout"
+            "cannot_connect": "Kan geen verbinding maken",
+            "invalid_address": "Ongeldig adres"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adres",
+                    "inverted": "Gedrag omkeren",
+                    "serial_port": "Seriële poort",
+                    "time_close": "Sluitduur",
+                    "time_open": "Openingsduur"
+                },
+                "data_description": {
+                    "address": "Het hexadecimale adres van 6 tekens van het apparaat.",
+                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgerold en dicht dat het scherm is uitgerold, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
+                    "serial_port": "De seriële poort waarop je apparaat is aangesloten.",
+                    "time_close": "Tijd die nodig is om het apparaat te sluiten.",
+                    "time_open": "Tijd die nodig is om het apparaat te openen."
+                },
+                "description": "Ik heb veel tijd en moeite gestoken in het ontwikkelen en onderhouden van deze integratie. Als je haar nuttig vindt, overweeg dan de verdere ontwikkeling te steunen door [mij te sponsoren op GitHub]({github_sponsors_url}) of [een kopje koffie voor me te kopen ☕️]({buymeacoffee_url}).\n\nJe steun wordt enorm gewaardeerd en helpt me gemotiveerd te blijven om deze integratie verder te ontwikkelen en te onderhouden!",
+                "title": "{title} opnieuw configureren"
+            },
             "user": {
                 "data": {
                     "address": "Adres",
-                    "device_type": "Apparaatsoort",
+                    "device_type": "Apparaattype",
                     "inverted": "Gedrag omkeren",
                     "serial_port": "Seriële poort",
-                    "time_close": "Sluit tijd",
-                    "time_open": "Open tijd"
+                    "time_close": "Sluitduur",
+                    "time_open": "Openingsduur"
                 },
                 "data_description": {
-                    "address": "Het 6 karakter hexadecimale adres van het apparaat.",
-                    "inverted": "Deze integratie volgt de Cover Entiteit, waarbij open betekent dat het scherm wordt ingetrokken en gesloten het scherm wordt geopend, op dezelfde manier als (rol)gordijnen en garagedeuren werken. Voor een projectiescherm is dit contra-intuïtief. Je kunt het gedrag omkeren.",
-                    "serial_port": "De seriële poort waarop uw apparaat is aangesloten.",
-                    "time_close": "Benodigde tijd om het apparaat te sluiten.",
-                    "time_open": "Benodigde tijd om het apparaat te openen."
-                }
+                    "address": "Het hexadecimale adres van 6 tekens van het apparaat.",
+                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgerold en dicht dat het scherm is uitgerold, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
+                    "serial_port": "De seriële poort waarop je apparaat is aangesloten.",
+                    "time_close": "Tijd die nodig is om het apparaat te sluiten.",
+                    "time_open": "Tijd die nodig is om het apparaat te openen."
+                },
+                "description": "Ik heb veel tijd en moeite gestoken in het ontwikkelen en onderhouden van deze integratie. Als je haar nuttig vindt, overweeg dan de verdere ontwikkeling te steunen door [mij te sponsoren op GitHub]({github_sponsors_url}) of [een kopje koffie voor me te kopen ☕️]({buymeacoffee_url}).\n\nJe steun wordt enorm gewaardeerd en helpt me gemotiveerd te blijven om deze integratie verder te ontwikkelen en te onderhouden!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projectorlift"
+            "name": "Beamerlift"
         },
         "projector_screen": {
             "name": "Projectiescherm"
@@ -43,54 +64,45 @@
                 "state": {
                     "closed": "Open",
                     "closing": "Openen",
-                    "open": "Gesloten",
+                    "open": "Dicht",
                     "opening": "Sluiten"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Dicht",
+                    "closing": "Sluiten",
+                    "open": "Open",
+                    "opening": "Openen"
                 }
             },
             "projector_screen": {
                 "state": {
                     "closed": "Open",
                     "closing": "Openen",
-                    "open": "Gesloten",
+                    "open": "Dicht",
                     "opening": "Sluiten"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Dicht",
+                    "closing": "Sluiten",
+                    "open": "Open",
+                    "opening": "Openen"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Gedrag omkeren",
-                    "time_close": "Sluit tijd",
-                    "time_open": "Open tijd"
-                },
-                "data_description": {
-                    "inverted": "Deze integratie volgt de Cover Entiteit, waarbij open betekent dat het scherm wordt ingetrokken en gesloten het scherm wordt geopend, op dezelfde manier als (rol)gordijnen en garagedeuren werken. Voor een projectiescherm is dit contra-intuïtief. Je kunt het gedrag omkeren.",
-                    "time_close": "Benodigde tijd om de projectorlift te sluiten.",
-                    "time_open": "Benodigde tijd om de projectorlift te openen."
-                },
-                "title": "Projectorlift instellingen"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Gedrag omkeren",
-                    "time_close": "Sluit tijd",
-                    "time_open": "Open tijd"
-                },
-                "data_description": {
-                    "inverted": "Deze integratie volgt de Cover Entiteit, waarbij open betekent dat het scherm wordt ingetrokken en gesloten het scherm wordt geopend, op dezelfde manier als (rol)gordijnen en garagedeuren werken. Voor een projectiescherm is dit contra-intuïtief. Je kunt het gedrag omkeren.",
-                    "time_close": "Benodigde tijd om het projectiescherm te sluiten.",
-                    "time_open": "Benodigde tijd om het projectiescherm te openen."
-                },
-                "title": "Projectiescherm instellingen"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Kan geen verbinding maken"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projectorlift",
+                "projector_lift": "Beamerlift",
                 "projector_screen": "Projectiescherm"
             }
         }

@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Elevador de projector",
+        "projector_screen": "Pantalla de projecció"
+    },
     "config": {
         "abort": {
             "already_configured": "El dispositiu ja està configurat"
         },
         "error": {
-            "cannot_connect": "Ha fallat en connectar",
-            "invalid_address": "Adreça no vàlida",
-            "nonexisting_serial_port": "El pobret sèrie no existeix",
-            "unknown": "Error inesperat"
+            "cannot_connect": "Ha fallat la connexió",
+            "invalid_address": "Adreça no vàlida"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adreça",
+                    "inverted": "Inverteix el comportament",
+                    "serial_port": "Port sèrie",
+                    "time_close": "Temps de tancament",
+                    "time_open": "Temps d'obertura"
+                },
+                "data_description": {
+                    "address": "L'adreça hexadecimal de 6 caràcters del dispositiu.",
+                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està recollida i tancat que la pantalla està desplegada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
+                    "serial_port": "El port sèrie al qual està connectat el dispositiu.",
+                    "time_close": "Temps necessari per tancar el dispositiu.",
+                    "time_open": "Temps necessari per obrir el dispositiu."
+                },
+                "description": "He dedicat molt de temps i esforç a desenvolupar i mantenir aquesta integració. Si et resulta útil, considera donar suport al seu desenvolupament [patrocinant-me a GitHub]({github_sponsors_url}) o [convidant-me a un cafè ☕️]({buymeacoffee_url}).\n\nAgraeixo molt el teu suport, que m'ajuda a mantenir la motivació per continuar desenvolupant i mantenint aquesta integració!",
+                "title": "Reconfigura {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adreça",
                     "device_type": "Tipus de dispositiu",
                     "inverted": "Inverteix el comportament",
                     "serial_port": "Port sèrie",
-                    "time_close": "Tanca l' hora",
-                    "time_open": "Hora d' obertura"
+                    "time_close": "Temps de tancament",
+                    "time_open": "Temps d'obertura"
                 },
                 "data_description": {
-                    "address": "L' adreça hexadecimal 6 caràcters del dispositiu.",
-                    "inverted": "Aquesta integració segueix l' entitat de cobertura, on la pantalla oberta està retractada i es tanca la pantalla, la mateixa manera que les cortines i les portes del garatge treballen. Per a una pantalla de projecció això és contraflexiu. Pots invertir el comportament.",
-                    "serial_port": "El port sèrie al que està connectat el dispositiu.",
-                    "time_close": "El temps necessitava tancar el dispositiu.",
-                    "time_open": "El temps necessari per obrir el dispositiu."
-                }
+                    "address": "L'adreça hexadecimal de 6 caràcters del dispositiu.",
+                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està recollida i tancat que la pantalla està desplegada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
+                    "serial_port": "El port sèrie al qual està connectat el dispositiu.",
+                    "time_close": "Temps necessari per tancar el dispositiu.",
+                    "time_open": "Temps necessari per obrir el dispositiu."
+                },
+                "description": "He dedicat molt de temps i esforç a desenvolupar i mantenir aquesta integració. Si et resulta útil, considera donar suport al seu desenvolupament [patrocinant-me a GitHub]({github_sponsors_url}) o [convidant-me a un cafè ☕️]({buymeacoffee_url}).\n\nAgraeixo molt el teu suport, que m'ajuda a mantenir la motivació per continuar desenvolupant i mantenint aquesta integració!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projector Amunt"
+            "name": "Elevador de projector"
         },
         "projector_screen": {
-            "name": "Pantalla del Projector"
+            "name": "Pantalla de projecció"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Obre",
-                    "closing": "S' està obrint",
-                    "open": "Tancat",
-                    "opening": "Tancament"
+                    "closed": "Obert/a",
+                    "closing": "Obrint",
+                    "open": "Tancat/ada",
+                    "opening": "Tancant"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Tancat/ada",
+                    "closing": "Tancant",
+                    "open": "Obert/a",
+                    "opening": "Obrint"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Obre",
-                    "closing": "S' està obrint",
-                    "open": "Tancat",
-                    "opening": "Tancament"
+                    "closed": "Obert/a",
+                    "closing": "Obrint",
+                    "open": "Tancat/ada",
+                    "opening": "Tancant"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Tancat/ada",
+                    "closing": "Tancant",
+                    "open": "Obert/a",
+                    "opening": "Obrint"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Inverteix el comportament",
-                    "time_close": "Tanca l' hora",
-                    "time_open": "Hora d' obertura"
-                },
-                "data_description": {
-                    "inverted": "Aquesta integració segueix l' entitat de cobertura, on la pantalla oberta està retractada i es tanca la pantalla, la mateixa manera que les cortines i les portes del garatge treballen. Per a una pantalla de projecció això és contraflexiu. Pots invertir el comportament.",
-                    "time_close": "És hora de tancar el projector.",
-                    "time_open": "És hora d'obrir el projector."
-                },
-                "title": "Opcions del projecteor aixecar"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Inverteix el comportament",
-                    "time_close": "Tanca l' hora",
-                    "time_open": "Hora d' obertura"
-                },
-                "data_description": {
-                    "inverted": "Aquesta integració segueix l' entitat de cobertura, on la pantalla oberta està retractada i es tanca la pantalla, la mateixa manera que les cortines i les portes del garatge treballen. Per a una pantalla de projecció això és contraflexiu. Pots invertir el comportament.",
-                    "time_close": "El temps necessari per tancar la pantalla del projector.",
-                    "time_open": "El temps necessari per obrir la pantalla del projector."
-                },
-                "title": "Opcions de la pantalla del Projector"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Ha fallat la connexió"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projector aixecar",
-                "projector_screen": "Pantalla del Projector"
+                "projector_lift": "Elevador de projector",
+                "projector_screen": "Pantalla de projecció"
             }
         }
     }

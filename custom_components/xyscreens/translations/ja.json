@@ -1,31 +1,52 @@
 {
+    "common": {
+        "projector_lift": "プロジェクターリフト",
+        "projector_screen": "プロジェクタースクリーン"
+    },
     "config": {
         "abort": {
-            "already_configured": "デバイスは既に設定されています"
+            "already_configured": "デバイスはすでに設定されています"
         },
         "error": {
-            "cannot_connect": "接続できない",
-            "invalid_address": "無効なアドレス",
-            "nonexisting_serial_port": "シリアル・オバートは存在しません",
-            "unknown": "予期しないエラー"
+            "cannot_connect": "接続に失敗しました",
+            "invalid_address": "無効なアドレス"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "郵便番号",
-                    "device_type": "デバイスタイプ",
-                    "inverted": "行動を変換する",
+                    "address": "アドレス",
+                    "inverted": "動作を反転",
                     "serial_port": "シリアルポート",
-                    "time_close": "クローズタイム",
-                    "time_open": "営業時間"
+                    "time_close": "閉じる時間",
+                    "time_open": "開く時間"
                 },
                 "data_description": {
                     "address": "デバイスの6文字の16進数アドレス。",
-                    "inverted": "このインテグレーションは、画面をリトラクトし、画面を閉じるというオープンな手段が、カーテンとガレージドアの動作と同じ方法で抽出されます。 投影画面の場合、これは偽造的です。 動作を逆にすることができます。",
+                    "inverted": "この統合はカバーエンティティに従っており、開いている状態はスクリーンが巻き上げられていること、閉じている状態はスクリーンが下ろされていることを意味します。これはカーテンやガレージドアと同じ動作です。プロジェクションスクリーンにとっては直感に反するため、動作を反転できます。",
                     "serial_port": "デバイスが接続されているシリアルポート。",
-                    "time_close": "デバイスを閉じるために必要な時間。",
-                    "time_open": "デバイスを開くために必要な時間。"
-                }
+                    "time_close": "デバイスが閉じるのに必要な時間。",
+                    "time_open": "デバイスが開くのに必要な時間。"
+                },
+                "description": "この統合の開発とメンテナンスには多くの時間と労力を費やしてきました。役に立つと感じていただけたら、[GitHubでスポンサーになる]({github_sponsors_url})か[コーヒーをおごる ☕️]({buymeacoffee_url})ことで、今後の開発を支援していただけると幸いです。\n\nご支援に心から感謝しています。この統合の開発とメンテナンスを続けるための大きな励みになります！",
+                "title": "再構成 {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "アドレス",
+                    "device_type": "デバイスの種類",
+                    "inverted": "動作を反転",
+                    "serial_port": "シリアルポート",
+                    "time_close": "閉じる時間",
+                    "time_open": "開く時間"
+                },
+                "data_description": {
+                    "address": "デバイスの6文字の16進数アドレス。",
+                    "inverted": "この統合はカバーエンティティに従っており、開いている状態はスクリーンが巻き上げられていること、閉じている状態はスクリーンが下ろされていることを意味します。これはカーテンやガレージドアと同じ動作です。プロジェクションスクリーンにとっては直感に反するため、動作を反転できます。",
+                    "serial_port": "デバイスが接続されているシリアルポート。",
+                    "time_close": "デバイスが閉じるのに必要な時間。",
+                    "time_open": "デバイスが開くのに必要な時間。"
+                },
+                "description": "この統合の開発とメンテナンスには多くの時間と労力を費やしてきました。役に立つと感じていただけたら、[GitHubでスポンサーになる]({github_sponsors_url})か[コーヒーをおごる ☕️]({buymeacoffee_url})ことで、今後の開発を支援していただけると幸いです。\n\nご支援に心から感謝しています。この統合の開発とメンテナンスを続けるための大きな励みになります！"
             }
         }
     },
@@ -34,64 +55,55 @@
             "name": "プロジェクターリフト"
         },
         "projector_screen": {
-            "name": "プロジェクター スクリーン"
+            "name": "プロジェクタースクリーン"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "オープン",
-                    "closing": "オープニング",
-                    "open": "休館日",
-                    "opening": "オープニング"
+                    "closed": "開",
+                    "closing": "開けています",
+                    "open": "閉",
+                    "opening": "閉じています"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "閉",
+                    "closing": "閉じています",
+                    "open": "開",
+                    "opening": "開けています"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "オープン",
-                    "closing": "オープニング",
-                    "open": "休館日",
-                    "opening": "オープニング"
+                    "closed": "開",
+                    "closing": "開けています",
+                    "open": "閉",
+                    "opening": "閉じています"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "閉",
+                    "closing": "閉じています",
+                    "open": "開",
+                    "opening": "開けています"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "行動を変換する",
-                    "time_close": "クローズタイム",
-                    "time_open": "営業時間"
-                },
-                "data_description": {
-                    "inverted": "このインテグレーションは、画面をリトラクトし、画面を閉じるというオープンな手段が、カーテンとガレージドアの動作と同じ方法で抽出されます。 投影画面の場合、これは偽造的です。 動作を逆にすることができます。",
-                    "time_close": "プロジェクターリフトを閉じるために必要な時間。",
-                    "time_open": "プロジェクターリフトの開通に必要な時間。"
-                },
-                "title": "プロジェクターリフトオプション"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "行動を変換する",
-                    "time_close": "クローズタイム",
-                    "time_open": "営業時間"
-                },
-                "data_description": {
-                    "inverted": "このインテグレーションは、画面をリトラクトし、画面を閉じるというオープンな手段が、カーテンとガレージドアの動作と同じ方法で抽出されます。 投影画面の場合、これは偽造的です。 動作を逆にすることができます。",
-                    "time_close": "プロジェクター画面を閉じるために必要な時間。",
-                    "time_open": "プロジェクター画面を開く時間が必要です。"
-                },
-                "title": "プロジェクター画面オプション"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "接続に失敗しました"
         }
     },
     "selector": {
         "device_type": {
             "options": {
                 "projector_lift": "プロジェクターリフト",
-                "projector_screen": "プロジェクター画面"
+                "projector_screen": "プロジェクタースクリーン"
             }
         }
     }

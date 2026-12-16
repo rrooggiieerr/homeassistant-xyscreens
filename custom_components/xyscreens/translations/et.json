@@ -1,37 +1,58 @@
 {
+    "common": {
+        "projector_lift": "Projektori lift",
+        "projector_screen": "Projektori ekraan"
+    },
     "config": {
         "abort": {
-            "already_configured": "Seade on juba seadistatud"
+            "already_configured": "Seade on juba häälestatud"
         },
         "error": {
             "cannot_connect": "Ühendamine nurjus",
-            "invalid_address": "Vigane aadress",
-            "nonexisting_serial_port": "Jadavill ei ole olemas",
-            "unknown": "Ootamatu viga"
+            "invalid_address": "Vigane aadress"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Aadress",
+                    "inverted": "Pööra käitumine ümber",
+                    "serial_port": "Jadaport",
+                    "time_close": "Sulgemisaeg",
+                    "time_open": "Avamisaeg"
+                },
+                "data_description": {
+                    "address": "Seadme 6-märgiline kuueteistkümnendaadress.",
+                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on kokku rullitud, ja suletud, et ekraan on lahti rullitud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
+                    "serial_port": "Jadaport, millega sinu seade on ühendatud.",
+                    "time_close": "Seadme sulgemiseks kuluv aeg.",
+                    "time_open": "Seadme avamiseks kuluv aeg."
+                },
+                "description": "Olen pannud selle sidumise arendamisse ja hooldamisse palju aega ja vaeva. Kui see on sulle kasulik, kaalu palun selle edasise arenduse toetamist, [toetades mind GitHubis]({github_sponsors_url}) või [ostes mulle tassi kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see aitab mul säilitada motivatsiooni selle sidumise edasiseks arendamiseks ja hooldamiseks!",
+                "title": "Seadista {title} uuesti"
+            },
             "user": {
                 "data": {
                     "address": "Aadress",
                     "device_type": "Seadme tüüp",
-                    "inverted": "Inverteeri käitumine",
-                    "serial_port": "Jadasadam",
+                    "inverted": "Pööra käitumine ümber",
+                    "serial_port": "Jadaport",
                     "time_close": "Sulgemisaeg",
-                    "time_open": "Lahtiolekuaeg"
+                    "time_open": "Avamisaeg"
                 },
                 "data_description": {
-                    "address": "Seadme 6-kohaline kuueteistkümnendsüsteemi aadress.",
-                    "inverted": "See integratsioon järgneb Cover Entity'le, kus avatud tähendab, et ekraan tõmmatakse sisse ja suletakse, ekraan eemaldatakse, samamoodi nagu kardinad ja garaažiuksed töötavad. Projektsiooniekraani puhul on see vastupidine. Sa võid käitumise ümber pöörata.",
-                    "serial_port": "Jadaport, millega teie seade on ühendatud.",
-                    "time_close": "Seadme sulgemiseks on vaja aega.",
-                    "time_open": "Seadme avamiseks on vaja aega."
-                }
+                    "address": "Seadme 6-märgiline kuueteistkümnendaadress.",
+                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on kokku rullitud, ja suletud, et ekraan on lahti rullitud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
+                    "serial_port": "Jadaport, millega sinu seade on ühendatud.",
+                    "time_close": "Seadme sulgemiseks kuluv aeg.",
+                    "time_open": "Seadme avamiseks kuluv aeg."
+                },
+                "description": "Olen pannud selle sidumise arendamisse ja hooldamisse palju aega ja vaeva. Kui see on sulle kasulik, kaalu palun selle edasise arenduse toetamist, [toetades mind GitHubis]({github_sponsors_url}) või [ostes mulle tassi kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see aitab mul säilitada motivatsiooni selle sidumise edasiseks arendamiseks ja hooldamiseks!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektor Lift"
+            "name": "Projektori lift"
         },
         "projector_screen": {
             "name": "Projektori ekraan"
@@ -41,56 +62,47 @@
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Avage",
-                    "closing": "Avamine",
+                    "closed": "Avatud",
+                    "closing": "Avaneb",
                     "open": "Suletud",
-                    "opening": "Sulgemine"
+                    "opening": "Sulgub"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Suletud",
+                    "closing": "Sulgub",
+                    "open": "Avatud",
+                    "opening": "Avaneb"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Avage",
-                    "closing": "Avamine",
+                    "closed": "Avatud",
+                    "closing": "Avaneb",
                     "open": "Suletud",
-                    "opening": "Sulgemine"
+                    "opening": "Sulgub"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Suletud",
+                    "closing": "Sulgub",
+                    "open": "Avatud",
+                    "opening": "Avaneb"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Inverteeri käitumine",
-                    "time_close": "Sulgemisaeg",
-                    "time_open": "Lahtiolekuaeg"
-                },
-                "data_description": {
-                    "inverted": "See integratsioon järgneb Cover Entity'le, kus avatud tähendab, et ekraan tõmmatakse sisse ja suletakse, ekraan eemaldatakse, samamoodi nagu kardinad ja garaažiuksed töötavad. Projektsiooniekraani puhul on see vastupidine. Sa võid käitumise ümber pöörata.",
-                    "time_close": "Projektori lifti sulgemiseks on vaja aega.",
-                    "time_open": "Projektori lifti avamiseks on vaja aega."
-                },
-                "title": "Projektori tõstevalikud"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Inverteeri käitumine",
-                    "time_close": "Sulgemisaeg",
-                    "time_open": "Lahtiolekuaeg"
-                },
-                "data_description": {
-                    "inverted": "See integratsioon järgneb Cover Entity'le, kus avatud tähendab, et ekraan tõmmatakse sisse ja suletakse, ekraan eemaldatakse, samamoodi nagu kardinad ja garaažiuksed töötavad. Projektsiooniekraani puhul on see vastupidine. Sa võid käitumise ümber pöörata.",
-                    "time_close": "Projektori ekraani sulgemiseks on vaja aega.",
-                    "time_open": "Projektori ekraani avamiseks on vaja aega."
-                },
-                "title": "Projektori ekraanivalikud"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Ühendamine nurjus"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektortõstuk",
+                "projector_lift": "Projektori lift",
                 "projector_screen": "Projektori ekraan"
             }
         }

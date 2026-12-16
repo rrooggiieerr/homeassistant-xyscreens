@@ -1,90 +1,102 @@
 {
+    "common": {
+        "projector_lift": "Lifft taflunydd",
+        "projector_screen": "Sgrin taflunydd"
+    },
     "config": {
         "abort": {
-            "already_configured": "Mae'r ddyfais eisoes wedi'i ffurfweddu"
+            "already_configured": "Mae'r ddyfais wedi'i ffurfweddu eisoes"
         },
         "error": {
-            "cannot_connect": "Wedi methu cysylltu",
-            "invalid_address": "Cyfeiriad annilys",
-            "nonexisting_serial_port": "Nid yw serial poort yn bodoli",
-            "unknown": "Gwall annisgwyl"
+            "cannot_connect": "Methu cysylltu",
+            "invalid_address": "Cyfeiriad annilys"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Cyfeiriad",
+                    "inverted": "Gwrthdroi'r ymddygiad",
+                    "serial_port": "Porth cyfresol",
+                    "time_close": "Amser cau",
+                    "time_open": "Amser agor"
+                },
+                "data_description": {
+                    "address": "Cyfeiriad hecsadegol 6 nod y ddyfais.",
+                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i rholio i fyny a chaeedig yn golygu bod y sgrin wedi'i hymestyn, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
+                    "serial_port": "Y porth cyfresol y mae eich dyfais wedi'i chysylltu ag ef.",
+                    "time_close": "Yr amser sydd ei angen i gau'r ddyfais.",
+                    "time_open": "Yr amser sydd ei angen i agor y ddyfais."
+                },
+                "description": "Rydw i wedi rhoi llawer o amser ac ymdrech i ddatblygu a chynnal yr integreiddiad hwn. Os yw'n ddefnyddiol i chi, ystyriwch gefnogi ei ddatblygiad parhaus drwy [fy noddi ar GitHub]({github_sponsors_url}) neu [brynu coffi i mi ☕️]({buymeacoffee_url}).\n\nMae eich cefnogaeth yn cael ei gwerthfawrogi'n fawr ac yn fy helpu i aros yn llawn cymhelliant i barhau i ddatblygu a chynnal yr integreiddiad hwn!",
+                "title": "Ailgyflunio {title}"
+            },
             "user": {
                 "data": {
                     "address": "Cyfeiriad",
                     "device_type": "Math o ddyfais",
-                    "inverted": "Ymddygiad gwrthdro",
+                    "inverted": "Gwrthdroi'r ymddygiad",
                     "serial_port": "Porth cyfresol",
                     "time_close": "Amser cau",
-                    "time_open": "Amser agored"
+                    "time_open": "Amser agor"
                 },
                 "data_description": {
                     "address": "Cyfeiriad hecsadegol 6 nod y ddyfais.",
-                    "inverted": "Mae'r integreiddio hwn yn dilyn yr Endid Cover, lle mae agored yn golygu bod y sgrin yn cael ei thynnu'n ôl a'i chau, mae'r sgrin yn cael ei thynnu, yn yr un modd mae llenni a drysau garej yn gweithio. Ar gyfer sgrin taflunio mae hyn yn wrthreddfol. Gallwch chi wrthdroi'r ymddygiad.",
-                    "serial_port": "Y porthladd cyfresol y mae eich dyfais wedi'i gysylltu ag ef.",
-                    "time_close": "Amser sydd ei angen i gau'r ddyfais.",
-                    "time_open": "Amser sydd ei angen i agor y ddyfais."
-                }
+                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i rholio i fyny a chaeedig yn golygu bod y sgrin wedi'i hymestyn, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
+                    "serial_port": "Y porth cyfresol y mae eich dyfais wedi'i chysylltu ag ef.",
+                    "time_close": "Yr amser sydd ei angen i gau'r ddyfais.",
+                    "time_open": "Yr amser sydd ei angen i agor y ddyfais."
+                },
+                "description": "Rydw i wedi rhoi llawer o amser ac ymdrech i ddatblygu a chynnal yr integreiddiad hwn. Os yw'n ddefnyddiol i chi, ystyriwch gefnogi ei ddatblygiad parhaus drwy [fy noddi ar GitHub]({github_sponsors_url}) neu [brynu coffi i mi ☕️]({buymeacoffee_url}).\n\nMae eich cefnogaeth yn cael ei gwerthfawrogi'n fawr ac yn fy helpu i aros yn llawn cymhelliant i barhau i ddatblygu a chynnal yr integreiddiad hwn!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Taflunydd Lifft"
+            "name": "Lifft taflunydd"
         },
         "projector_screen": {
-            "name": "Sgrin Taflunydd"
+            "name": "Sgrin taflunydd"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Agor",
-                    "closing": "Agoriad",
+                    "closed": "Ar agor",
+                    "closing": "Yn agor",
                     "open": "Ar gau",
                     "opening": "Yn cau"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Ar gau",
+                    "closing": "Yn cau",
+                    "open": "Ar agor",
+                    "opening": "Yn agor"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Agor",
-                    "closing": "Agoriad",
+                    "closed": "Ar agor",
+                    "closing": "Yn agor",
                     "open": "Ar gau",
                     "opening": "Yn cau"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Ar gau",
+                    "closing": "Yn cau",
+                    "open": "Ar agor",
+                    "opening": "Yn agor"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Ymddygiad gwrthdro",
-                    "time_close": "Amser cau",
-                    "time_open": "Amser agored"
-                },
-                "data_description": {
-                    "inverted": "Mae'r integreiddio hwn yn dilyn yr Endid Cover, lle mae agored yn golygu bod y sgrin yn cael ei thynnu'n ôl a'i chau, mae'r sgrin yn cael ei thynnu, yn yr un modd mae llenni a drysau garej yn gweithio. Ar gyfer sgrin taflunio mae hyn yn wrthreddfol. Gallwch chi wrthdroi'r ymddygiad.",
-                    "time_close": "Amser sydd ei angen i gau'r lifft taflunydd.",
-                    "time_open": "Amser sydd ei angen i agor y lifft taflunydd."
-                },
-                "title": "Opsiynau lifft taflunydd"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Ymddygiad gwrthdro",
-                    "time_close": "Amser cau",
-                    "time_open": "Amser agored"
-                },
-                "data_description": {
-                    "inverted": "Mae'r integreiddio hwn yn dilyn yr Endid Cover, lle mae agored yn golygu bod y sgrin yn cael ei thynnu'n ôl a'i chau, mae'r sgrin yn cael ei thynnu, yn yr un modd mae llenni a drysau garej yn gweithio. Ar gyfer sgrin taflunio mae hyn yn wrthreddfol. Gallwch chi wrthdroi'r ymddygiad.",
-                    "time_close": "Amser sydd ei angen i gau sgrin y taflunydd.",
-                    "time_open": "Amser sydd ei angen i agor sgrin y taflunydd."
-                },
-                "title": "Opsiynau sgrin taflunydd"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Methu cysylltu"
         }
     },
     "selector": {

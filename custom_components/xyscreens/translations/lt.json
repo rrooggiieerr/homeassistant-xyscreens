@@ -1,31 +1,52 @@
 {
+    "common": {
+        "projector_lift": "Projektoriaus keltuvas",
+        "projector_screen": "Projekcinis ekranas"
+    },
     "config": {
         "abort": {
-            "already_configured": "Įrenginys jau sukonfigūruotas"
+            "already_configured": "Prietaisas jau sukonfigūruotas"
         },
         "error": {
             "cannot_connect": "Nepavyko prisijungti",
-            "invalid_address": "Neteisingas adresas",
-            "nonexisting_serial_port": "Serijos poortas neegzistuoja",
-            "unknown": "Netikėta klaida"
+            "invalid_address": "Neteisingas adresas"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresas",
+                    "inverted": "Apversti elgseną",
+                    "serial_port": "Nuoseklusis prievadas",
+                    "time_close": "Uždarymo trukmė",
+                    "time_open": "Atidarymo trukmė"
+                },
+                "data_description": {
+                    "address": "6 simbolių šešioliktainis įrenginio adresas.",
+                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas susuktas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
+                    "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas jūsų įrenginys.",
+                    "time_close": "Laikas, reikalingas įrenginiui uždaryti.",
+                    "time_open": "Laikas, reikalingas įrenginiui atidaryti."
+                },
+                "description": "Į šios integracijos kūrimą ir priežiūrą įdėjau daug laiko ir pastangų. Jei ji jums naudinga, apsvarstykite galimybę paremti tolesnį jos kūrimą [tapdami mano rėmėju „GitHub“]({github_sponsors_url}) arba [nupirkdami man kavos ☕️]({buymeacoffee_url}).\n\nLabai vertinu jūsų paramą – ji padeda man išlikti motyvuotam toliau kurti ir prižiūrėti šią integraciją!",
+                "title": "Perkonfigūruoti {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresas",
                     "device_type": "Įrenginio tipas",
-                    "inverted": "Invertuota elgsena",
-                    "serial_port": "Serijinis prievadas",
-                    "time_close": "Uždarymo laikas",
-                    "time_open": "Atviras laikas"
+                    "inverted": "Apversti elgseną",
+                    "serial_port": "Nuoseklusis prievadas",
+                    "time_close": "Uždarymo trukmė",
+                    "time_open": "Atidarymo trukmė"
                 },
                 "data_description": {
-                    "address": "6 ženklų šešioliktainis įrenginio adresas.",
-                    "inverted": "Ši integracija seka viršelio subjektas, kur atviras reiškia, kad ekranas yra traukiamas ir uždarytas ekranas yra ekstrahuojamas, tuo pačiu būdu užuolaidos ir garažo durys dirbti. Projekcijos ekrane tai yra priešinga. Jūs galite pakeisti elgesį.",
-                    "serial_port": "Serijinis prievadas, prie kurio prijungtas įrenginys.",
-                    "time_close": "Įtaisui uždaryti reikia laiko.",
-                    "time_open": "Įrenginio atidarymo laikas."
-                }
+                    "address": "6 simbolių šešioliktainis įrenginio adresas.",
+                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas susuktas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
+                    "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas jūsų įrenginys.",
+                    "time_close": "Laikas, reikalingas įrenginiui uždaryti.",
+                    "time_open": "Laikas, reikalingas įrenginiui atidaryti."
+                },
+                "description": "Į šios integracijos kūrimą ir priežiūrą įdėjau daug laiko ir pastangų. Jei ji jums naudinga, apsvarstykite galimybę paremti tolesnį jos kūrimą [tapdami mano rėmėju „GitHub“]({github_sponsors_url}) arba [nupirkdami man kavos ☕️]({buymeacoffee_url}).\n\nLabai vertinu jūsų paramą – ji padeda man išlikti motyvuotam toliau kurti ir prižiūrėti šią integraciją!"
             }
         }
     },
@@ -34,64 +55,55 @@
             "name": "Projektoriaus keltuvas"
         },
         "projector_screen": {
-            "name": "Prožektoriaus ekranas"
+            "name": "Projekcinis ekranas"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Atverti",
-                    "closing": "Atidaryti",
-                    "open": "Uždarytas",
+                    "closed": "Atidaryta",
+                    "closing": "Atidarymas",
+                    "open": "Uždaryta",
                     "opening": "Uždarymas"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Uždaryta",
+                    "closing": "Uždarymas",
+                    "open": "Atidaryta",
+                    "opening": "Atidarymas"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Atverti",
-                    "closing": "Atidaryti",
-                    "open": "Uždarytas",
+                    "closed": "Atidaryta",
+                    "closing": "Atidarymas",
+                    "open": "Uždaryta",
                     "opening": "Uždarymas"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Uždaryta",
+                    "closing": "Uždarymas",
+                    "open": "Atidaryta",
+                    "opening": "Atidarymas"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertuota elgsena",
-                    "time_close": "Uždarymo laikas",
-                    "time_open": "Atviras laikas"
-                },
-                "data_description": {
-                    "inverted": "Ši integracija seka viršelio subjektas, kur atviras reiškia, kad ekranas yra traukiamas ir uždarytas ekranas yra ekstrahuojamas, tuo pačiu būdu užuolaidos ir garažo durys dirbti. Projekcijos ekrane tai yra priešinga. Jūs galite pakeisti elgesį.",
-                    "time_close": "Laikas, per kurį reikia uždaryti projektoriaus keltuvą.",
-                    "time_open": "Laikas, reikalingas projektoriui atidaryti."
-                },
-                "title": "Projektoriaus keltuvo galimybės"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertuota elgsena",
-                    "time_close": "Uždarymo laikas",
-                    "time_open": "Atviras laikas"
-                },
-                "data_description": {
-                    "inverted": "Ši integracija seka viršelio subjektas, kur atviras reiškia, kad ekranas yra traukiamas ir uždarytas ekranas yra ekstrahuojamas, tuo pačiu būdu užuolaidos ir garažo durys dirbti. Projekcijos ekrane tai yra priešinga. Jūs galite pakeisti elgesį.",
-                    "time_close": "Laikas, reikalingas projektoriaus ekranui uždaryti.",
-                    "time_open": "Laikas, reikalingas projektoriaus ekranui atidaryti."
-                },
-                "title": "Projektoriaus ekrano parinktys"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Nepavyko prisijungti"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Prožektoriaus keltuvas",
-                "projector_screen": "Prožektoriaus ekranas"
+                "projector_lift": "Projektoriaus keltuvas",
+                "projector_screen": "Projekcinis ekranas"
             }
         }
     }

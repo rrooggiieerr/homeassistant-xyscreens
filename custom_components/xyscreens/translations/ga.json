@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Ardaitheoir teilgeora",
+        "projector_screen": "Scáileán teilgeora"
+    },
     "config": {
         "abort": {
-            "already_configured": "Tá gléas cumraithe cheana féin"
+            "already_configured": "Tá an gléas cumraithe cheana féin"
         },
         "error": {
-            "cannot_connect": "Failed chun ceangal",
-            "invalid_address": "Seoladh luachmhar",
-            "nonexisting_serial_port": "Níl an Tweet seo ar fáil",
-            "unknown": "Earráid gan choinne"
+            "cannot_connect": "Theip ar an nascadh",
+            "invalid_address": "Seoladh neamhbhailí"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "Seoladh an tSuímh",
-                    "device_type": "cineál gléas",
-                    "inverted": "Iompar invert",
-                    "serial_port": "Port Sraithuimhir",
-                    "time_close": "Am gar",
+                    "address": "Seoladh",
+                    "inverted": "Aisiompaigh an t-iompar",
+                    "serial_port": "Port sraitheach",
+                    "time_close": "Am dúnta",
                     "time_open": "Am oscailte"
                 },
                 "data_description": {
-                    "address": "An 6 carachtar seoladh hexadecimal na feiste.",
-                    "inverted": "Leanann an comhtháthú seo an Aonán Clúdaigh, i gcás ina ciallaíonn oscailte go bhfuil an scáileán retracted agus dúnta an scáileán a bhaintear, ar an mbealach céanna cuirtíní agus doirse gharáiste obair. Le haghaidh scáileán teilgean tá sé seo frithbheartaithe. Is féidir leat an t-iompar a athrú.",
-                    "serial_port": "Tá an calafort sraitheach do gléas ceangailte leis.",
-                    "time_close": "Am ag teastáil chun an gléas a dhúnadh.",
-                    "time_open": "Am ag teastáil chun an gléas a oscailt."
-                }
+                    "address": "Seoladh heicsidheachúlach 6 charachtar an ghléis.",
+                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán crapaithe isteach agus dúnta go bhfuil an scáileán sínte amach, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
+                    "serial_port": "An port sraitheach a bhfuil do ghléas ceangailte leis.",
+                    "time_close": "An t-am a theastaíonn chun an gléas a dhúnadh.",
+                    "time_open": "An t-am a theastaíonn chun an gléas a oscailt."
+                },
+                "description": "Chaith mé go leor ama agus iarrachta ag forbairt agus ag cothabháil an chomhtháthaithe seo. Má tá sé úsáideach duit, smaoinigh le do thoil ar thacú lena fhorbairt leanúnach trí [urraíocht a dhéanamh orm ar GitHub]({github_sponsors_url}) nó trí [chupán caife a cheannach dom ☕️]({buymeacoffee_url}).\n\nIs mór agam do thacaíocht, agus cabhraíonn sí liom fanacht spreagtha chun leanúint ar aghaidh ag forbairt agus ag cothabháil an chomhtháthaithe seo!",
+                "title": "Athchumraigh {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Seoladh",
+                    "device_type": "Cineál gléis",
+                    "inverted": "Aisiompaigh an t-iompar",
+                    "serial_port": "Port sraitheach",
+                    "time_close": "Am dúnta",
+                    "time_open": "Am oscailte"
+                },
+                "data_description": {
+                    "address": "Seoladh heicsidheachúlach 6 charachtar an ghléis.",
+                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán crapaithe isteach agus dúnta go bhfuil an scáileán sínte amach, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
+                    "serial_port": "An port sraitheach a bhfuil do ghléas ceangailte leis.",
+                    "time_close": "An t-am a theastaíonn chun an gléas a dhúnadh.",
+                    "time_open": "An t-am a theastaíonn chun an gléas a oscailt."
+                },
+                "description": "Chaith mé go leor ama agus iarrachta ag forbairt agus ag cothabháil an chomhtháthaithe seo. Má tá sé úsáideach duit, smaoinigh le do thoil ar thacú lena fhorbairt leanúnach trí [urraíocht a dhéanamh orm ar GitHub]({github_sponsors_url}) nó trí [chupán caife a cheannach dom ☕️]({buymeacoffee_url}).\n\nIs mór agam do thacaíocht, agus cabhraíonn sí liom fanacht spreagtha chun leanúint ar aghaidh ag forbairt agus ag cothabháil an chomhtháthaithe seo!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Ardaitheoir an Tionscadail"
+            "name": "Ardaitheoir teilgeora"
         },
         "projector_screen": {
-            "name": "Scáileán an Tionscadail"
+            "name": "Scáileán teilgeora"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Oscailt Oscailte",
-                    "closing": "Oscailt an Lae",
+                    "closed": "Oscail",
+                    "closing": "Ag oscailt",
                     "open": "Dúnta",
-                    "opening": "Dún na nGall"
+                    "opening": "Ag dúnadh"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Dúnta",
+                    "closing": "Ag dúnadh",
+                    "open": "Oscail",
+                    "opening": "Ag oscailt"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Oscailt Oscailte",
-                    "closing": "Oscailt an Lae",
+                    "closed": "Oscail",
+                    "closing": "Ag oscailt",
                     "open": "Dúnta",
-                    "opening": "Dún na nGall"
+                    "opening": "Ag dúnadh"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Dúnta",
+                    "closing": "Ag dúnadh",
+                    "open": "Oscail",
+                    "opening": "Ag oscailt"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Iompar invert",
-                    "time_close": "Am gar",
-                    "time_open": "Am oscailte"
-                },
-                "data_description": {
-                    "inverted": "Leanann an comhtháthú seo an Aonán Clúdaigh, i gcás ina ciallaíonn oscailte go bhfuil an scáileán retracted agus dúnta an scáileán a bhaintear, ar an mbealach céanna cuirtíní agus doirse gharáiste obair. Le haghaidh scáileán teilgean tá sé seo frithbheartaithe. Is féidir leat an t-iompar a athrú.",
-                    "time_close": "Am ag teastáil chun an ardaitheoir teilgeoir a dhúnadh.",
-                    "time_open": "Am ag teastáil a oscailt an ardaitheoir teilgeoir."
-                },
-                "title": "Roghanna ardaitheoir Projector"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Iompar invert",
-                    "time_close": "Am gar",
-                    "time_open": "Am oscailte"
-                },
-                "data_description": {
-                    "inverted": "Leanann an comhtháthú seo an Aonán Clúdaigh, i gcás ina ciallaíonn oscailte go bhfuil an scáileán retracted agus dúnta an scáileán a bhaintear, ar an mbealach céanna cuirtíní agus doirse gharáiste obair. Le haghaidh scáileán teilgean tá sé seo frithbheartaithe. Is féidir leat an t-iompar a athrú.",
-                    "time_close": "Am ag teastáil chun an scáileán teilgeoir a dhúnadh.",
-                    "time_open": "Am ag teastáil chun an scáileán teilgeoir a oscailt."
-                },
-                "title": "Roghanna scáileán Tionscadal"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Theip ar an nascadh"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "ardaitheoir Projector",
-                "projector_screen": "scáileán teilgean"
+                "projector_lift": "Ardaitheoir teilgeora",
+                "projector_screen": "Scáileán teilgeora"
             }
         }
     }

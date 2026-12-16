@@ -1,96 +1,108 @@
 {
+    "common": {
+        "projector_lift": "Projektorlift",
+        "projector_screen": "Projektorduk"
+    },
     "config": {
         "abort": {
-            "already_configured": "Enhet är redan konfigurerad"
+            "already_configured": "Enheten är redan konfigurerad"
         },
         "error": {
-            "cannot_connect": "Underlåten att ansluta",
-            "invalid_address": "Invalid adress",
-            "nonexisting_serial_port": "Serial fattiga existerar inte",
-            "unknown": "Oväntat fel"
+            "cannot_connect": "Det gick inte att ansluta",
+            "invalid_address": "Ogiltig adress"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adress",
+                    "inverted": "Vänd beteendet",
+                    "serial_port": "Seriell port",
+                    "time_close": "Tid att stänga",
+                    "time_open": "Tid att öppna"
+                },
+                "data_description": {
+                    "address": "Enhetens hexadecimala adress på 6 tecken.",
+                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är upprullad och stängd att duken är nedrullad, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
+                    "serial_port": "Den seriella port som din enhet är ansluten till.",
+                    "time_close": "Tiden det tar att stänga enheten.",
+                    "time_open": "Tiden det tar att öppna enheten."
+                },
+                "description": "Jag har lagt ner mycket tid och arbete på att utveckla och underhålla den här integrationen. Om du tycker att den är användbar, överväg gärna att stödja den fortsatta utvecklingen genom att [sponsra mig på GitHub]({github_sponsors_url}) eller [bjuda mig på en kaffe ☕️]({buymeacoffee_url}).\n\nDitt stöd uppskattas mycket och hjälper mig att hålla motivationen uppe för att fortsätta utveckla och underhålla den här integrationen!",
+                "title": "Konfigurera om {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adress",
                     "device_type": "Enhetstyp",
-                    "inverted": "Invert beteende",
-                    "serial_port": "Serial Port",
-                    "time_close": "Närtid",
-                    "time_open": "Öppen tid"
+                    "inverted": "Vänd beteendet",
+                    "serial_port": "Seriell port",
+                    "time_close": "Tid att stänga",
+                    "time_open": "Tid att öppna"
                 },
                 "data_description": {
-                    "address": "6 tecken hexadecimal adress på enheten.",
-                    "inverted": "Denna integration följer Cover Entity, där öppen betyder att skärmen återkallas och stängs skärmen extraheras, på samma sätt gardiner och garageportar fungerar. För en projektionsskärm är detta kontraintuitivt. Du kan vända beteendet.",
-                    "serial_port": "Serieporten din enhet är ansluten till.",
-                    "time_close": "Dags att stänga enheten.",
-                    "time_open": "Dags att öppna enheten."
-                }
+                    "address": "Enhetens hexadecimala adress på 6 tecken.",
+                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är upprullad och stängd att duken är nedrullad, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
+                    "serial_port": "Den seriella port som din enhet är ansluten till.",
+                    "time_close": "Tiden det tar att stänga enheten.",
+                    "time_open": "Tiden det tar att öppna enheten."
+                },
+                "description": "Jag har lagt ner mycket tid och arbete på att utveckla och underhålla den här integrationen. Om du tycker att den är användbar, överväg gärna att stödja den fortsatta utvecklingen genom att [sponsra mig på GitHub]({github_sponsors_url}) eller [bjuda mig på en kaffe ☕️]({buymeacoffee_url}).\n\nDitt stöd uppskattas mycket och hjälper mig att hålla motivationen uppe för att fortsätta utveckla och underhålla den här integrationen!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektor Lift"
+            "name": "Projektorlift"
         },
         "projector_screen": {
-            "name": "Projektor Screen"
+            "name": "Projektorduk"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Öppet Öppet Öppet",
-                    "closing": "Öppna",
-                    "open": "Stängt",
-                    "opening": "Stängning"
+                    "closed": "Öppen",
+                    "closing": "Öppnar",
+                    "open": "Stängd",
+                    "opening": "Stänger"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Stängd",
+                    "closing": "Stänger",
+                    "open": "Öppen",
+                    "opening": "Öppnar"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Öppet Öppet Öppet",
-                    "closing": "Öppna",
-                    "open": "Stängt",
-                    "opening": "Stängning"
+                    "closed": "Öppen",
+                    "closing": "Öppnar",
+                    "open": "Stängd",
+                    "opening": "Stänger"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Stängd",
+                    "closing": "Stänger",
+                    "open": "Öppen",
+                    "opening": "Öppnar"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invert beteende",
-                    "time_close": "Närtid",
-                    "time_open": "Öppen tid"
-                },
-                "data_description": {
-                    "inverted": "Denna integration följer Cover Entity, där öppen betyder att skärmen återkallas och stängs skärmen extraheras, på samma sätt gardiner och garageportar fungerar. För en projektionsskärm är detta kontraintuitivt. Du kan vända beteendet.",
-                    "time_close": "Dags att stänga projektorhissen.",
-                    "time_open": "Dags att öppna projektorhissen."
-                },
-                "title": "Projektor lyft alternativ"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invert beteende",
-                    "time_close": "Närtid",
-                    "time_open": "Öppen tid"
-                },
-                "data_description": {
-                    "inverted": "Denna integration följer Cover Entity, där öppen betyder att skärmen återkallas och stängs skärmen extraheras, på samma sätt gardiner och garageportar fungerar. För en projektionsskärm är detta kontraintuitivt. Du kan vända beteendet.",
-                    "time_close": "Dags att stänga projektorskärmen.",
-                    "time_open": "Dags att öppna projektorskärmen."
-                },
-                "title": "Projector skärm alternativ"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Det gick inte att ansluta"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektor lyft",
+                "projector_lift": "Projektorlift",
                 "projector_screen": "Projektorduk"
             }
         }

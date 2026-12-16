@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Lift za projektor",
+        "projector_screen": "Projekciono platno"
+    },
     "config": {
         "abort": {
-            "already_configured": "Уређај је већ конфигурисан"
+            "already_configured": "Uređaj je već podešen"
         },
         "error": {
-            "cannot_connect": "Повезивање није успело",
-            "invalid_address": "Неважећа адреса",
-            "nonexisting_serial_port": "Серијски порт не постоји",
-            "unknown": "Неочекивана грешка"
+            "cannot_connect": "Povezivanje nije uspelo",
+            "invalid_address": "Nevažeća adresa"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "Адреса",
-                    "device_type": "Тип уређаја",
-                    "inverted": "Инвертно понашање",
-                    "serial_port": "Серијски порт",
-                    "time_close": "Време затварања",
-                    "time_open": "Отворено време"
+                    "address": "Adresa",
+                    "inverted": "Obrni ponašanje",
+                    "serial_port": "Serijski port",
+                    "time_close": "Vreme zatvaranja",
+                    "time_open": "Vreme otvaranja"
                 },
                 "data_description": {
-                    "address": "Хексадецимална адреса уређаја од 6 знакова.",
-                    "inverted": "Ова интеграција прати Цовер Ентити, где отворен значи да се екран увлачи, а затворен се екран извлачи, на исти начин на који функционишу завесе и гаражна врата. За пројекционо платно ово је контраинтуитивно. Можете преокренути понашање.",
-                    "serial_port": "Серијски порт на који је ваш уређај повезан.",
-                    "time_close": "Време потребно за затварање уређаја.",
-                    "time_open": "Време потребно за отварање уређаја."
-                }
+                    "address": "Heksadecimalna adresa uređaja od 6 znakova.",
+                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
+                    "serial_port": "Serijski port na koji je vaš uređaj povezan.",
+                    "time_close": "Vreme potrebno za zatvaranje uređaja.",
+                    "time_open": "Vreme potrebno za otvaranje uređaja."
+                },
+                "description": "Uložio sam mnogo vremena i truda u razvoj i održavanje ove integracije. Ako vam je korisna, razmislite o tome da podržite njen dalji razvoj tako što ćete [me sponzorisati na GitHub-u]({github_sponsors_url}) ili [mi kupiti kafu ☕️]({buymeacoffee_url}).\n\nVaša podrška se veoma ceni i pomaže mi da ostanem motivisan da nastavim sa razvojem i održavanjem ove integracije!",
+                "title": "Ponovno podešavanje {title}"
+            },
+            "user": {
+                "data": {
+                    "address": "Adresa",
+                    "device_type": "Tip uređaja",
+                    "inverted": "Obrni ponašanje",
+                    "serial_port": "Serijski port",
+                    "time_close": "Vreme zatvaranja",
+                    "time_open": "Vreme otvaranja"
+                },
+                "data_description": {
+                    "address": "Heksadecimalna adresa uređaja od 6 znakova.",
+                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
+                    "serial_port": "Serijski port na koji je vaš uređaj povezan.",
+                    "time_close": "Vreme potrebno za zatvaranje uređaja.",
+                    "time_open": "Vreme potrebno za otvaranje uređaja."
+                },
+                "description": "Uložio sam mnogo vremena i truda u razvoj i održavanje ove integracije. Ako vam je korisna, razmislite o tome da podržite njen dalji razvoj tako što ćete [me sponzorisati na GitHub-u]({github_sponsors_url}) ili [mi kupiti kafu ☕️]({buymeacoffee_url}).\n\nVaša podrška se veoma ceni i pomaže mi da ostanem motivisan da nastavim sa razvojem i održavanjem ove integracije!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Пројектор Лифт"
+            "name": "Lift za projektor"
         },
         "projector_screen": {
-            "name": "Екран пројектора"
+            "name": "Projekciono platno"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Отвори",
-                    "closing": "Отварање",
-                    "open": "Затворено",
-                    "opening": "Затварање"
+                    "closed": "Otvoreno",
+                    "closing": "Otvaranje",
+                    "open": "Zatvoreno",
+                    "opening": "Zatvaranje"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Zatvoreno",
+                    "closing": "Zatvaranje",
+                    "open": "Otvoreno",
+                    "opening": "Otvaranje"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Отвори",
-                    "closing": "Отварање",
-                    "open": "Затворено",
-                    "opening": "Затварање"
+                    "closed": "Otvoreno",
+                    "closing": "Otvaranje",
+                    "open": "Zatvoreno",
+                    "opening": "Zatvaranje"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Zatvoreno",
+                    "closing": "Zatvaranje",
+                    "open": "Otvoreno",
+                    "opening": "Otvaranje"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Инвертно понашање",
-                    "time_close": "Време затварања",
-                    "time_open": "Отворено време"
-                },
-                "data_description": {
-                    "inverted": "Ова интеграција прати Цовер Ентити, где отворен значи да се екран увлачи, а затворен се екран извлачи, на исти начин на који функционишу завесе и гаражна врата. За пројекционо платно ово је контраинтуитивно. Можете преокренути понашање.",
-                    "time_close": "Време потребно за затварање подизача пројектора.",
-                    "time_open": "Време потребно за отварање лифта пројектора."
-                },
-                "title": "Опције подизања пројектора"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Инвертно понашање",
-                    "time_close": "Време затварања",
-                    "time_open": "Отворено време"
-                },
-                "data_description": {
-                    "inverted": "Ова интеграција прати Цовер Ентити, где отворен значи да се екран увлачи, а затворен се екран извлачи, на исти начин на који функционишу завесе и гаражна врата. За пројекционо платно ово је контраинтуитивно. Можете преокренути понашање.",
-                    "time_close": "Време потребно за затварање платна пројектора.",
-                    "time_open": "Време потребно да се отвори екран пројектора."
-                },
-                "title": "Опције екрана пројектора"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Povezivanje nije uspelo"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Подизање пројектора",
-                "projector_screen": "Екран пројектора"
+                "projector_lift": "Lift za projektor",
+                "projector_screen": "Projekciono platno"
             }
         }
     }

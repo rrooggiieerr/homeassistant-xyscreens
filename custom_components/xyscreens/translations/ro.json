@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Lift pentru proiector",
+        "projector_screen": "Ecran de proiecție"
+    },
     "config": {
         "abort": {
-            "already_configured": "Dispozitivul este deja configurat"
+            "already_configured": "Dispozitivul a fost configurat deja"
         },
         "error": {
-            "cannot_connect": "Eșec la conectare",
-            "invalid_address": "Adresa nevalidă",
-            "nonexisting_serial_port": "Bietul de el nu există.",
-            "unknown": "Eroare neașteptată"
+            "cannot_connect": "A eșuat conectarea",
+            "invalid_address": "Adresă nevalidă"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresă",
+                    "inverted": "Inversează comportamentul",
+                    "serial_port": "Port serial",
+                    "time_close": "Timp de închidere",
+                    "time_open": "Timp de deschidere"
+                },
+                "data_description": {
+                    "address": "Adresa hexazecimală de 6 caractere a dispozitivului.",
+                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este strâns, iar închis că ecranul este desfășurat, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
+                    "serial_port": "Portul serial la care este conectat dispozitivul tău.",
+                    "time_close": "Timpul necesar pentru închiderea dispozitivului.",
+                    "time_open": "Timpul necesar pentru deschiderea dispozitivului."
+                },
+                "description": "Am investit mult timp și efort în dezvoltarea și întreținerea acestei integrări. Dacă o găsești utilă, te rog să iei în considerare susținerea dezvoltării ei în continuare [sponsorizându-mă pe GitHub]({github_sponsors_url}) sau [cumpărându-mi o cafea ☕️]({buymeacoffee_url}).\n\nSprijinul tău este foarte apreciat și mă ajută să rămân motivat să continui dezvoltarea și întreținerea acestei integrări!",
+                "title": "Reconfigurează {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresă",
-                    "device_type": "Tip dispozitiv",
-                    "inverted": "Comportament inversat",
+                    "device_type": "Tip de dispozitiv",
+                    "inverted": "Inversează comportamentul",
                     "serial_port": "Port serial",
                     "time_close": "Timp de închidere",
-                    "time_open": "Timp liber"
+                    "time_open": "Timp de deschidere"
                 },
                 "data_description": {
-                    "address": "Adresa hexazecimala 6 caractere a dispozitivului.",
-                    "inverted": "Această integrare urmează entității de acoperire, în cazul în care este deschisă, înseamnă că ecranul este retras și închis ecranul este extras, în același mod în care funcționează perdelele și ușile garajului. Pentru un ecran de proiecție acest lucru este contraintuitiv. Poţi inversa comportamentul.",
-                    "serial_port": "Portul serial la care e conectat dispozitivul tău.",
-                    "time_close": "Timpul necesar pentru a închide dispozitivul.",
-                    "time_open": "Timpul necesar pentru a deschide dispozitivul."
-                }
+                    "address": "Adresa hexazecimală de 6 caractere a dispozitivului.",
+                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este strâns, iar închis că ecranul este desfășurat, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
+                    "serial_port": "Portul serial la care este conectat dispozitivul tău.",
+                    "time_close": "Timpul necesar pentru închiderea dispozitivului.",
+                    "time_open": "Timpul necesar pentru deschiderea dispozitivului."
+                },
+                "description": "Am investit mult timp și efort în dezvoltarea și întreținerea acestei integrări. Dacă o găsești utilă, te rog să iei în considerare susținerea dezvoltării ei în continuare [sponsorizându-mă pe GitHub]({github_sponsors_url}) sau [cumpărându-mi o cafea ☕️]({buymeacoffee_url}).\n\nSprijinul tău este foarte apreciat și mă ajută să rămân motivat să continui dezvoltarea și întreținerea acestei integrări!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Lift proiector"
+            "name": "Lift pentru proiector"
         },
         "projector_screen": {
-            "name": "Ecranul proiectorului"
+            "name": "Ecran de proiecție"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Deschide",
-                    "closing": "Deschidere",
+                    "closed": "Deschis",
+                    "closing": "Se deschide",
                     "open": "Închis",
-                    "opening": "Închidere"
+                    "opening": "Se închide"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Închis",
+                    "closing": "Se închide",
+                    "open": "Deschis",
+                    "opening": "Se deschide"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Deschide",
-                    "closing": "Deschidere",
+                    "closed": "Deschis",
+                    "closing": "Se deschide",
                     "open": "Închis",
-                    "opening": "Închidere"
+                    "opening": "Se închide"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Închis",
+                    "closing": "Se închide",
+                    "open": "Deschis",
+                    "opening": "Se deschide"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Comportament inversat",
-                    "time_close": "Timp de închidere",
-                    "time_open": "Timp liber"
-                },
-                "data_description": {
-                    "inverted": "Această integrare urmează entității de acoperire, în cazul în care este deschisă, înseamnă că ecranul este retras și închis ecranul este extras, în același mod în care funcționează perdelele și ușile garajului. Pentru un ecran de proiecție acest lucru este contraintuitiv. Poţi inversa comportamentul.",
-                    "time_close": "Timpul necesar pentru a închide lift proiector.",
-                    "time_open": "Timpul necesar pentru a deschide lift proiector."
-                },
-                "title": "Opțiuni de ridicare proiector"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Comportament inversat",
-                    "time_close": "Timp de închidere",
-                    "time_open": "Timp liber"
-                },
-                "data_description": {
-                    "inverted": "Această integrare urmează entității de acoperire, în cazul în care este deschisă, înseamnă că ecranul este retras și închis ecranul este extras, în același mod în care funcționează perdelele și ușile garajului. Pentru un ecran de proiecție acest lucru este contraintuitiv. Poţi inversa comportamentul.",
-                    "time_close": "Timpul necesar pentru a închide ecranul proiectorului.",
-                    "time_open": "Timpul necesar pentru a deschide ecranul proiectorului."
-                },
-                "title": "Opțiuni ecran proiector"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "A eșuat conectarea"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Liftul proiectorului",
-                "projector_screen": "Ecran proiector"
+                "projector_lift": "Lift pentru proiector",
+                "projector_screen": "Ecran de proiecție"
             }
         }
     }

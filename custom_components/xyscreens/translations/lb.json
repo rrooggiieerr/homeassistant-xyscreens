@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Beamer-Lift",
+        "projector_screen": "Projektiounsläinwand"
+    },
     "config": {
         "abort": {
-            "already_configured": "Den Apparat ass scho konfiguréiert"
+            "already_configured": "Apparat ass scho konfiguréiert"
         },
         "error": {
-            "cannot_connect": "Konnt net konnektéieren",
-            "invalid_address": "Invalid Adress",
-            "nonexisting_serial_port": "Serial poort existéiert net",
-            "unknown": "Onerwaarte Feeler"
+            "cannot_connect": "Feeler beim verbannen",
+            "invalid_address": "Ongëlteg Adress"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adress",
+                    "inverted": "Verhalen ëmdréinen",
+                    "serial_port": "Serielle Port",
+                    "time_close": "Zoumaachdauer",
+                    "time_open": "Opmaachdauer"
+                },
+                "data_description": {
+                    "address": "Déi 6-stelleg hexadezimal Adress vum Apparat.",
+                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand opgerullt ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
+                    "serial_port": "De serielle Port, un deen däin Apparat ugeschloss ass.",
+                    "time_close": "D'Zäit, déi den Apparat brauch fir zouzegoen.",
+                    "time_open": "D'Zäit, déi den Apparat brauch fir opzegoen."
+                },
+                "description": "Ech hu vill Zäit a Méi an d'Entwécklung an den Ënnerhalt vun dëser Integratioun gestach. Wann s du se nëtzlech fënns, ënnerstëtz w.e.g. hir weider Entwécklung, andeems s du [mech op GitHub sponsers]({github_sponsors_url}) oder [mir e Kaffi spendéiers ☕️]({buymeacoffee_url}).\n\nDeng Ënnerstëtzung gëtt immens geschätzt an hëlleft mer, motivéiert ze bleiwen, dës Integratioun weider z'entwéckelen an z'ënnerhalen!",
+                "title": "{title} nei konfiguréieren"
+            },
             "user": {
                 "data": {
                     "address": "Adress",
-                    "device_type": "Apparat Typ",
+                    "device_type": "Apparattyp",
                     "inverted": "Verhalen ëmdréinen",
-                    "serial_port": "Serial port",
-                    "time_close": "Zoumaachen Zäit",
-                    "time_open": "Open Zäit"
+                    "serial_port": "Serielle Port",
+                    "time_close": "Zoumaachdauer",
+                    "time_open": "Opmaachdauer"
                 },
                 "data_description": {
-                    "address": "Déi 6 Zeechen hexadezimal Adress vum Apparat.",
-                    "inverted": "Dës Integratioun follegt der Cover Entity, wou oppen heescht datt den Ecran zréckgezunn ass an zou ass den Ecran extrahéiert, déiselwecht wéi Gardinen a Garagendieren funktionnéieren. Fir e Projektiounsscreen ass dëst kontraintuitiv. Dir kënnt d'Verhalen ëmsetzen.",
-                    "serial_port": "De Serien Hafen mat Ärem Apparat ugeschloss ass.",
-                    "time_close": "Zäit néideg fir den Apparat zouzemaachen.",
-                    "time_open": "Zäit néideg fir den Apparat opzemaachen."
-                }
+                    "address": "Déi 6-stelleg hexadezimal Adress vum Apparat.",
+                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand opgerullt ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
+                    "serial_port": "De serielle Port, un deen däin Apparat ugeschloss ass.",
+                    "time_close": "D'Zäit, déi den Apparat brauch fir zouzegoen.",
+                    "time_open": "D'Zäit, déi den Apparat brauch fir opzegoen."
+                },
+                "description": "Ech hu vill Zäit a Méi an d'Entwécklung an den Ënnerhalt vun dëser Integratioun gestach. Wann s du se nëtzlech fënns, ënnerstëtz w.e.g. hir weider Entwécklung, andeems s du [mech op GitHub sponsers]({github_sponsors_url}) oder [mir e Kaffi spendéiers ☕️]({buymeacoffee_url}).\n\nDeng Ënnerstëtzung gëtt immens geschätzt an hëlleft mer, motivéiert ze bleiwen, dës Integratioun weider z'entwéckelen an z'ënnerhalen!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektor Lift"
+            "name": "Beamer-Lift"
         },
         "projector_screen": {
-            "name": "Projektor Écran"
+            "name": "Projektiounsläinwand"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Oppen",
-                    "closing": "Ouverture",
-                    "open": "Zougemaach",
-                    "opening": "Ofschloss"
+                    "closed": "Op",
+                    "closing": "Geet op",
+                    "open": "Zou",
+                    "opening": "Geet zou"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Zou",
+                    "closing": "Geet zou",
+                    "open": "Op",
+                    "opening": "Geet op"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Oppen",
-                    "closing": "Ouverture",
-                    "open": "Zougemaach",
-                    "opening": "Ofschloss"
+                    "closed": "Op",
+                    "closing": "Geet op",
+                    "open": "Zou",
+                    "opening": "Geet zou"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Zou",
+                    "closing": "Geet zou",
+                    "open": "Op",
+                    "opening": "Geet op"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Verhalen ëmdréinen",
-                    "time_close": "Zoumaachen Zäit",
-                    "time_open": "Open Zäit"
-                },
-                "data_description": {
-                    "inverted": "Dës Integratioun follegt der Cover Entity, wou oppen heescht datt den Ecran zréckgezunn ass an zou ass den Ecran extrahéiert, déiselwecht wéi Gardinen a Garagendieren funktionnéieren. Fir e Projektiounsscreen ass dëst kontraintuitiv. Dir kënnt d'Verhalen ëmsetzen.",
-                    "time_close": "Zäit néideg fir de Projektor Lift zouzemaachen.",
-                    "time_open": "Zäit néideg fir de Projektor Lift opzemaachen."
-                },
-                "title": "Projector Lift Optiounen"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Verhalen ëmdréinen",
-                    "time_close": "Zoumaachen Zäit",
-                    "time_open": "Open Zäit"
-                },
-                "data_description": {
-                    "inverted": "Dës Integratioun follegt der Cover Entity, wou oppen heescht datt den Ecran zréckgezunn ass an zou ass den Ecran extrahéiert, déiselwecht wéi Gardinen a Garagendieren funktionnéieren. Fir e Projektiounsscreen ass dëst kontraintuitiv. Dir kënnt d'Verhalen ëmsetzen.",
-                    "time_close": "Zäit néideg fir de Projektorbildschierm zouzemaachen.",
-                    "time_open": "Zäit néideg fir de Projektorbildschierm opzemaachen."
-                },
-                "title": "Projector Écran Optiounen"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Feeler beim verbannen"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektor Lift",
-                "projector_screen": "Projektor Écran"
+                "projector_lift": "Beamer-Lift",
+                "projector_screen": "Projektiounsläinwand"
             }
         }
     }

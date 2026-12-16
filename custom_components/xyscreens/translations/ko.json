@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "프로젝터 리프트",
+        "projector_screen": "프로젝터 스크린"
+    },
     "config": {
         "abort": {
-            "already_configured": "이미 구성"
+            "already_configured": "기기가 이미 구성되었습니다"
         },
         "error": {
-            "cannot_connect": "연결 실패",
-            "invalid_address": "잘못된 주소",
-            "nonexisting_serial_port": "Serial poort는 존재하지 않습니다.",
-            "unknown": "잘못된 오류"
+            "cannot_connect": "연결하지 못했습니다",
+            "invalid_address": "잘못된 주소"
         },
         "step": {
-            "user": {
+            "reconfigure": {
                 "data": {
-                    "address": "이름 *",
-                    "device_type": "장치 유형",
-                    "inverted": "Invert 행동",
-                    "serial_port": "직렬 포트",
-                    "time_close": "맨 위로",
-                    "time_open": "영업시간"
+                    "address": "주소",
+                    "inverted": "동작 반전",
+                    "serial_port": "시리얼 포트",
+                    "time_close": "닫힘 시간",
+                    "time_open": "열림 시간"
                 },
                 "data_description": {
-                    "address": "장치의 6 문자 hexadecimal 주소.",
-                    "inverted": "이 통합은 Cover Entity를 따르고, 열려있는 방법은 스크린을 철회하고 닫히고 스크린은 추출되고, 동일한 방법 커튼과 차고 문 일입니다. 투상 화면을 위해 이것은 합리적입니다. 행동을 반전 할 수 있습니다.",
-                    "serial_port": "직렬 포트 장치가 연결됩니다.",
-                    "time_close": "장치를 닫는 데 필요한 시간.",
-                    "time_open": "장치를 여는 데 필요한 시간."
-                }
+                    "address": "기기의 6자리 16진수 주소입니다.",
+                    "inverted": "이 통합구성요소는 커버 구성요소를 따르며, 열림은 스크린이 말려 올라간 상태이고 닫힘은 스크린이 펼쳐진 상태를 의미합니다. 이는 커튼과 차고 문이 작동하는 방식과 같습니다. 프로젝션 스크린에는 직관적이지 않으므로 동작을 반전할 수 있습니다.",
+                    "serial_port": "기기가 연결된 시리얼 포트입니다.",
+                    "time_close": "기기를 닫는 데 필요한 시간입니다.",
+                    "time_open": "기기를 여는 데 필요한 시간입니다."
+                },
+                "description": "이 통합구성요소를 개발하고 유지 관리하는 데 많은 시간과 노력을 들였습니다. 유용하다고 생각되시면 [GitHub에서 후원하기]({github_sponsors_url}) 또는 [커피 한 잔 사주기 ☕️]({buymeacoffee_url})로 지속적인 개발을 지원해 주세요.\n\n여러분의 지원에 깊이 감사드리며, 이 통합구성요소를 계속 개발하고 유지 관리하는 데 큰 힘이 됩니다!",
+                "title": "{title} 재구성"
+            },
+            "user": {
+                "data": {
+                    "address": "주소",
+                    "device_type": "기기 유형",
+                    "inverted": "동작 반전",
+                    "serial_port": "시리얼 포트",
+                    "time_close": "닫힘 시간",
+                    "time_open": "열림 시간"
+                },
+                "data_description": {
+                    "address": "기기의 6자리 16진수 주소입니다.",
+                    "inverted": "이 통합구성요소는 커버 구성요소를 따르며, 열림은 스크린이 말려 올라간 상태이고 닫힘은 스크린이 펼쳐진 상태를 의미합니다. 이는 커튼과 차고 문이 작동하는 방식과 같습니다. 프로젝션 스크린에는 직관적이지 않으므로 동작을 반전할 수 있습니다.",
+                    "serial_port": "기기가 연결된 시리얼 포트입니다.",
+                    "time_close": "기기를 닫는 데 필요한 시간입니다.",
+                    "time_open": "기기를 여는 데 필요한 시간입니다."
+                },
+                "description": "이 통합구성요소를 개발하고 유지 관리하는 데 많은 시간과 노력을 들였습니다. 유용하다고 생각되시면 [GitHub에서 후원하기]({github_sponsors_url}) 또는 [커피 한 잔 사주기 ☕️]({buymeacoffee_url})로 지속적인 개발을 지원해 주세요.\n\n여러분의 지원에 깊이 감사드리며, 이 통합구성요소를 계속 개발하고 유지 관리하는 데 큰 힘이 됩니다!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "영사기 상승"
+            "name": "프로젝터 리프트"
         },
         "projector_screen": {
-            "name": "Projector 스크린"
+            "name": "프로젝터 스크린"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "기타",
-                    "closing": "- 연혁",
-                    "open": "【특징】",
-                    "opening": "뚱 베어"
+                    "closed": "열림",
+                    "closing": "열리는 중",
+                    "open": "닫힘",
+                    "opening": "닫히는 중"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "닫힘",
+                    "closing": "닫히는 중",
+                    "open": "열림",
+                    "opening": "열리는 중"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "기타",
-                    "closing": "- 연혁",
-                    "open": "【특징】",
-                    "opening": "뚱 베어"
+                    "closed": "열림",
+                    "closing": "열리는 중",
+                    "open": "닫힘",
+                    "opening": "닫히는 중"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "닫힘",
+                    "closing": "닫히는 중",
+                    "open": "열림",
+                    "opening": "열리는 중"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invert 행동",
-                    "time_close": "맨 위로",
-                    "time_open": "영업시간"
-                },
-                "data_description": {
-                    "inverted": "이 통합은 Cover Entity를 따르고, 열려있는 방법은 스크린을 철회하고 닫히고 스크린은 추출되고, 동일한 방법 커튼과 차고 문 일입니다. 투상 화면을 위해 이것은 합리적입니다. 행동을 반전 할 수 있습니다.",
-                    "time_close": "프로젝터 리프트를 닫는 데 필요한 시간.",
-                    "time_open": "프로젝터 리프트를 여는 데 필요한 시간."
-                },
-                "title": "Projector 리프트 옵션"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invert 행동",
-                    "time_close": "맨 위로",
-                    "time_open": "영업시간"
-                },
-                "data_description": {
-                    "inverted": "이 통합은 Cover Entity를 따르고, 열려있는 방법은 스크린을 철회하고 닫히고 스크린은 추출되고, 동일한 방법 커튼과 차고 문 일입니다. 투상 화면을 위해 이것은 합리적입니다. 행동을 반전 할 수 있습니다.",
-                    "time_close": "프로젝터 화면 닫기에 필요한 시간.",
-                    "time_open": "영사기 스크린을 여는 데 필요한 시간."
-                },
-                "title": "Projector 화면 옵션"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "연결하지 못했습니다"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "영사기 상승",
-                "projector_screen": "영사기 스크린"
+                "projector_lift": "프로젝터 리프트",
+                "projector_screen": "프로젝터 스크린"
             }
         }
     }

@@ -1,97 +1,109 @@
 {
+    "common": {
+        "projector_lift": "Projektorlift",
+        "projector_screen": "Projektorlærred"
+    },
     "config": {
         "abort": {
-            "already_configured": "Enhed er allerede konfigureret"
+            "already_configured": "Enheden er allerede konfigureret"
         },
         "error": {
-            "cannot_connect": "Kunne ikke forbinde",
-            "invalid_address": "Ugyldig adresse",
-            "nonexisting_serial_port": "Seriepoort findes ikke",
-            "unknown": "Uventet fejl"
+            "cannot_connect": "Forbindelse mislykkedes",
+            "invalid_address": "Ugyldig adresse"
         },
         "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresse",
+                    "inverted": "Omvend adfærd",
+                    "serial_port": "Sti til seriel enhed",
+                    "time_close": "Lukkevarighed",
+                    "time_open": "Åbningsvarighed"
+                },
+                "data_description": {
+                    "address": "Enhedens hexadecimale adresse på 6 tegn.",
+                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er rullet op, og lukket, at lærredet er rullet ned, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
+                    "serial_port": "Den serielle port, som din enhed er tilsluttet.",
+                    "time_close": "Den tid, det tager at lukke enheden.",
+                    "time_open": "Den tid, det tager at åbne enheden."
+                },
+                "description": "Jeg har brugt meget tid og mange kræfter på at udvikle og vedligeholde denne integration. Hvis du finder den nyttig, så overvej venligst at støtte den fortsatte udvikling ved at [sponsorere mig på GitHub]({github_sponsors_url}) eller [give mig en kop kaffe ☕️]({buymeacoffee_url}).\n\nDin støtte er meget værdsat og hjælper mig med at bevare motivationen til at fortsætte med at udvikle og vedligeholde denne integration!",
+                "title": "Omkonfigurer {title}"
+            },
             "user": {
                 "data": {
                     "address": "Adresse",
                     "device_type": "Enhedstype",
-                    "inverted": "Invertér opførsel",
-                    "serial_port": "Seriel port",
-                    "time_close": "Lukketid",
-                    "time_open": "Åben tid"
+                    "inverted": "Omvend adfærd",
+                    "serial_port": "Sti til seriel enhed",
+                    "time_close": "Lukkevarighed",
+                    "time_open": "Åbningsvarighed"
                 },
                 "data_description": {
-                    "address": "Den 6 tegn hexadecimal adresse på enheden.",
-                    "inverted": "Denne integration følger Cover Entity, hvor åben betyder skærmen er trukket tilbage og lukket skærmen er udtrukket, samme måde gardiner og garagedøre arbejde. For en projektionsskærm er dette kontraintuitivt. Du kan vende adfærden.",
-                    "serial_port": "Den serielle port din enhed er forbundet til.",
-                    "time_close": "Tid til at lukke enheden.",
-                    "time_open": "Tid til at åbne enheden."
-                }
+                    "address": "Enhedens hexadecimale adresse på 6 tegn.",
+                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er rullet op, og lukket, at lærredet er rullet ned, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
+                    "serial_port": "Den serielle port, som din enhed er tilsluttet.",
+                    "time_close": "Den tid, det tager at lukke enheden.",
+                    "time_open": "Den tid, det tager at åbne enheden."
+                },
+                "description": "Jeg har brugt meget tid og mange kræfter på at udvikle og vedligeholde denne integration. Hvis du finder den nyttig, så overvej venligst at støtte den fortsatte udvikling ved at [sponsorere mig på GitHub]({github_sponsors_url}) eller [give mig en kop kaffe ☕️]({buymeacoffee_url}).\n\nDin støtte er meget værdsat og hjælper mig med at bevare motivationen til at fortsætte med at udvikle og vedligeholde denne integration!"
             }
         }
     },
     "device": {
         "projector_lift": {
-            "name": "Projektorløfter"
+            "name": "Projektorlift"
         },
         "projector_screen": {
-            "name": "Projektorskærm"
+            "name": "Projektorlærred"
         }
     },
     "entity": {
         "cover": {
             "projector_lift": {
                 "state": {
-                    "closed": "Åbn",
-                    "closing": "Åbning",
+                    "closed": "Åben",
+                    "closing": "Åbner",
                     "open": "Lukket",
-                    "opening": "Afslutning"
+                    "opening": "Lukker"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Lukket",
+                    "closing": "Lukker",
+                    "open": "Åben",
+                    "opening": "Åbner"
                 }
             },
             "projector_screen": {
                 "state": {
-                    "closed": "Åbn",
-                    "closing": "Åbning",
+                    "closed": "Åben",
+                    "closing": "Åbner",
                     "open": "Lukket",
-                    "opening": "Afslutning"
+                    "opening": "Lukker"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Lukket",
+                    "closing": "Lukker",
+                    "open": "Åben",
+                    "opening": "Åbner"
                 }
             }
         }
     },
-    "options": {
-        "step": {
-            "projector_lift": {
-                "data": {
-                    "inverted": "Invertér opførsel",
-                    "time_close": "Lukketid",
-                    "time_open": "Åben tid"
-                },
-                "data_description": {
-                    "inverted": "Denne integration følger Cover Entity, hvor åben betyder skærmen er trukket tilbage og lukket skærmen er udtrukket, samme måde gardiner og garagedøre arbejde. For en projektionsskærm er dette kontraintuitivt. Du kan vende adfærden.",
-                    "time_close": "Tid til at lukke projektorelevatoren.",
-                    "time_open": "Tid til at åbne projektorelevatoren."
-                },
-                "title": "Tilvalg for projektorløft"
-            },
-            "projector_screen": {
-                "data": {
-                    "inverted": "Invertér opførsel",
-                    "time_close": "Lukketid",
-                    "time_open": "Åben tid"
-                },
-                "data_description": {
-                    "inverted": "Denne integration følger Cover Entity, hvor åben betyder skærmen er trukket tilbage og lukket skærmen er udtrukket, samme måde gardiner og garagedøre arbejde. For en projektionsskærm er dette kontraintuitivt. Du kan vende adfærden.",
-                    "time_close": "Tid til at lukke projektorskærmen.",
-                    "time_open": "Tid til at åbne projektorskærmen."
-                },
-                "title": "Indstillinger for projektorskærm"
-            }
+    "exceptions": {
+        "connection_error": {
+            "message": "Forbindelse mislykkedes"
         }
     },
     "selector": {
         "device_type": {
             "options": {
-                "projector_lift": "Projektionsløft",
-                "projector_screen": "Projektorskærm"
+                "projector_lift": "Projektorlift",
+                "projector_screen": "Projektorlærred"
             }
         }
     }
