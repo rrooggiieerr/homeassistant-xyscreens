@@ -1,0 +1,110 @@
+{
+    "common": {
+        "projector_lift": "Projektorheis",
+        "projector_screen": "Projektorlerret"
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Eininga er allereie konfigurert"
+        },
+        "error": {
+            "cannot_connect": "Klarte ikkje å kople til",
+            "invalid_address": "Ugyldig adresse"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "address": "Adresse",
+                    "inverted": "Snu åtferda",
+                    "serial_port": "Seriell port",
+                    "time_close": "Tid for å lukke",
+                    "time_open": "Tid for å opne"
+                },
+                "data_description": {
+                    "address": "Den heksadesimale adressa til eininga, på 6 teikn.",
+                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er rulla opp, og lukka at lerretet er rulla ned, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
+                    "serial_port": "Den serielle porten som eininga di er kopla til.",
+                    "time_close": "Tida det tek å lukke eininga.",
+                    "time_open": "Tida det tek å opne eininga."
+                },
+                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, vurder å støtte vidare utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe til å halde fram med å utvikle og halde ved like denne integrasjonen!",
+                "title": "Konfigurer {title} på nytt"
+            },
+            "user": {
+                "data": {
+                    "address": "Adresse",
+                    "device_type": "Einingstype",
+                    "inverted": "Snu åtferda",
+                    "serial_port": "Seriell port",
+                    "time_close": "Tid for å lukke",
+                    "time_open": "Tid for å opne"
+                },
+                "data_description": {
+                    "address": "Den heksadesimale adressa til eininga, på 6 teikn.",
+                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er rulla opp, og lukka at lerretet er rulla ned, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
+                    "serial_port": "Den serielle porten som eininga di er kopla til.",
+                    "time_close": "Tida det tek å lukke eininga.",
+                    "time_open": "Tida det tek å opne eininga."
+                },
+                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, vurder å støtte vidare utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe til å halde fram med å utvikle og halde ved like denne integrasjonen!"
+            }
+        }
+    },
+    "device": {
+        "projector_lift": {
+            "name": "Projektorheis"
+        },
+        "projector_screen": {
+            "name": "Projektorlerret"
+        }
+    },
+    "entity": {
+        "cover": {
+            "projector_lift": {
+                "state": {
+                    "closed": "Open",
+                    "closing": "Opnar",
+                    "open": "Lukka",
+                    "opening": "Lukkar"
+                }
+            },
+            "projector_lift_inverted": {
+                "state": {
+                    "closed": "Lukka",
+                    "closing": "Lukkar",
+                    "open": "Open",
+                    "opening": "Opnar"
+                }
+            },
+            "projector_screen": {
+                "state": {
+                    "closed": "Open",
+                    "closing": "Opnar",
+                    "open": "Lukka",
+                    "opening": "Lukkar"
+                }
+            },
+            "projector_screen_inverted": {
+                "state": {
+                    "closed": "Lukka",
+                    "closing": "Lukkar",
+                    "open": "Open",
+                    "opening": "Opnar"
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "connection_error": {
+            "message": "Klarte ikkje å kople til"
+        }
+    },
+    "selector": {
+        "device_type": {
+            "options": {
+                "projector_lift": "Projektorheis",
+                "projector_screen": "Projektorlerret"
+            }
+        }
+    }
+}
