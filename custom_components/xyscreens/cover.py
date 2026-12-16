@@ -112,8 +112,6 @@ class XYScreensCover(CoverEntity, RestoreEntity):
         )
         self._attr_unique_id = config_entry_id
 
-        self._entry_id = config_entry_id
-
         translation_key = f"{device_type}_inverted" if inverted else device_type
 
         self.entity_description = CoverEntityDescription(
@@ -265,12 +263,19 @@ class XYScreensCover(CoverEntity, RestoreEntity):
     async def async_set_cover_position(self, **kwargs: Any) -> None:
         """Move the cover to a specific position."""
         position = kwargs[ATTR_POSITION]
-        if self.current_cover_position == position:
+        # The library counts the position from the top.
+        library_position = position if self._inverted else 100 - position
+
+        # Use the library's live state: the cover's own position is only updated
+        # every second while the screen moves.
+        state, current_position = self._screen.update_status()
+        if (
+            state not in (XYScreensState.UPWARD, XYScreensState.DOWNWARD)
+            and round(current_position) == library_position
+        ):
+            # The screen already stands still at this position.
             return
 
-        if not self._inverted:
-            await self._screen.async_set_position(100 - position)
-        else:
-            await self._screen.async_set_position(position)
+        await self._screen.async_set_position(library_position)
 
         self._start_updater(timedelta(seconds=1))

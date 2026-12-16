@@ -154,6 +154,21 @@ async def test_set_current_position(
     mock_xyscreens.async_set_position.assert_not_awaited()
 
 
+async def test_set_position_while_moving(
+    hass: HomeAssistant, mock_xyscreens: MagicMock, entity_id: str
+) -> None:
+    """Test setting the position a moving screen passes still stops it there."""
+    mock_xyscreens.update_status.return_value = (XYScreensState.DOWNWARD, 40.0)
+    await _update(hass, entity_id)
+    state = hass.states.get(entity_id)
+    assert state is not None
+    assert state.attributes[ATTR_CURRENT_POSITION] == 60
+
+    await _call(hass, SERVICE_SET_COVER_POSITION, entity_id, {ATTR_POSITION: 60})
+
+    mock_xyscreens.async_set_position.assert_awaited_once_with(40)
+
+
 @pytest.mark.parametrize(
     ("inverted", "screen_state", "library_position", "expected_state", "position"),
     [
