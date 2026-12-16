@@ -144,16 +144,12 @@ class XYScreensConfigFlow(ConfigFlow, domain=DOMAIN):
     async def _async_validate_and_test(
         self,
         user_input: dict[str, Any],
-        device_type: str | None = None,
+        device_type: str,
     ) -> tuple[dict[str, str], dict[str, Any], dict[str, Any]]:
         """Validate the input and test the connection."""
         errors: dict[str, str] = {}
         serial_port = user_input[CONF_SERIAL_PORT]
         address = user_input[CONF_ADDRESS]
-        device_type = user_input.get(CONF_DEVICE_TYPE, device_type)
-
-        if device_type is None:
-            errors["base"] = "unknown"
 
         # Validate the address.
         if not validate_address(address):
@@ -192,7 +188,9 @@ class XYScreensConfigFlow(ConfigFlow, domain=DOMAIN):
             serial_port = user_input[CONF_SERIAL_PORT]
             device_type = user_input[CONF_DEVICE_TYPE]
 
-            errors, data, options = await self._async_validate_and_test(user_input)
+            errors, data, options = await self._async_validate_and_test(
+                user_input, device_type
+            )
 
             if not errors:
                 # Make sure the serial port + address combination is not already used.

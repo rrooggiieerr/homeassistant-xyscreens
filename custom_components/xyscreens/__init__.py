@@ -6,7 +6,7 @@ from typing import Any, Final
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_ADDRESS, Platform
 from homeassistant.core import HomeAssistant, callback
-from homeassistant.exceptions import ConfigEntryError, ConfigEntryNotReady
+from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers import entity_registry as er
 from xyscreens import XYScreens
 
@@ -61,20 +61,6 @@ async def async_unload_entry(hass: HomeAssistant, entry: XYScreensConfigEntry) -
 
 async def async_migrate_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> None:
     """Migrate old entry."""
-    if config_entry.version > 3:
-        # This means the user has downgraded from a future version
-        raise ConfigEntryError(
-            translation_domain=DOMAIN, translation_key="downgrade_not_supported"
-        )
-
-    if config_entry.version == 3:
-        hass.config_entries.async_update_entry(
-            config_entry,
-            minor_version=2,
-            version=2,
-        )
-        return
-
     if config_entry.version == 1:
         _LOGGER.debug("Migrating config entry from 1 to 2")
         new_title = config_entry.data[CONF_SERIAL_PORT]
