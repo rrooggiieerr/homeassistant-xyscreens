@@ -27,7 +27,7 @@
                     "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
                     "time_open": "Koha e nevojshme për të hapur pajisjen."
                 },
-                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutem merrni në konsideratë të mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose duke [më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më ndihmon të mbetem i motivuar për të vazhduar zhvillimin dhe mirëmbajtjen e këtij integrimi!",
+                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutemi konsideroni ta mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose [duke më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më motivon të vazhdoj zhvillimin dhe mirëmbajtjen e këtij integrimi!",
                 "title": "Rikonfiguro {title}"
             },
             "user": {
@@ -46,7 +46,7 @@
                     "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
                     "time_open": "Koha e nevojshme për të hapur pajisjen."
                 },
-                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutem merrni në konsideratë të mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose duke [më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më ndihmon të mbetem i motivuar për të vazhduar zhvillimin dhe mirëmbajtjen e këtij integrimi!"
+                "description": "Kam investuar shumë kohë dhe përpjekje në zhvillimin dhe mirëmbajtjen e këtij integrimi. Nëse ju duket i dobishëm, ju lutemi konsideroni ta mbështetni zhvillimin e tij të mëtejshëm duke [më sponsorizuar në GitHub]({github_sponsors_url}) ose [duke më blerë një kafe ☕️]({buymeacoffee_url}).\n\nMbështetja juaj vlerësohet shumë dhe më motivon të vazhdoj zhvillimin dhe mirëmbajtjen e këtij integrimi!"
             }
         }
     },

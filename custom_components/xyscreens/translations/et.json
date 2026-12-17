@@ -27,7 +27,7 @@
                     "time_close": "Seadme sulgemiseks kuluv aeg.",
                     "time_open": "Seadme avamiseks kuluv aeg."
                 },
-                "description": "Olen pannud selle sidumise arendamisse ja hooldamisse palju aega ja vaeva. Kui see on sulle kasulik, kaalu palun selle edasise arenduse toetamist, [toetades mind GitHubis]({github_sponsors_url}) või [ostes mulle tassi kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see aitab mul säilitada motivatsiooni selle sidumise edasiseks arendamiseks ja hooldamiseks!",
+                "description": "Olen selle sidumise arendamisse ja hooldamisse panustanud palju aega ja vaeva. Kui pead seda kasulikuks, kaalu selle edasise arenduse toetamist, [sponsoreerides mind GitHubis]({github_sponsors_url}) või [ostes mulle kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see motiveerib mind seda sidumist edasi arendama ja hooldama!",
                 "title": "Seadista {title} uuesti"
             },
             "user": {
@@ -46,7 +46,7 @@
                     "time_close": "Seadme sulgemiseks kuluv aeg.",
                     "time_open": "Seadme avamiseks kuluv aeg."
                 },
-                "description": "Olen pannud selle sidumise arendamisse ja hooldamisse palju aega ja vaeva. Kui see on sulle kasulik, kaalu palun selle edasise arenduse toetamist, [toetades mind GitHubis]({github_sponsors_url}) või [ostes mulle tassi kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see aitab mul säilitada motivatsiooni selle sidumise edasiseks arendamiseks ja hooldamiseks!"
+                "description": "Olen selle sidumise arendamisse ja hooldamisse panustanud palju aega ja vaeva. Kui pead seda kasulikuks, kaalu selle edasise arenduse toetamist, [sponsoreerides mind GitHubis]({github_sponsors_url}) või [ostes mulle kohvi ☕️]({buymeacoffee_url}).\n\nSinu toetust hinnatakse väga ja see motiveerib mind seda sidumist edasi arendama ja hooldama!"
             }
         }
     },

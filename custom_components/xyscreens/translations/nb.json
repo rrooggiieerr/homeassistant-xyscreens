@@ -27,7 +27,7 @@
                     "time_close": "Tiden det tar å lukke enheten.",
                     "time_open": "Tiden det tar å åpne enheten."
                 },
-                "description": "Jeg har lagt ned mye tid og arbeid i å utvikle og vedlikeholde denne integrasjonen. Hvis du synes den er nyttig, vurder å støtte videre utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere en kaffe på meg ☕️]({buymeacoffee_url}).\n\nStøtten din settes stor pris på og hjelper meg å holde motivasjonen oppe for å fortsette å utvikle og vedlikeholde denne integrasjonen!",
+                "description": "Jeg har lagt ned mye tid og arbeid i å utvikle og vedlikeholde denne integrasjonen. Hvis du synes den er nyttig, kan du vurdere å støtte den videre utviklingen ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere en kaffe på meg ☕️]({buymeacoffee_url}).\n\nStøtten din settes stor pris på og hjelper meg å holde motivasjonen oppe for å fortsette å utvikle og vedlikeholde denne integrasjonen!",
                 "title": "Konfigurer {title} på nytt"
             },
             "user": {
@@ -46,7 +46,7 @@
                     "time_close": "Tiden det tar å lukke enheten.",
                     "time_open": "Tiden det tar å åpne enheten."
                 },
-                "description": "Jeg har lagt ned mye tid og arbeid i å utvikle og vedlikeholde denne integrasjonen. Hvis du synes den er nyttig, vurder å støtte videre utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere en kaffe på meg ☕️]({buymeacoffee_url}).\n\nStøtten din settes stor pris på og hjelper meg å holde motivasjonen oppe for å fortsette å utvikle og vedlikeholde denne integrasjonen!"
+                "description": "Jeg har lagt ned mye tid og arbeid i å utvikle og vedlikeholde denne integrasjonen. Hvis du synes den er nyttig, kan du vurdere å støtte den videre utviklingen ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere en kaffe på meg ☕️]({buymeacoffee_url}).\n\nStøtten din settes stor pris på og hjelper meg å holde motivasjonen oppe for å fortsette å utvikle og vedlikeholde denne integrasjonen!"
             }
         }
     },

@@ -27,7 +27,7 @@
                     "time_close": "Tida det tek å lukke eininga.",
                     "time_open": "Tida det tek å opne eininga."
                 },
-                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, vurder å støtte vidare utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe til å halde fram med å utvikle og halde ved like denne integrasjonen!",
+                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, kan du vurdere å støtte den vidare utviklinga ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe for å halde fram med å utvikle og halde ved like denne integrasjonen!",
                 "title": "Konfigurer {title} på nytt"
             },
             "user": {
@@ -46,7 +46,7 @@
                     "time_close": "Tida det tek å lukke eininga.",
                     "time_open": "Tida det tek å opne eininga."
                 },
-                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, vurder å støtte vidare utvikling ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe til å halde fram med å utvikle og halde ved like denne integrasjonen!"
+                "description": "Eg har lagt ned mykje tid og arbeid i å utvikle og halde ved like denne integrasjonen. Om du synest han er nyttig, kan du vurdere å støtte den vidare utviklinga ved å [sponse meg på GitHub]({github_sponsors_url}) eller [spandere ein kaffi på meg ☕️]({buymeacoffee_url}).\n\nStøtta di blir sett stor pris på og hjelper meg å halde motivasjonen oppe for å halde fram med å utvikle og halde ved like denne integrasjonen!"
             }
         }
     },
