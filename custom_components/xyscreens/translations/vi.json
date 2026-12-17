@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Địa chỉ thập lục phân gồm 6 ký tự của thiết bị.",
-                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được cuộn lên và đóng nghĩa là màn được thả xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
+                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được nâng lên và đóng nghĩa là màn được hạ xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
                     "serial_port": "Cổng nối tiếp mà thiết bị của bạn được kết nối.",
                     "time_close": "Thời gian cần để đóng thiết bị.",
                     "time_open": "Thời gian cần để mở thiết bị."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Địa chỉ thập lục phân gồm 6 ký tự của thiết bị.",
-                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được cuộn lên và đóng nghĩa là màn được thả xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
+                    "inverted": "Tích hợp này tuân theo thực thể rèm (cover), trong đó mở nghĩa là màn được nâng lên và đóng nghĩa là màn được hạ xuống, giống như cách rèm cửa và cửa ga-ra hoạt động. Với màn chiếu, điều này không trực quan. Bạn có thể đảo ngược hành vi.",
                     "serial_port": "Cổng nối tiếp mà thiết bị của bạn được kết nối.",
                     "time_close": "Thời gian cần để đóng thiết bị.",
                     "time_open": "Thời gian cần để mở thiết bị."

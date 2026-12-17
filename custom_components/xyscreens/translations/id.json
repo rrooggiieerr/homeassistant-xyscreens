@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Alamat heksadesimal 6 karakter dari perangkat.",
-                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar tergulung dan tertutup berarti layar terbentang, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
+                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar dinaikkan dan tertutup berarti layar diturunkan, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
                     "serial_port": "Port serial tempat perangkat Anda terhubung.",
                     "time_close": "Waktu yang dibutuhkan untuk menutup perangkat.",
                     "time_open": "Waktu yang dibutuhkan untuk membuka perangkat."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Alamat heksadesimal 6 karakter dari perangkat.",
-                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar tergulung dan tertutup berarti layar terbentang, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
+                    "inverted": "Integrasi ini mengikuti entitas penutup (cover), di mana terbuka berarti layar dinaikkan dan tertutup berarti layar diturunkan, sama seperti cara kerja tirai dan pintu garasi. Untuk layar proyektor, hal ini tidak intuitif. Anda dapat membalik perilaku ini.",
                     "serial_port": "Port serial tempat perangkat Anda terhubung.",
                     "time_close": "Waktu yang dibutuhkan untuk menutup perangkat.",
                     "time_open": "Waktu yang dibutuhkan untuk membuka perangkat."

@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "6 simbolių šešioliktainis įrenginio adresas.",
-                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas susuktas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
+                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas pakeltas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
                     "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas jūsų įrenginys.",
                     "time_close": "Laikas, reikalingas įrenginiui uždaryti.",
                     "time_open": "Laikas, reikalingas įrenginiui atidaryti."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "6 simbolių šešioliktainis įrenginio adresas.",
-                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas susuktas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
+                    "inverted": "Ši integracija atitinka uždangos (cover) objektą, kuriame atidaryta reiškia, kad ekranas pakeltas, o uždaryta – kad ekranas nuleistas, lygiai taip pat, kaip veikia užuolaidos ir garažo vartai. Projekciniam ekranui tai neintuityvu. Galite apversti šią elgseną.",
                     "serial_port": "Nuoseklusis prievadas, prie kurio prijungtas jūsų įrenginys.",
                     "time_close": "Laikas, reikalingas įrenginiui uždaryti.",
                     "time_open": "Laikas, reikalingas įrenginiui atidaryti."

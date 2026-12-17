@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Az eszköz 6 karakteres hexadecimális címe.",
-                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van tekerve, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
+                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van húzva, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
                     "serial_port": "A soros port, amelyhez az eszköz csatlakozik.",
                     "time_close": "Az eszköz bezárásához szükséges idő.",
                     "time_open": "Az eszköz kinyitásához szükséges idő."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Az eszköz 6 karakteres hexadecimális címe.",
-                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van tekerve, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
+                    "inverted": "Ez az integráció a redőny (cover) entitást követi, ahol a nyitott azt jelenti, hogy a vászon fel van húzva, a zárt pedig azt, hogy a vászon le van engedve, ugyanúgy, ahogy a függönyök és a garázskapuk működnek. Vetítővászon esetén ez nem magától értetődő. A működés megfordítható.",
                     "serial_port": "A soros port, amelyhez az eszköz csatlakozik.",
                     "time_close": "Az eszköz bezárásához szükséges idő.",
                     "time_open": "Az eszköz kinyitásához szükséges idő."

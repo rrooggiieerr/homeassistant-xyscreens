@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "L'indirizzo esadecimale di 6 caratteri del dispositivo.",
-                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è avvolto e chiuso che il telo è srotolato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
+                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è alzato e chiuso che il telo è abbassato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
                     "serial_port": "La porta seriale a cui è collegato il dispositivo.",
                     "time_close": "Tempo necessario per chiudere il dispositivo.",
                     "time_open": "Tempo necessario per aprire il dispositivo."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "L'indirizzo esadecimale di 6 caratteri del dispositivo.",
-                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è avvolto e chiuso che il telo è srotolato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
+                    "inverted": "Questa integrazione segue l'entità copertura (cover), in cui aperto significa che il telo è alzato e chiuso che il telo è abbassato, proprio come funzionano tende e porte del garage. Per un telo di proiezione questo è poco intuitivo. Puoi invertire il comportamento.",
                     "serial_port": "La porta seriale a cui è collegato il dispositivo.",
                     "time_close": "Tempo necessario per chiudere il dispositivo.",
                     "time_open": "Tempo necessario per aprire il dispositivo."

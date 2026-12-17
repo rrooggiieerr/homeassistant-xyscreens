@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Adresa hexazecimală de 6 caractere a dispozitivului.",
-                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este strâns, iar închis că ecranul este desfășurat, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
+                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este ridicat, iar închis că ecranul este coborât, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
                     "serial_port": "Portul serial la care este conectat dispozitivul tău.",
                     "time_close": "Timpul necesar pentru închiderea dispozitivului.",
                     "time_open": "Timpul necesar pentru deschiderea dispozitivului."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Adresa hexazecimală de 6 caractere a dispozitivului.",
-                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este strâns, iar închis că ecranul este desfășurat, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
+                    "inverted": "Această integrare urmează entitatea de tip acoperire (cover), unde deschis înseamnă că ecranul este ridicat, iar închis că ecranul este coborât, la fel cum funcționează draperiile și ușile de garaj. Pentru un ecran de proiecție, acest lucru este contraintuitiv. Poți inversa comportamentul.",
                     "serial_port": "Portul serial la care este conectat dispozitivul tău.",
                     "time_close": "Timpul necesar pentru închiderea dispozitivului.",
                     "time_open": "Timpul necesar pentru deschiderea dispozitivului."

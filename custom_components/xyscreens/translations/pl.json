@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "6-znakowy szesnastkowy adres urządzenia.",
-                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest zwinięty, a zamknięte, że ekran jest rozwinięty, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
+                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest podniesiony, a zamknięte, że ekran jest opuszczony, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
                     "serial_port": "Port szeregowy, do którego podłączone jest urządzenie.",
                     "time_close": "Czas potrzebny do zamknięcia urządzenia.",
                     "time_open": "Czas potrzebny do otwarcia urządzenia."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "6-znakowy szesnastkowy adres urządzenia.",
-                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest zwinięty, a zamknięte, że ekran jest rozwinięty, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
+                    "inverted": "Ta integracja działa zgodnie z encją osłony (cover), w której otwarte oznacza, że ekran jest podniesiony, a zamknięte, że ekran jest opuszczony, tak samo jak działają zasłony i bramy garażowe. W przypadku ekranu projekcyjnego jest to nieintuicyjne. Możesz odwrócić to działanie.",
                     "serial_port": "Port szeregowy, do którego podłączone jest urządzenie.",
                     "time_close": "Czas potrzebny do zamknięcia urządzenia.",
                     "time_open": "Czas potrzebny do otwarcia urządzenia."

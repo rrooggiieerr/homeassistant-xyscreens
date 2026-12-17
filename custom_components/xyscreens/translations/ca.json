@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "L'adreça hexadecimal de 6 caràcters del dispositiu.",
-                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està recollida i tancat que la pantalla està desplegada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
+                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està pujada i tancat que la pantalla està baixada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
                     "serial_port": "El port sèrie al qual està connectat el dispositiu.",
                     "time_close": "Temps necessari per tancar el dispositiu.",
                     "time_open": "Temps necessari per obrir el dispositiu."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "L'adreça hexadecimal de 6 caràcters del dispositiu.",
-                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està recollida i tancat que la pantalla està desplegada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
+                    "inverted": "Aquesta integració segueix l'entitat de coberta (cover), on obert vol dir que la pantalla està pujada i tancat que la pantalla està baixada, igual que les cortines i les portes de garatge. Per a una pantalla de projecció això és poc intuïtiu. Pots invertir el comportament.",
                     "serial_port": "El port sèrie al qual està connectat el dispositiu.",
                     "time_close": "Temps necessari per tancar el dispositiu.",
                     "time_open": "Temps necessari per obrir el dispositiu."

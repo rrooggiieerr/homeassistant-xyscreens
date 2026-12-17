@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "6-znaková hexadecimálna adresa zariadenia.",
-                    "inverted": "Táto integrácia sa riadi entitou krytu (cover), kde otvorené znamená, že plátno je navinuté, a zatvorené, že plátno je spustené, rovnako ako fungujú závesy a garážové brány. Pri projekčnom plátne je to neintuitívne. Správanie môžete obrátiť.",
+                    "inverted": "Táto integrácia sa riadi entitou krytu (cover), kde otvorené znamená, že plátno je vytiahnuté, a zatvorené, že plátno je spustené, rovnako ako fungujú závesy a garážové brány. Pri projekčnom plátne je to neintuitívne. Správanie môžete obrátiť.",
                     "serial_port": "Sériový port, ku ktorému je zariadenie pripojené.",
                     "time_close": "Čas potrebný na zatvorenie zariadenia.",
                     "time_open": "Čas potrebný na otvorenie zariadenia."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "6-znaková hexadecimálna adresa zariadenia.",
-                    "inverted": "Táto integrácia sa riadi entitou krytu (cover), kde otvorené znamená, že plátno je navinuté, a zatvorené, že plátno je spustené, rovnako ako fungujú závesy a garážové brány. Pri projekčnom plátne je to neintuitívne. Správanie môžete obrátiť.",
+                    "inverted": "Táto integrácia sa riadi entitou krytu (cover), kde otvorené znamená, že plátno je vytiahnuté, a zatvorené, že plátno je spustené, rovnako ako fungujú závesy a garážové brány. Pri projekčnom plátne je to neintuitívne. Správanie môžete obrátiť.",
                     "serial_port": "Sériový port, ku ktorému je zariadenie pripojené.",
                     "time_close": "Čas potrebný na zatvorenie zariadenia.",
                     "time_open": "Čas potrebný na otvorenie zariadenia."

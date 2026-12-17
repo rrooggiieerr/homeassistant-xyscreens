@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está recolhida e fechado que a tela está estendida, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está levantada e fechado que a tela está abaixada, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
                     "serial_port": "A porta serial à qual seu dispositivo está conectado.",
                     "time_close": "Tempo necessário para fechar o dispositivo.",
                     "time_open": "Tempo necessário para abrir o dispositivo."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está recolhida e fechado que a tela está estendida, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que a tela está levantada e fechado que a tela está abaixada, da mesma forma que funcionam cortinas e portões de garagem. Para uma tela de projeção isso é contraintuitivo. Você pode inverter o comportamento.",
                     "serial_port": "A porta serial à qual seu dispositivo está conectado.",
                     "time_close": "Tempo necessário para fechar o dispositivo.",
                     "time_open": "Tempo necessário para abrir o dispositivo."

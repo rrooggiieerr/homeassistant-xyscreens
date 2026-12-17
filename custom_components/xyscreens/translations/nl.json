@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Het hexadecimale adres van 6 tekens van het apparaat.",
-                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgerold en dicht dat het scherm is uitgerold, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
+                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgehaald en dicht dat het scherm is neergelaten, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
                     "serial_port": "De seriële poort waarop je apparaat is aangesloten.",
                     "time_close": "Tijd die nodig is om het apparaat te sluiten.",
                     "time_open": "Tijd die nodig is om het apparaat te openen."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Het hexadecimale adres van 6 tekens van het apparaat.",
-                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgerold en dicht dat het scherm is uitgerold, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
+                    "inverted": "Deze integratie volgt de cover-entiteit, waarbij open betekent dat het scherm is opgehaald en dicht dat het scherm is neergelaten, net zoals bij gordijnen en garagedeuren. Voor een projectiescherm is dit niet intuïtief. Je kunt het gedrag omkeren.",
                     "serial_port": "De seriële poort waarop je apparaat is aangesloten.",
                     "time_close": "Tijd die nodig is om het apparaat te sluiten.",
                     "time_open": "Tijd die nodig is om het apparaat te openen."

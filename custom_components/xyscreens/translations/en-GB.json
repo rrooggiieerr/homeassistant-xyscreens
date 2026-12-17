@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "The 6 character hexadecimal address of the device.",
-                    "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extended, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
+                    "inverted": "This integration follows the Cover Entity, where open means the screen is raised and closed means it's lowered, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
                     "serial_port": "The serial port your device is connected to.",
                     "time_close": "Time needed to close the device.",
                     "time_open": "Time needed to open the device."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "The 6 character hexadecimal address of the device.",
-                    "inverted": "This integration follows the Cover Entity, where open means the screen is retracted and closed the screen is extended, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
+                    "inverted": "This integration follows the Cover Entity, where open means the screen is raised and closed means it's lowered, the same way curtains and garage doors work. For a projection screen this is counterintuitive. You can reverse the behaviour.",
                     "serial_port": "The serial port your device is connected to.",
                     "time_close": "Time needed to close the device.",
                     "time_open": "Time needed to open the device."

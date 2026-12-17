@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Seoladh heicsidheachúlach 6 charachtar an ghléis.",
-                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán crapaithe isteach agus dúnta go bhfuil an scáileán sínte amach, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
+                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán ardaithe agus dúnta go bhfuil an scáileán íslithe, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
                     "serial_port": "An port sraitheach a bhfuil do ghléas ceangailte leis.",
                     "time_close": "An t-am a theastaíonn chun an gléas a dhúnadh.",
                     "time_open": "An t-am a theastaíonn chun an gléas a oscailt."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Seoladh heicsidheachúlach 6 charachtar an ghléis.",
-                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán crapaithe isteach agus dúnta go bhfuil an scáileán sínte amach, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
+                    "inverted": "Leanann an comhtháthú seo an t-aonán clúdaigh (cover), áit a gciallaíonn oscailte go bhfuil an scáileán ardaithe agus dúnta go bhfuil an scáileán íslithe, díreach mar a oibríonn cuirtíní agus doirse garáiste. I gcás scáileán teilgin, tá sé seo frith-iomasach. Is féidir leat an t-iompar a aisiompú.",
                     "serial_port": "An port sraitheach a bhfuil do ghléas ceangailte leis.",
                     "time_close": "An t-am a theastaíonn chun an gléas a dhúnadh.",
                     "time_open": "An t-am a theastaíonn chun an gléas a oscailt."

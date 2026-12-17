@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "O enderezo hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está recollida e pechado que a pantalla está despregada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
+                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está subida e pechado que a pantalla está baixada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
                     "serial_port": "O porto serie ao que está conectado o teu dispositivo.",
                     "time_close": "Tempo necesario para pechar o dispositivo.",
                     "time_open": "Tempo necesario para abrir o dispositivo."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "O enderezo hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está recollida e pechado que a pantalla está despregada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
+                    "inverted": "Esta integración segue a entidade de cuberta (cover), onde aberto significa que a pantalla está subida e pechado que a pantalla está baixada, igual que funcionan as cortinas e as portas de garaxe. Para unha pantalla de proxección isto é pouco intuitivo. Podes inverter o comportamento.",
                     "serial_port": "O porto serie ao que está conectado o teu dispositivo.",
                     "time_close": "Tempo necesario para pechar o dispositivo.",
                     "time_open": "Tempo necesario para abrir o dispositivo."

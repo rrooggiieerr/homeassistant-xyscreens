@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que o ecrã está recolhido e fechado que o ecrã está estendido, tal como funcionam as cortinas e os portões de garagem. Para um ecrã de projeção, isto é contraintuitivo. Pode inverter o comportamento.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que o ecrã está levantado e fechado que o ecrã está baixado, tal como funcionam as cortinas e os portões de garagem. Para um ecrã de projeção, isto é contraintuitivo. Pode inverter o comportamento.",
                     "serial_port": "A porta série à qual o seu dispositivo está ligado.",
                     "time_close": "Tempo necessário para fechar o dispositivo.",
                     "time_open": "Tempo necessário para abrir o dispositivo."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "O endereço hexadecimal de 6 caracteres do dispositivo.",
-                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que o ecrã está recolhido e fechado que o ecrã está estendido, tal como funcionam as cortinas e os portões de garagem. Para um ecrã de projeção, isto é contraintuitivo. Pode inverter o comportamento.",
+                    "inverted": "Esta integração segue a entidade de cobertura (cover), em que aberto significa que o ecrã está levantado e fechado que o ecrã está baixado, tal como funcionam as cortinas e os portões de garagem. Para um ecrã de projeção, isto é contraintuitivo. Pode inverter o comportamento.",
                     "serial_port": "A porta série à qual o seu dispositivo está ligado.",
                     "time_close": "Tempo necessário para fechar o dispositivo.",
                     "time_open": "Tempo necessário para abrir o dispositivo."

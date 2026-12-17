@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Seadme 6-märgiline kuueteistkümnendaadress.",
-                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on kokku rullitud, ja suletud, et ekraan on lahti rullitud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
+                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on üles tõstetud, ja suletud, et ekraan on alla lastud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
                     "serial_port": "Jadaport, millega sinu seade on ühendatud.",
                     "time_close": "Seadme sulgemiseks kuluv aeg.",
                     "time_open": "Seadme avamiseks kuluv aeg."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Seadme 6-märgiline kuueteistkümnendaadress.",
-                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on kokku rullitud, ja suletud, et ekraan on lahti rullitud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
+                    "inverted": "See sidumine järgib katte olemit (cover), kus avatud tähendab, et ekraan on üles tõstetud, ja suletud, et ekraan on alla lastud, nii nagu töötavad kardinad ja garaažiuksed. Projektori ekraani puhul on see vastuintuitiivne. Saad käitumise ümber pöörata.",
                     "serial_port": "Jadaport, millega sinu seade on ühendatud.",
                     "time_close": "Seadme sulgemiseks kuluv aeg.",
                     "time_open": "Seadme avamiseks kuluv aeg."

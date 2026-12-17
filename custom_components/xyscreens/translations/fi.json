@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Laitteen 6-merkkinen heksadesimaaliosoite.",
-                    "inverted": "Tämä integraatio noudattaa suojaentiteettiä (cover), jossa auki tarkoittaa, että kangas on rullattu ylös, ja kiinni, että kangas on laskettu alas, samaan tapaan kuin verhot ja autotallin ovet toimivat. Projektorikankaalle tämä on epäintuitiivista. Voit kääntää toiminnan.",
+                    "inverted": "Tämä integraatio noudattaa suojaentiteettiä (cover), jossa auki tarkoittaa, että kangas on nostettu ylös, ja kiinni, että kangas on laskettu alas, samaan tapaan kuin verhot ja autotallin ovet toimivat. Projektorikankaalle tämä on epäintuitiivista. Voit kääntää toiminnan.",
                     "serial_port": "Sarjaportti, johon laitteesi on liitetty.",
                     "time_close": "Laitteen sulkemiseen tarvittava aika.",
                     "time_open": "Laitteen avaamiseen tarvittava aika."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Laitteen 6-merkkinen heksadesimaaliosoite.",
-                    "inverted": "Tämä integraatio noudattaa suojaentiteettiä (cover), jossa auki tarkoittaa, että kangas on rullattu ylös, ja kiinni, että kangas on laskettu alas, samaan tapaan kuin verhot ja autotallin ovet toimivat. Projektorikankaalle tämä on epäintuitiivista. Voit kääntää toiminnan.",
+                    "inverted": "Tämä integraatio noudattaa suojaentiteettiä (cover), jossa auki tarkoittaa, että kangas on nostettu ylös, ja kiinni, että kangas on laskettu alas, samaan tapaan kuin verhot ja autotallin ovet toimivat. Projektorikankaalle tämä on epäintuitiivista. Voit kääntää toiminnan.",
                     "serial_port": "Sarjaportti, johon laitteesi on liitetty.",
                     "time_close": "Laitteen sulkemiseen tarvittava aika.",
                     "time_open": "Laitteen avaamiseen tarvittava aika."

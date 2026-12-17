@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Gailuaren 6 karaktereko helbide hamaseitarra.",
-                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila bilduta dagoela, eta itxita pantaila zabalduta dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
+                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila igota dagoela, eta itxita pantaila jaitsita dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
                     "serial_port": "Zure gailua konektatuta dagoen serie-ataka.",
                     "time_close": "Gailua ixteko behar den denbora.",
                     "time_open": "Gailua irekitzeko behar den denbora."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Gailuaren 6 karaktereko helbide hamaseitarra.",
-                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila bilduta dagoela, eta itxita pantaila zabalduta dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
+                    "inverted": "Integrazio honek estalki-entitatea (cover) jarraitzen du: irekita esan nahi du pantaila igota dagoela, eta itxita pantaila jaitsita dagoela, gortinekin eta garaje-ateekin gertatzen den bezala. Proiekzio-pantaila batentzat hori ez da intuitiboa. Portaera alderantzikatu dezakezu.",
                     "serial_port": "Zure gailua konektatuta dagoen serie-ataka.",
                     "time_close": "Gailua ixteko behar den denbora.",
                     "time_open": "Gailua irekitzeko behar den denbora."

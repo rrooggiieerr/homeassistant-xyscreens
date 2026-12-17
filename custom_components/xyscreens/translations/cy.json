@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Cyfeiriad hecsadegol 6 nod y ddyfais.",
-                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i rholio i fyny a chaeedig yn golygu bod y sgrin wedi'i hymestyn, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
+                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i chodi a chaeedig yn golygu bod y sgrin wedi'i gostwng, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
                     "serial_port": "Y porth cyfresol y mae eich dyfais wedi'i chysylltu ag ef.",
                     "time_close": "Yr amser sydd ei angen i gau'r ddyfais.",
                     "time_open": "Yr amser sydd ei angen i agor y ddyfais."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Cyfeiriad hecsadegol 6 nod y ddyfais.",
-                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i rholio i fyny a chaeedig yn golygu bod y sgrin wedi'i hymestyn, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
+                    "inverted": "Mae'r integreiddiad hwn yn dilyn yr endid gorchudd (cover), lle mae agored yn golygu bod y sgrin wedi'i chodi a chaeedig yn golygu bod y sgrin wedi'i gostwng, yn yr un ffordd ag y mae llenni a drysau garej yn gweithio. Ar gyfer sgrin daflunio, mae hyn yn wrthreddfol. Gallwch wrthdroi'r ymddygiad.",
                     "serial_port": "Y porth cyfresol y mae eich dyfais wedi'i chysylltu ag ef.",
                     "time_close": "Yr amser sydd ei angen i gau'r ddyfais.",
                     "time_open": "Yr amser sydd ei angen i agor y ddyfais."

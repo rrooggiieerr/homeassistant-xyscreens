@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Adresa heksadecimale me 6 karaktere e pajisjes.",
-                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i mbështjellë dhe e mbyllur që ekrani është i shtrirë, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
+                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i ngritur dhe e mbyllur që ekrani është i ulur, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
                     "serial_port": "Porta serike me të cilën është lidhur pajisja juaj.",
                     "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
                     "time_open": "Koha e nevojshme për të hapur pajisjen."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Adresa heksadecimale me 6 karaktere e pajisjes.",
-                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i mbështjellë dhe e mbyllur që ekrani është i shtrirë, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
+                    "inverted": "Ky integrim ndjek entitetin e mbulesës (cover), ku e hapur do të thotë që ekrani është i ngritur dhe e mbyllur që ekrani është i ulur, njësoj si funksionojnë perdet dhe dyert e garazhit. Për një ekran projeksioni kjo nuk është intuitive. Mund ta përmbysni sjelljen.",
                     "serial_port": "Porta serike me të cilën është lidhur pajisja juaj.",
                     "time_close": "Koha e nevojshme për të mbyllur pajisjen.",
                     "time_open": "Koha e nevojshme për të hapur pajisjen."

@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Ierīces 6 rakstzīmju heksadecimālā adrese.",
-                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir sarullēts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
+                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir pacelts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
                     "serial_port": "Seriālais ports, kuram ir pievienota jūsu ierīce.",
                     "time_close": "Laiks, kas nepieciešams ierīces aizvēršanai.",
                     "time_open": "Laiks, kas nepieciešams ierīces atvēršanai."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Ierīces 6 rakstzīmju heksadecimālā adrese.",
-                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir sarullēts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
+                    "inverted": "Šī integrācija seko pārsega (cover) entītijai, kur atvērts nozīmē, ka ekrāns ir pacelts, bet aizvērts — ka ekrāns ir nolaists, tieši tāpat kā darbojas aizkari un garāžas durvis. Projekcijas ekrānam tas ir neintuitīvi. Jūs varat apgriezt šo darbību.",
                     "serial_port": "Seriālais ports, kuram ir pievienota jūsu ierīce.",
                     "time_close": "Laiks, kas nepieciešams ierīces aizvēršanai.",
                     "time_open": "Laiks, kas nepieciešams ierīces atvēršanai."

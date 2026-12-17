@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Enhetens hexadecimala adress på 6 tecken.",
-                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är upprullad och stängd att duken är nedrullad, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
+                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är höjd och stängd att duken är sänkt, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
                     "serial_port": "Den seriella port som din enhet är ansluten till.",
                     "time_close": "Tiden det tar att stänga enheten.",
                     "time_open": "Tiden det tar att öppna enheten."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Enhetens hexadecimala adress på 6 tecken.",
-                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är upprullad och stängd att duken är nedrullad, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
+                    "inverted": "Den här integrationen följer cover-entiteten, där öppen betyder att duken är höjd och stängd att duken är sänkt, på samma sätt som gardiner och garageportar fungerar. För en projektorduk är detta inte intuitivt. Du kan vända på beteendet.",
                     "serial_port": "Den seriella port som din enhet är ansluten till.",
                     "time_close": "Tiden det tar att stänga enheten.",
                     "time_open": "Tiden det tar att öppna enheten."

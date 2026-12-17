@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Cihazın 6 karakterlik onaltılık adresi.",
-                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin sarılı olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
+                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin kaldırılmış olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
                     "serial_port": "Cihazınızın bağlı olduğu seri port.",
                     "time_close": "Cihazın kapanması için gereken süre.",
                     "time_open": "Cihazın açılması için gereken süre."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Cihazın 6 karakterlik onaltılık adresi.",
-                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin sarılı olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
+                    "inverted": "Bu entegrasyon panjur (cover) varlığını izler: açık, perdenin kaldırılmış olduğu; kapalı ise perdenin indirilmiş olduğu anlamına gelir, tıpkı perdelerin ve garaj kapılarının çalıştığı gibi. Projeksiyon perdesi için bu sezgilere aykırıdır. Davranışı tersine çevirebilirsiniz.",
                     "serial_port": "Cihazınızın bağlı olduğu seri port.",
                     "time_close": "Cihazın kapanması için gereken süre.",
                     "time_open": "Cihazın açılması için gereken süre."

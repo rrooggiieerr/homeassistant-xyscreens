@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Den heksadesimale adressa til eininga, på 6 teikn.",
-                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er rulla opp, og lukka at lerretet er rulla ned, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
+                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er heva, og lukka at lerretet er senka, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
                     "serial_port": "Den serielle porten som eininga di er kopla til.",
                     "time_close": "Tida det tek å lukke eininga.",
                     "time_open": "Tida det tek å opne eininga."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Den heksadesimale adressa til eininga, på 6 teikn.",
-                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er rulla opp, og lukka at lerretet er rulla ned, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
+                    "inverted": "Denne integrasjonen følgjer cover-entiteten, der open tyder at lerretet er heva, og lukka at lerretet er senka, på same måte som gardiner og garasjeportar fungerer. For eit projektorlerret er dette lite intuitivt. Du kan snu åtferda.",
                     "serial_port": "Den serielle porten som eininga di er kopla til.",
                     "time_close": "Tida det tek å lukke eininga.",
                     "time_open": "Tida det tek å opne eininga."

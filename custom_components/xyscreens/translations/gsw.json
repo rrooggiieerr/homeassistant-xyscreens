@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "D 6-stellig hexadezimal Adrässe vom Grät.",
-                    "inverted": "Die Integration folgt de Abdeckigs-Entität (Cover), bi dere «offe» heisst, dass d Linwand ufgrollt isch, und «zue», dass d Linwand abegloh isch, genau wie bi Vorhäng und Garagetoor. Für e Projektionslinwand isch das nöd intuitiv. Du chasch s Verhalte umchehre.",
+                    "inverted": "Die Integration folgt de Abdeckigs-Entität (Cover), bi dere «offe» heisst, dass d Linwand obe isch, und «zue», dass d Linwand abe isch, genau wie bi Vorhäng und Garagetoor. Für e Projektionslinwand isch das nöd intuitiv. Du chasch s Verhalte umchehre.",
                     "serial_port": "De seriell Port, wo dis Grät aagschlosse isch.",
                     "time_close": "D Ziit, wo s Grät zum Schliesse bruucht.",
                     "time_open": "D Ziit, wo s Grät zum Öffne bruucht."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "D 6-stellig hexadezimal Adrässe vom Grät.",
-                    "inverted": "Die Integration folgt de Abdeckigs-Entität (Cover), bi dere «offe» heisst, dass d Linwand ufgrollt isch, und «zue», dass d Linwand abegloh isch, genau wie bi Vorhäng und Garagetoor. Für e Projektionslinwand isch das nöd intuitiv. Du chasch s Verhalte umchehre.",
+                    "inverted": "Die Integration folgt de Abdeckigs-Entität (Cover), bi dere «offe» heisst, dass d Linwand obe isch, und «zue», dass d Linwand abe isch, genau wie bi Vorhäng und Garagetoor. Für e Projektionslinwand isch das nöd intuitiv. Du chasch s Verhalte umchehre.",
                     "serial_port": "De seriell Port, wo dis Grät aagschlosse isch.",
                     "time_close": "D Ziit, wo s Grät zum Schliesse bruucht.",
                     "time_open": "D Ziit, wo s Grät zum Öffne bruucht."

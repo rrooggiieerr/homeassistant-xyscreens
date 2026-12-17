@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Heksadecimalna adresa uređaja od 6 znakova.",
-                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
+                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno podignuto, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
                     "serial_port": "Serijski port na koji je vaš uređaj povezan.",
                     "time_close": "Vreme potrebno za zatvaranje uređaja.",
                     "time_open": "Vreme potrebno za otvaranje uređaja."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Heksadecimalna adresa uređaja od 6 znakova.",
-                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno uvučeno, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
+                    "inverted": "Ova integracija prati entitet zastora (cover), gde otvoreno znači da je platno podignuto, a zatvoreno da je platno spušteno, isto kao što rade zavese i garažna vrata. Za projekciono platno to je kontraintuitivno. Ponašanje možete da obrnete.",
                     "serial_port": "Serijski port na koji je vaš uređaj povezan.",
                     "time_close": "Vreme potrebno za zatvaranje uređaja.",
                     "time_open": "Vreme potrebno za otvaranje uređaja."

@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "La 6-signa deksesuma adreso de la aparato.",
-                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas suprenvolvita, kaj fermita, ke la ekrano estas malvolvita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
+                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas levita, kaj fermita, ke la ekrano estas mallevita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
                     "serial_port": "La seria pordo, al kiu via aparato estas konektita.",
                     "time_close": "La tempo bezonata por fermi la aparaton.",
                     "time_open": "La tempo bezonata por malfermi la aparaton."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "La 6-signa deksesuma adreso de la aparato.",
-                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas suprenvolvita, kaj fermita, ke la ekrano estas malvolvita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
+                    "inverted": "Ĉi tiu integraĵo sekvas la kovrilan enton (cover), kie malfermita signifas, ke la ekrano estas levita, kaj fermita, ke la ekrano estas mallevita, same kiel funkcias kurtenoj kaj garaĝpordoj. Por projekcia ekrano tio estas malintuicia. Vi povas inversigi la konduton.",
                     "serial_port": "La seria pordo, al kiu via aparato estas konektita.",
                     "time_close": "La tempo bezonata por fermi la aparaton.",
                     "time_open": "La tempo bezonata por malfermi la aparaton."

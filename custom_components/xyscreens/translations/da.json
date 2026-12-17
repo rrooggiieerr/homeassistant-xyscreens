@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Enhedens hexadecimale adresse på 6 tegn.",
-                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er rullet op, og lukket, at lærredet er rullet ned, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
+                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er hævet, og lukket, at lærredet er sænket, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
                     "serial_port": "Den serielle port, som din enhed er tilsluttet.",
                     "time_close": "Den tid, det tager at lukke enheden.",
                     "time_open": "Den tid, det tager at åbne enheden."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Enhedens hexadecimale adresse på 6 tegn.",
-                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er rullet op, og lukket, at lærredet er rullet ned, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
+                    "inverted": "Denne integration følger cover-entiteten, hvor åben betyder, at lærredet er hævet, og lukket, at lærredet er sænket, på samme måde som gardiner og garageporte fungerer. For et projektorlærred er det ulogisk. Du kan vende adfærden om.",
                     "serial_port": "Den serielle port, som din enhed er tilsluttet.",
                     "time_close": "Den tid, det tager at lukke enheden.",
                     "time_open": "Den tid, det tager at åbne enheden."

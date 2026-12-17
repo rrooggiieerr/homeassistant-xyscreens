@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "6 stafa sextándakerfisvistfang tækisins.",
-                    "inverted": "Þessi samþætting fylgir hlífðareiningunni (cover), þar sem opið þýðir að tjaldið er upprúllað og lokað að tjaldið er dregið niður, alveg eins og gluggatjöld og bílskúrshurðir virka. Fyrir sýningartjald er þetta óeðlilegt. Þú getur snúið hegðuninni við.",
+                    "inverted": "Þessi samþætting fylgir hlífðareiningunni (cover), þar sem opið þýðir að tjaldið er dregið upp og lokað að tjaldið er dregið niður, alveg eins og gluggatjöld og bílskúrshurðir virka. Fyrir sýningartjald er þetta óeðlilegt. Þú getur snúið hegðuninni við.",
                     "serial_port": "Raðtengið sem tækið þitt er tengt við.",
                     "time_close": "Tíminn sem þarf til að loka tækinu.",
                     "time_open": "Tíminn sem þarf til að opna tækið."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "6 stafa sextándakerfisvistfang tækisins.",
-                    "inverted": "Þessi samþætting fylgir hlífðareiningunni (cover), þar sem opið þýðir að tjaldið er upprúllað og lokað að tjaldið er dregið niður, alveg eins og gluggatjöld og bílskúrshurðir virka. Fyrir sýningartjald er þetta óeðlilegt. Þú getur snúið hegðuninni við.",
+                    "inverted": "Þessi samþætting fylgir hlífðareiningunni (cover), þar sem opið þýðir að tjaldið er dregið upp og lokað að tjaldið er dregið niður, alveg eins og gluggatjöld og bílskúrshurðir virka. Fyrir sýningartjald er þetta óeðlilegt. Þú getur snúið hegðuninni við.",
                     "serial_port": "Raðtengið sem tækið þitt er tengt við.",
                     "time_close": "Tíminn sem þarf til að loka tækinu.",
                     "time_open": "Tíminn sem þarf til að opna tækið."

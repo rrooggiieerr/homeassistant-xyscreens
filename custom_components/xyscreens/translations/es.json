@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "La dirección hexadecimal de 6 caracteres del dispositivo.",
-                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está recogida y cerrado que la pantalla está desplegada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
+                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está subida y cerrado que la pantalla está bajada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
                     "serial_port": "El puerto serie al que está conectado tu dispositivo.",
                     "time_close": "Tiempo necesario para cerrar el dispositivo.",
                     "time_open": "Tiempo necesario para abrir el dispositivo."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "La dirección hexadecimal de 6 caracteres del dispositivo.",
-                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está recogida y cerrado que la pantalla está desplegada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
+                    "inverted": "Esta integración sigue la entidad de cubierta (cover), donde abierto significa que la pantalla está subida y cerrado que la pantalla está bajada, igual que funcionan las cortinas y las puertas de garaje. Para una pantalla de proyección esto es poco intuitivo. Puedes invertir el comportamiento.",
                     "serial_port": "El puerto serie al que está conectado tu dispositivo.",
                     "time_close": "Tiempo necesario para cerrar el dispositivo.",
                     "time_open": "Tiempo necesario para abrir el dispositivo."

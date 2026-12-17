@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Die heksadesimale adres van 6 karakters van die toestel.",
-                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgerol is en toe dat die skerm afgerol is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
+                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgetrek is en toe dat die skerm neergelaat is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
                     "serial_port": "Die seriële poort waaraan jou toestel gekoppel is.",
                     "time_close": "Tyd wat nodig is om die toestel toe te maak.",
                     "time_open": "Tyd wat nodig is om die toestel oop te maak."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Die heksadesimale adres van 6 karakters van die toestel.",
-                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgerol is en toe dat die skerm afgerol is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
+                    "inverted": "Hierdie integrasie volg die cover-entiteit, waar oop beteken dat die skerm opgetrek is en toe dat die skerm neergelaat is, net soos gordyne en motorhuisdeure werk. Vir 'n projeksieskerm is dit teen-intuïtief. Jy kan die gedrag omkeer.",
                     "serial_port": "Die seriële poort waaraan jou toestel gekoppel is.",
                     "time_close": "Tyd wat nodig is om die toestel toe te maak.",
                     "time_open": "Tyd wat nodig is om die toestel oop te maak."

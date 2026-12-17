@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "Déi 6-stelleg hexadezimal Adress vum Apparat.",
-                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand opgerullt ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
+                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand eropgezunn ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
                     "serial_port": "De serielle Port, un deen däin Apparat ugeschloss ass.",
                     "time_close": "D'Zäit, déi den Apparat brauch fir zouzegoen.",
                     "time_open": "D'Zäit, déi den Apparat brauch fir opzegoen."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "Déi 6-stelleg hexadezimal Adress vum Apparat.",
-                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand opgerullt ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
+                    "inverted": "Dës Integratioun follegt der Ofdeckungs-Entitéit (Cover), bei där „op“ heescht, datt d'Läinwand eropgezunn ass, an „zou“, datt d'Läinwand erofgelooss ass, genee wéi bei Riddoen a Garagëpaarten. Fir eng Projektiounsläinwand ass dat net intuitiv. Du kanns d'Verhalen ëmdréinen.",
                     "serial_port": "De serielle Port, un deen däin Apparat ugeschloss ass.",
                     "time_close": "D'Zäit, déi den Apparat brauch fir zouzegoen.",
                     "time_open": "D'Zäit, déi den Apparat brauch fir opzegoen."

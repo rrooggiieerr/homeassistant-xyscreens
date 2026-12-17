@@ -22,7 +22,7 @@
                 },
                 "data_description": {
                     "address": "L'adresse hexadécimale à 6 caractères de l'appareil.",
-                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est enroulé et fermé que l'écran est déroulé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
+                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est relevé et fermé que l'écran est abaissé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
                     "serial_port": "Le port série auquel votre appareil est connecté.",
                     "time_close": "Temps nécessaire pour fermer l'appareil.",
                     "time_open": "Temps nécessaire pour ouvrir l'appareil."
@@ -41,7 +41,7 @@
                 },
                 "data_description": {
                     "address": "L'adresse hexadécimale à 6 caractères de l'appareil.",
-                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est enroulé et fermé que l'écran est déroulé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
+                    "inverted": "Cette intégration suit l'entité volet (cover), où ouvert signifie que l'écran est relevé et fermé que l'écran est abaissé, comme pour les rideaux et les portes de garage. Pour un écran de projection, c'est contre-intuitif. Vous pouvez inverser ce comportement.",
                     "serial_port": "Le port série auquel votre appareil est connecté.",
                     "time_close": "Temps nécessaire pour fermer l'appareil.",
                     "time_open": "Temps nécessaire pour ouvrir l'appareil."
