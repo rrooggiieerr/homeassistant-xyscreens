@@ -27,11 +27,6 @@ TIME_CLOSE = 25
 
 
 @pytest.fixture(autouse=True)
-def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
-    """Enable custom integrations in every test."""
-
-
-@pytest.fixture(autouse=True)
 def mock_usb(hass: HomeAssistant) -> None:
     """Mark the usb dependency as set up.
 
