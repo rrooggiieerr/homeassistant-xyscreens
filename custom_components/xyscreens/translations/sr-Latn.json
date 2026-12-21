@@ -28,7 +28,7 @@
                     "time_open": "Vreme potrebno za otvaranje uređaja."
                 },
                 "description": "Uložio sam mnogo vremena i truda u razvoj i održavanje ove integracije. Ako vam je korisna, razmislite o tome da podržite njen dalji razvoj tako što ćete [me sponzorisati na GitHub-u]({github_sponsors_url}) ili [mi kupiti kafu ☕️]({buymeacoffee_url}).\n\nVaša podrška se veoma ceni i pomaže mi da ostanem motivisan da nastavim sa razvojem i održavanjem ove integracije!",
-                "title": "Ponovno podešavanje {title}"
+                "title": "Ponovo podesi {title}"
             },
             "user": {
                 "data": {

@@ -5,7 +5,7 @@
     },
     "config": {
         "abort": {
-            "already_configured": "Mae'r ddyfais wedi'i ffurfweddu eisoes"
+            "already_configured": "Mae'r ddyfais eisoes wedi'i ffurfweddu"
         },
         "error": {
             "cannot_connect": "Methu cysylltu",
@@ -28,7 +28,7 @@
                     "time_open": "Yr amser sydd ei angen i agor y ddyfais."
                 },
                 "description": "Rydw i wedi rhoi llawer o amser ac ymdrech i ddatblygu a chynnal yr integreiddiad hwn. Os yw'n ddefnyddiol i chi, ystyriwch gefnogi ei ddatblygiad parhaus drwy [fy noddi ar GitHub]({github_sponsors_url}) neu [brynu coffi i mi ☕️]({buymeacoffee_url}).\n\nMae eich cefnogaeth yn cael ei gwerthfawrogi'n fawr ac yn fy helpu i aros yn llawn cymhelliant i barhau i ddatblygu a chynnal yr integreiddiad hwn!",
-                "title": "Ailgyflunio {title}"
+                "title": "Ail-ffurfweddu {title}"
             },
             "user": {
                 "data": {

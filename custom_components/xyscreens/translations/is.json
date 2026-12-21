@@ -5,7 +5,7 @@
     },
     "config": {
         "abort": {
-            "already_configured": "Tækið er þegar stillt"
+            "already_configured": "Tækið er þegar skráð"
         },
         "error": {
             "cannot_connect": "Tókst ekki að tengjast",

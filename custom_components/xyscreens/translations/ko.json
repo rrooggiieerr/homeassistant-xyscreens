@@ -16,7 +16,7 @@
                 "data": {
                     "address": "주소",
                     "inverted": "동작 반전",
-                    "serial_port": "시리얼 포트",
+                    "serial_port": "직렬 포트",
                     "time_close": "닫힘 시간",
                     "time_open": "열림 시간"
                 },
@@ -35,7 +35,7 @@
                     "address": "주소",
                     "device_type": "기기 유형",
                     "inverted": "동작 반전",
-                    "serial_port": "시리얼 포트",
+                    "serial_port": "직렬 포트",
                     "time_close": "닫힘 시간",
                     "time_open": "열림 시간"
                 },

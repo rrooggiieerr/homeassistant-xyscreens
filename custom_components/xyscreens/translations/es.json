@@ -28,7 +28,7 @@
                     "time_open": "Tiempo necesario para abrir el dispositivo."
                 },
                 "description": "He dedicado mucho tiempo y esfuerzo a desarrollar y mantener esta integración. Si te resulta útil, considera apoyar su desarrollo continuo [patrocinándome en GitHub]({github_sponsors_url}) o [invitándome a un café ☕️]({buymeacoffee_url}).\n\n¡Agradezco mucho tu apoyo, que me ayuda a mantenerme motivado para seguir desarrollando y manteniendo esta integración!",
-                "title": "Volver a configurar {title}"
+                "title": "Reconfigurar {title}"
             },
             "user": {
                 "data": {

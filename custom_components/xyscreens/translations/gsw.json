@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Adrässe",
                     "inverted": "Verhalte umchehre",
-                    "serial_port": "Serielle Port",
+                    "serial_port": "Serielle Schnittstelle",
                     "time_close": "Schliessduur",
                     "time_open": "Öffnigsduur"
                 },
@@ -35,7 +35,7 @@
                     "address": "Adrässe",
                     "device_type": "Grätetyp",
                     "inverted": "Verhalte umchehre",
-                    "serial_port": "Serielle Port",
+                    "serial_port": "Serielle Schnittstelle",
                     "time_close": "Schliessduur",
                     "time_open": "Öffnigsduur"
                 },

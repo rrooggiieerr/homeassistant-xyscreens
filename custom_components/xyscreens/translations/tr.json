@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Adres",
                     "inverted": "Davranışı tersine çevir",
-                    "serial_port": "Seri port",
+                    "serial_port": "Seri bağlantı noktası",
                     "time_close": "Kapanma süresi",
                     "time_open": "Açılma süresi"
                 },
@@ -28,14 +28,14 @@
                     "time_open": "Cihazın açılması için gereken süre."
                 },
                 "description": "Bu entegrasyonu geliştirmek ve sürdürmek için çok zaman ve emek harcadım. Faydalı buluyorsanız, [beni GitHub'da sponsorlayarak]({github_sponsors_url}) ya da [bana bir kahve ısmarlayarak ☕️]({buymeacoffee_url}) gelişimini desteklemeyi düşünebilirsiniz.\n\nDesteğiniz için çok teşekkür ederim; bu entegrasyonu geliştirmeye ve sürdürmeye devam etmem için beni motive ediyor!",
-                "title": "Yeniden yapılandır {title}"
+                "title": "{title} yeniden yapılandır"
             },
             "user": {
                 "data": {
                     "address": "Adres",
                     "device_type": "Cihaz türü",
                     "inverted": "Davranışı tersine çevir",
-                    "serial_port": "Seri port",
+                    "serial_port": "Seri bağlantı noktası",
                     "time_close": "Kapanma süresi",
                     "time_open": "Açılma süresi"
                 },

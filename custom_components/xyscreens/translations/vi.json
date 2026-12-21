@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Địa chỉ",
                     "inverted": "Đảo ngược hành vi",
-                    "serial_port": "Đường dẫn thiết bị nối tiếp",
+                    "serial_port": "Cổng nối tiếp",
                     "time_close": "Thời gian đóng",
                     "time_open": "Thời gian mở"
                 },
@@ -35,7 +35,7 @@
                     "address": "Địa chỉ",
                     "device_type": "Loại thiết bị",
                     "inverted": "Đảo ngược hành vi",
-                    "serial_port": "Đường dẫn thiết bị nối tiếp",
+                    "serial_port": "Cổng nối tiếp",
                     "time_close": "Thời gian đóng",
                     "time_open": "Thời gian mở"
                 },

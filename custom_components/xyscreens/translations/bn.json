@@ -5,10 +5,10 @@
     },
     "config": {
         "abort": {
-            "already_configured": "ডিভাইসটি ইতিমধ্যে কনফিগার করা হয়েছে"
+            "already_configured": "ডিভাইস ইতিমধ্যে কনফিগার করা আছে"
         },
         "error": {
-            "cannot_connect": "সংযোগ করা যায়নি",
+            "cannot_connect": "সংযোগ করতে ব্যর্থ",
             "invalid_address": "অবৈধ ঠিকানা"
         },
         "step": {
@@ -96,7 +96,7 @@
     },
     "exceptions": {
         "connection_error": {
-            "message": "সংযোগ করা যায়নি"
+            "message": "সংযোগ করতে ব্যর্থ"
         }
     },
     "selector": {

@@ -5,10 +5,10 @@
     },
     "config": {
         "abort": {
-            "already_configured": "الجهاز مكوّن بالفعل"
+            "already_configured": "الجهاز تم إعداده مسبقا"
         },
         "error": {
-            "cannot_connect": "فشل الاتصال",
+            "cannot_connect": "فشل في الاتصال",
             "invalid_address": "عنوان غير صالح"
         },
         "step": {
@@ -96,7 +96,7 @@
     },
     "exceptions": {
         "connection_error": {
-            "message": "فشل الاتصال"
+            "message": "فشل في الاتصال"
         }
     },
     "selector": {

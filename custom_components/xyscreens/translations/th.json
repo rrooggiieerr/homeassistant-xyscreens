@@ -8,7 +8,7 @@
             "already_configured": "อุปกรณ์ได้รับการกำหนดค่าแล้ว"
         },
         "error": {
-            "cannot_connect": "เชื่อมต่อไม่สำเร็จ",
+            "cannot_connect": "การเชื่อมต่อล้มเหลว",
             "invalid_address": "ที่อยู่ไม่ถูกต้อง"
         },
         "step": {
@@ -96,7 +96,7 @@
     },
     "exceptions": {
         "connection_error": {
-            "message": "เชื่อมต่อไม่สำเร็จ"
+            "message": "การเชื่อมต่อล้มเหลว"
         }
     },
     "selector": {

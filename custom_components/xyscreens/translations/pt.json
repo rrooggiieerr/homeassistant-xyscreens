@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Endereço",
                     "inverted": "Inverter comportamento",
-                    "serial_port": "Porta série",
+                    "serial_port": "Porta de série",
                     "time_close": "Tempo de fecho",
                     "time_open": "Tempo de abertura"
                 },
@@ -35,7 +35,7 @@
                     "address": "Endereço",
                     "device_type": "Tipo de dispositivo",
                     "inverted": "Inverter comportamento",
-                    "serial_port": "Porta série",
+                    "serial_port": "Porta de série",
                     "time_close": "Tempo de fecho",
                     "time_open": "Tempo de abertura"
                 },

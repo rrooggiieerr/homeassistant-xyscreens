@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Adresse",
                     "inverted": "Verhalten umkehren",
-                    "serial_port": "Serieller Port",
+                    "serial_port": "Serieller Anschluss",
                     "time_close": "Schließdauer",
                     "time_open": "Öffnungsdauer"
                 },
@@ -35,7 +35,7 @@
                     "address": "Adresse",
                     "device_type": "Gerätetyp",
                     "inverted": "Verhalten umkehren",
-                    "serial_port": "Serieller Port",
+                    "serial_port": "Serieller Anschluss",
                     "time_close": "Schließdauer",
                     "time_open": "Öffnungsdauer"
                 },

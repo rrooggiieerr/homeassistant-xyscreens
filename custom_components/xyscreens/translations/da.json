@@ -16,7 +16,7 @@
                 "data": {
                     "address": "Adresse",
                     "inverted": "Omvend adfærd",
-                    "serial_port": "Sti til seriel enhed",
+                    "serial_port": "Seriel port",
                     "time_close": "Lukkevarighed",
                     "time_open": "Åbningsvarighed"
                 },
@@ -35,7 +35,7 @@
                     "address": "Adresse",
                     "device_type": "Enhedstype",
                     "inverted": "Omvend adfærd",
-                    "serial_port": "Sti til seriel enhed",
+                    "serial_port": "Seriel port",
                     "time_close": "Lukkevarighed",
                     "time_open": "Åbningsvarighed"
                 },
