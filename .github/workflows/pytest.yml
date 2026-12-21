@@ -35,8 +35,7 @@ jobs:
       - name: Install dependencies
         run: |
           if [ "$HOME_ASSISTANT" = "minimum" ]; then
-            version=$(jq -r .homeassistant hacs.json)
-            set -- "pytest-homeassistant==${version%.*}.*"
+            set -- "pytest-homeassistant==$(jq -r .homeassistant hacs.json)"
           else
             set --
           fi
