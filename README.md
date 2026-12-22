@@ -356,7 +356,9 @@ This integration follows standard integration removal. No extra steps are requir
 
 If you no longer need the integration, also remove its files after you've deleted all projector screens and lifts:
 
-- If you installed it through the Marketplace, uninstall it from its page in the Marketplace and restart Home Assistant.
+- If you installed it through the Marketplace, go to **Settings** > **Marketplace**.
+  Next to **XY Screens, See Max (and others?) projector screens and lifts**, select the three dots (⋮) menu and select **Uninstall**.
+  Then restart Home Assistant.
 - If you installed it manually, delete the `custom_components/xyscreens` directory and restart Home Assistant.
 
 ## Contributing and supporting this project
